@@ -1,27 +1,33 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "18"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
 ---
 
-## Kompetensi target
+## Person, Character, dan Performance Plan
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+Diskusi dilakukan pada skenario **Kebijakan Penggunaan AI dalam Tugas Mahasiswa**, mengambil konteks penyusunan Tugas Besar (Tubes) Pemrograman Berorientasi Objek (OOP) yang memiliki aturan tegas dari asisten praktikum bahwa penggunaan AI wajib dilakukan secara bertanggung jawab.
 
-## Evidence wajib
+- **Person & Character:** Saya berperan sebagai mahasiswa anggota kelompok Tubes OOP yang berdiskusi sejajar (*peer*) dengan rekan satu tim saya, Dimas. Saya menempatkan diri sebagai rekan diskusi yang kolaboratif sekaligus menjaga batasan integritas akademik agar kelompok tetap memahami kode yang dibuat.
+- **Initial States:** Di awal percakapan, Dimas melihat AI sebagai alat bantu utama untuk mempercepat pengerjaan Tubes. Sementara itu, saya berada pada posisi hati-hati karena aturan asisten mewajibkan tanggung jawab penuh atas kode yang dikumpulkan.
+- **Objective:** Menyepakati batasan operasional yang jelas mengenai sejauh mana AI boleh dipakai dalam pengerjaan Tubes OOP agar tetap mematuhi arahan asisten, tanpa menghambat kelancaran kerja sama dengan Dimas.
+- **Performance Plan:** Mendengarkan usulan awal Dimas terlebih dahulu, mengapresiasi ide yang relevan, lalu mengajukan batasan peran AI secara spesifik sebelum masuk ke pembagian tugas teknis.
 
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
+## Evidence dan Decisive Adaptation
 
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+Saat membahas alur kerja pengerjaan Tubes OOP, Dimas mengusulkan agar kelompok memakai AI sejak tahap awal untuk mencari ide. Alih-alih langsung menolak penggunaan AI secara total, saya menyesuaikan cara merespons dengan menyetujui ruang lingkup *brainstorming* tersebut sambil menambahkan batas kewenangan yang konkret.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+> **Dimas:** “Buat ngerjain Tubes OOP ini, kita pakai AI aja buat *brainstorming* biar kerangkanya cepat kebayang.”  
+> **Saya:** “Setuju, kalau buat *brainstorming* atau cari *second opinion* boleh banget. Tapi kalau sudah masuk ke bagian *coding*, kita sepakat AI cuma jadi pembantu tipis-tipis aja ya, bukan jadi acuan utama yang langsung kita *copy-paste*.”  
+> **Dimas:** “Iya sih, soalnya asisten juga bilang kemarin penggunaan AI harus bisa dipertanggungjawabkan pas demo. Oke, berarti buat *brainstorming* sama bantu cek-cek kode ringan aja, alur utamanya tetap kita tulis sendiri.”
 
-{{< include ../includes/evidence-template.md >}}
+**Decisive Adaptation:** Titik krusial percakapan terjadi saat saya tidak memosisikan diri menggurui Dimas soal aturan asisten, melainkan mengaitkan usulan *brainstorming*-nya dengan risiko saat demo Tubes nanti. Pendekatan yang setara ini membuat Dimas lebih terbuka mendengarkan dan langsung menyetujui batasan tersebut.
+
+## Outcome (Agreement, Action, & Relationship)
+
+- **Agreement:** Kami bersepakat bahwa dalam pengerjaan Tubes OOP ini, AI hanya digunakan secara terbatas ("tipis-tipis") untuk keperluan *brainstorming* awal, meminta *second opinion* saat menemui jalan buntu, serta bantuan *coding* ringan. AI tidak dijadikan acuan utama penyusunan program.
+- **Action & Ownership:** Setiap baris kode inti tetap dirancang, ditulis, dan dipahami oleh kami berdua secara mandiri agar
