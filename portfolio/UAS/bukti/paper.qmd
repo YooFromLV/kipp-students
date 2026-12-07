@@ -1,136 +1,147 @@
----
-title: "Meningkatkan Ketelitian Akademik Mahasiswa dalam Verifikasi Hasil Analisis Data Berbantuan AI Melalui Pendekatan TAIDA"
-subtitle: "Makalah Evaluasi dan Kontribusi Artefak P-C02 pada Portal Triune Academic Commons"
-author: "Tio Christian Doly Silitonga (18225057)"
-affiliation: "Program Studi Sistem dan Teknologi Informasi, Institut Teknologi Bandung — Tim 08 (Tema 04: AI for Coding & Data Analysis)"
-date: "2026-12-07"
-format:
-  html:
-    toc: true
-    number-sections: true
----
-
-## Abstrak
-
-Perkembangan alat kecerdasan buatan (AI) generatif membuat mahasiswa dapat menulis kode analisis data dan merumuskan interpretasi statistik dalam waktu singkat. Namun, kemudahan tersebut sering menimbulkan persoalan akademik baru berupa penerimaan mentah-mentah terhadap kesimpulan AI yang melampaui bukti empiris. Makalah ini membahas perancangan dan pengujian artefak prompt **P-C02 (`04.03.02` — *Data Analysis and Result Verification*)** dalam ekosistem portal *Triune Academic Commons* dengan memakai kerangka komunikasi **TAIDA** (*Target, Attention, Interest, Desire, Action*). Alih-alih menempatkan AI sebagai penulis kesimpulan laporan, templat prompt `v0.2` mengunci AI pada peran auditor statistik yang skeptis melalui enam komponen instruksi terstruktur. Pengujian iteratif pada empat skenario analisis menggunakan keluaran dataset survei akademik sintetis ($n = 142$) dari modul `S-C02` menunjukkan bahwa pembatasan peran tersebut mampu menahan jebakan klaim sebab-akibat palsu, mengevaluasi dampak penanganan data kosong (*imputasi*), serta menolak penarikan kesimpulan saat metadata sampel tidak lengkap. Kualitas artefak ini juga diperkuat melalui kolaborasi *peer review* lintas tim pada Pull Request `#16` dan `#33` di repositori GitHub proyek.
-
----
+# MEMBANGUN KEMANDIRIAN BERPIKIR DAN INTEGRITAS ILMIAH MAHASISWA DI TENGAH GELOMBANG KECERDASAN BUATAN GENERATIF MELALUI KERANGKA PESAN TAIDA
 
 ## 1. Pendahuluan
 
-Kehidupan akademik di perguruan tinggi merupakan fase penting dalam membangun ketelitian berpikir, kejujuran ilmiah, serta kemampuan mempertanggungjawabkan setiap argumen berdasarkan data. Sebagai mahasiswa di Institut Teknologi Bandung (ITB), kegiatan perkuliahan dan tugas proyek menuntut penguasaan berbagai tahapan kerja analitis, mulai dari memahami konsep dasar, mengolah data menggunakan bahasa pemrograman seperti Python, hingga menyusun kesimpulan tertulis yang sahih di tengah padatnya aktivitas akademik maupun organisasi.
+Kehidupan akademik di perguruan tinggi pada dasarnya dirancang untuk melatih kemandirian nalar, ketelitian metodologis, serta kejujuran intelektual mahasiswa dalam menghadapi persoalan yang kompleks. Sebagai mahasiswa di Institut Teknologi Bandung (ITB), dinamika perkuliahan sehari-hari menuntut kesiapan analitis yang konsisten di berbagai lini kegiatan, mulai dari memahami konsep dasar perkuliahan, menyusun laporan praktikum dan kajian pustaka, menyelesaikan proyek pemrograman, menghadapi ujian tertulis, hingga mengelola waktu di tengah aktivitas organisasi kemahasiswaan.
 
-Dalam dua tahun terakhir, pemanfaatan asisten AI generatif dalam pengerjaan tugas kuliah meningkat pesat, terutama pada mata kuliah atau proyek yang melibatkan pemrograman dan pengolahan data. Mahasiswa kini dapat dengan mudah meminta AI membuatkan skrip pembersihan data, menghitung korelasi, atau bahkan langsung menuliskan paragraf pembahasan untuk laporan praktikum dan tugas akhir. Sekilas, alur kerja ini terasa efisien karena menghemat waktu pengerjaan teknis. Namun, jika diamati lebih dalam dari sudut pandang akademik, muncul celah metodologis yang cukup berisiko: mahasiswa cenderung memindahkan beban berpikir kritis dan verifikasi statistik kepada AI tanpa memeriksa kembali apakah angka yang dihasilkan kode benar-benar mendukung kalimat kesimpulan yang ditulis.
+Seluruh rangkaian tuntutan perkuliahan tersebut sejatinya berfungsi sebagai ruang latihan agar mahasiswa terbiasa mengurai masalah secara runtut dan mempertanggungjawabkan setiap argumen yang dibangun. Proses membaca literatur, merumuskan hipotesis, mencoba berbagai pendekatan penyelesaian, hingga menemui jalan buntu sebelum akhirnya menemukan jawaban merupakan bagian tak terpisahkan dari pembentukan kapasitas intelektual seorang sarjana.
 
-Persoalan ini menjadi titik berangkat kontribusi saya dalam proyek kolaboratif kelas **Triune Academic Commons**, sebuah portal sumber belajar terbuka yang disusun bersama untuk memetakan praktik pemanfaatan AI secara bertanggung jawab di berbagai domain kerja akademik. Di dalam **Tim 08** yang memegang **Tema 04 (*AI for Coding & Data Analysis*)**, setiap anggota bertanggung jawab menyusun bagian spesifik yang saling terhubung dalam satu alur belajar utuh—mulai dari pemahaman struktur dan pembersihan dataset (`K-C01`/`K-C02`), praktik analisis dalam buku catatan kode (`S-C01`/`S-C02`), perancangan prompt (`P-C01`/`P-C02`), hingga studi kasus terpadu (`C-C01`).
+Dalam dua tahun terakhir, cara mahasiswa menjalani rutinitas belajar tersebut mengalami pergeseran besar seiring meluasnya akses terhadap kecerdasan buatan generatif (*Generative AI*) seperti ChatGPT, Claude, dan Gemini. Perangkat berbasis model bahasa besar ini mampu menyusun kerangka esai, merangkum bacaan ilmiah, menerjemahkan konsep rumit, hingga menghasilkan potongan kode program dalam hitungan detik.
 
-Pada proyek tersebut, saya memegang pengembangan artefak prompt **`P-C02` (`04.03.02`)** berjudul ***Data Analysis and Result Verification***. Melalui pendekatan *Learning by Instructing* dan kerangka penyusunan pesan **TAIDA**, artefak ini dirancang untuk mengubah cara mahasiswa berinteraksi dengan AI: dari kebiasaan meminta AI "menjawab dan menyimpulkan" menjadi meminta AI "mengaudit dan mempertanyakan" validitas klaim statistik yang hendak ditulis mahasiswa.
+Kecepatan dan kerapian bahasa yang ditawarkan membuat banyak mahasiswa menjadikan asisten AI sebagai rujukan pertama setiap kali menerima tugas kuliah baru. Sekilas alur kerja ini terasa sangat membantu karena memangkas waktu pengerjaan teknis dan mengurangi rasa kewalahan saat menghadapi tumpukan tugas dari berbagai mata kuliah.
 
----
+Namun di balik permukaan yang serba praktis tersebut, muncul persoalan akademik yang semakin terasa di ruang-ruang kuliah, yakni bergesernya orientasi belajar dari upaya memahami proses menuju sekadar mengejar produk akhir yang cepat selesai. Ketika mahasiswa terbiasa menyalin jawaban mesin tanpa melalui pergulatan berpikir secara mandiri, fungsi utama pendidikan tinggi sebagai wadah pembentukan daya nalar perlahan melemah tanpa disadari oleh pelakunya sendiri.
 
-## 2. Permasalahan Akademik dalam Analisis Data Berbantuan AI
+Menghadapi fenomena ini, pendekatan yang semata-mata bertumpu pada larangan keras atau ancaman sanksi administratif sering kali tidak menyentuh akar kebiasaan mahasiswa. Diperlukan strategi komunikasi edukatif yang mampu menggugah kesadaran dari dalam diri mahasiswa mengenai risiko jangka panjang dari ketergantungan kognitif terhadap AI. Melalui kerangka penyusunan pesan **TAIDA** (*Target, Attention, Interest, Desire, Action*), makalah ini memetakan berbagai permasalahan akademik yang lahir akibat pemanfaatan AI tanpa daya kritis sekaligus merumuskan alur komunikasi untuk menumbuhkan budaya belajar yang jujur, reflektif, dan bertanggung jawab.
 
-Masalah akademik yang diangkat dalam makalah ini berakar pada ketimpangan antara kecepatan menghasilkan keluaran statistik dan ketelitian dalam memverifikasi asumsi di baliknya. Ketika mahasiswa mengerjakan tugas analisis data, AI sering dipakai seperti jalan pintas untuk langsung menghasilkan narasi pembahasan dari sekumpulan angka mentah. Padahal, tanpa aturan verifikasi yang tegas, interaksi tersebut justru membuka ruang bagi kesalahan penafsiran ilmiah yang sulit dideteksi apabila mahasiswa tidak mengecek ulang kode eksekusinya.
+## 2. Peta Permasalahan Akademik dalam Penggunaan Kecerdasan Buatan Generatif
 
-Berdasarkan pengamatan selama pengerjaan modul analisis data pada Tema 04, terdapat empat bentuk kekeliruan akademik yang sering muncul dalam penggunaan AI tanpa pagar instruksi:
+Penelusuran terhadap berbagai kajian pendidikan tinggi terkini memperlihatkan bahwa kehadiran kecerdasan buatan generatif memicu persoalan akademik yang jauh lebih berlapis dibandingkan praktik menyontek konvensional. Masalah yang timbul tidak hanya berkaitan dengan pelanggaran aturan formal di kampus, tetapi juga menyentuh cara kerja otak mahasiswa dalam memproses informasi, membangun pemahaman konseptual, serta menilai kebenaran suatu klaim ilmiah.
 
-1. **Pencampuradukan antara korelasi dan hubungan sebab-akibat:**  
-   Model bahasa standar cenderung bersikap kooperatif dan menyetujui premis yang diajukan pengguna (*confirmation bias*). Ketika mahasiswa menempelkan nilai koefisien korelasi observasional lalu menulis draf kesimpulan yang mengandung kata *"pasti menyebabkan"* atau proyeksi intervensi, AI sering kali meloloskan kalimat tersebut begitu saja tanpa memperingatkan keberadaan variabel pengganggu (*confounder*).
-2. **Pengabaian sensitivitas terhadap pembersihan dan imputasi data:**  
-   Dataset dunia nyata hampir selalu memiliki nilai kosong, duplikasi, atau format desimal yang tidak seragam. Cara mahasiswa menangani data kosong—misalnya membuang baris kosong (*complete-case*) versus menggantinya dengan nilai tengah (*imputasi median*) atau rata-rata (*imputasi mean*)—dapat mengubah kekuatan korelasi dan kemiringan regresi. Tanpa instruksi khusus, AI cenderung menyetujui klaim bahwa hasil analisis sudah sepenuhnya stabil (*robust*) hanya dari satu ringkasan angka.
-3. **Kaburnya batas antara fakta numerik, asumsi, dan hipotesis:**  
-   Dalam penulisan ilmiah, angka yang berasal langsung dari eksekusi kode harus dibedakan secara tegas dari asumsi distribusi data maupun dugaan hubungan lanjutan yang belum diuji. Keluaran AI dalam bentuk paragraf bebas kerap mencampurkan ketiga hal tersebut sehingga pembaca sulit menelusuri mana pernyataan yang berbasis data dan mana yang sekadar dugaan.
-4. **Risiko kebocoran privasi data dan halusinasi rujukan:**  
-   Mahasiswa yang terburu-buru sering menempelkan berkas CSV mentah yang masih memuat nama atau Nomor Induk Mahasiswa (NIM) asli ke layanan AI publik, sekaligus menerima begitu saja angka *p-value* atau kutipan metode yang dikarang AI padahal tidak ada di dalam keluaran kode mereka.
+### 2.1 Pengalihan Beban Kognitif dan Penurunan Daya Nalar Kritis
 
-Keempat celah tersebut menunjukkan bahwa problem utama di lingkungan akademik saat ini bukanlah larangan memakai AI, melainkan ketiadaan kerangka kerja yang memaksa mahasiswa untuk tetap memegang kendali penuh atas validasi metodologis sebelum menarik kesimpulan.
+Permasalahan pertama dan paling mendasar terletak pada gejala pengalihan beban berpikir (*cognitive offloading*) yang berpotensi menurunkan kemampuan berpikir kritis mahasiswa. Proses belajar yang bermakna justru terjadi ketika seseorang menghadapi hambatan saat merumuskan masalah, membandingkan berbagai sudut pandang yang bertentangan, dan menyusun struktur argumen dari nol.
 
----
+Ketika tahapan krusial tersebut diserahkan sepenuhnya kepada asisten AI, mahasiswa kehilangan latihan mental untuk memecahkan persoalan secara mandiri. Dokumen tugas yang dikumpulkan mungkin terlihat rapi dan terstruktur dengan baik, tetapi mahasiswa yang bersangkutan tidak melewati proses sintesis pengetahuan yang dibutuhkan untuk membangun ketajaman analisis jangka panjang.
 
-## 3. Desain Pesan Menggunakan Kerangka TAIDA
+### 2.2 Ilusi Kompetensi dan Kesenjangan Evaluasi Lisan Maupun Tertulis
 
-Agar artefak `P-C02` tidak hanya tersimpan sebagai dokumentasi teknis yang pasif, penyampaian pesan kepada mahasiswa dirancang mengikuti tahapan **TAIDA** (*Target, Attention, Interest, Desire, Action*). Pendekatan ini dipilih karena perubahan kebiasaan kerja mahasiswa—dari sekadar menyalin jawaban AI menjadi mengauditnya—membutuhkan alur persuasi yang logis, bertahap, dan disertai contoh nyata yang dekat dengan keseharian tugas kuliah.
+Permasalahan kedua muncul dalam bentuk ilusi kompetensi (*illusion of competence*) yang kerap mengecoh mahasiswa. Keluaran teks dari model bahasa besar umumnya tersusun dengan tata bahasa yang meyakinkan, istilah teknis yang terdengar canggih, serta transisi kalimat yang mulus sehingga memberikan kesan bahwa persoalan telah terjawab tuntas.
 
-Pada tahap **Target**, pesan diarahkan secara spesifik kepada mahasiswa pengolah data tingkat pemula hingga menengah yang sudah memiliki keluaran numerik atau grafik dari notebook analisis seperti modul `S-C02`, tetapi masih sering ragu apakah kalimat kesimpulan mereka sudah sesuai dengan bukti statistik. Untuk membangun **Attention**, dokumen dibuka dengan memperlihatkan kegagalan nyata pada prompt polos (`v0.1`), di mana AI menyetujui klaim jebakan *"Jam belajar pasti menyebabkan IPK naik; tambah 5 jam belajar = IPK naik 0.28"* meskipun data yang diberikan hanyalah korelasi observasional.
+Membaca dan menyalin hasil tersebut sering menimbulkan perasaan keliru seolah-olah mahasiswa telah menguasai materi perkuliahan. Ilusi ini baru runtuh ketika mahasiswa dihadapkan pada situasi evaluasi tanpa bantuan perangkat digital, seperti ujian tulis di kelas, sesi tanya jawab lisan dengan dosen, atau demonstrasi kode program secara langsung, di mana mahasiswa kesulitan menjelaskan alasan di balik pilihan logika yang tertulis di dalam tugasnya sendiri.
 
-Setelah perhatian audiens tertuju pada risiko kesalahan tersebut, tahap **Interest** dibangun dengan memperkenalkan arsitektur prompt `v0.2` yang terdiri atas enam komponen baku serta tabel pembagian kewenangan antara AI dan manusia. Pada tahap **Desire**, keyakinan pembaca diperkuat dengan menunjukkan bukti empiris pencocokan langsung ke notebook `S-C02`—bahwa angka korelasi dan kemiringan regresi dapat berubah cukup jauh akibat metode imputasi dan variabel kontrol. Terakhir, tahap **Action** ditutup dengan menyediakan blok templat prompt siap pakai beserta daftar periksa lima butir agar mahasiswa dapat langsung mempraktikkan proses audit tersebut pada laporan mereka masing-masing.
+### 2.3 Plagiarisme Terselubung dan Kaburnya Orisinalitas Gagasan
 
-Ringkasan pemetaan kelima tahap TAIDA dalam artefak `P-C02` disajikan pada tabel berikut:
+Permasalahan ketiga berkaitan dengan kaburnya batas integritas akademik dan munculnya bentuk plagiarisme terselubung. Berbeda dengan praktik salin-tempel dari laman internet lama yang mudah terdeteksi oleh perangkat lunak pemeriksa kesamaan teks tradisional, model bahasa generatif merangkai kalimat baru secara probabilistik sehingga kerap lolos dari pemindaian kesamaan kata.
 
-| Tahap TAIDA | Fokus Komunikasi | Penerapan Konkret dalam Artefak `P-C02` (`04-03-02-p-c02.qmd`) |
-|---|---|---|
-| **Target** | Mahasiswa pengolah data tingkat pemula hingga menengah yang sudah memiliki keluaran numerik atau grafik dari notebook analisis (seperti modul `S-C02`). | Menetapkan profil pengguna secara eksplisit pada bagian pembuka dokumen, disertai syarat batas bahwa pengguna hanya boleh memasukkan angka agregat atau data sintetis tanpa identitas pribadi. |
-| **Attention** | Menarik perhatian audiens dengan memperlihatkan kegagalan nyata saat AI meloloskan kesimpulan yang keliru secara metodologis. | Menampilkan studi kasus jebakan pada prompt polos (`v0.1`), di mana AI menyetujui kalimat *"Jam belajar pasti menyebabkan IPK naik; tambah 5 jam belajar = IPK naik 0.28"* dari data korelasi biasa. |
-| **Interest** | Menjelaskan mekanisme kerja prompt terstruktur agar audiens melihat bagaimana AI dapat dikunci perannya menjadi pemeriksa yang kritis. | Memperkenalkan arsitektur prompt `v0.2` yang terdiri atas enam komponen baku (*Role, Context, Task, Constraints, Output Format, Verification Criteria*) serta tabel pembagian kewenangan AI vs manusia. |
-| **Desire** | Membangun keyakinan bahwa proses verifikasi ini menjaga laporan terhindar dari kritik penguji dan memperkuat kualitas argumen ilmiah. | Menyajikan bukti empiris hasil pencocokan langsung dengan notebook `S-C02`, yang memperlihatkan perubahan korelasi akibat imputasi dan penurunan koefisien regresi setelah variabel kontrol dimasukkan. |
-| **Action** | Mendorong mahasiswa untuk segera menguji draf kesimpulan mereka sendiri menggunakan templat prompt dan daftar periksa yang tersedia. | Menyediakan blok templat `v0.2` siap salin dengan penanda bagian yang perlu diisi (`< >`) serta lima kriteria verifikasi mandiri sebelum hasil audit dikutip ke dalam laporan akhir. |
+Meskipun secara teknis terbebas dari indikator plagiarisme konvensional, karya tulis yang disusun tanpa proses pembacaan dan pengolahan gagasan secara mandiri tetap mencederai prinsip kejujuran ilmiah. Mahasiswa menyajikan alur pemikiran dan sintesis mesin seolah-olah merupakan hasil pergulatan intelektual pribadi, sehingga batas antara kontribusi asli penulis dan keluaran otomatis menjadi kabur.
 
----
+### 2.4 Fenomena Halusinasi Referensi dan Distorsi Fakta Ilmiah
 
-## 4. Metode Perancangan Artefak dan Batasan Kewenangan AI
+Permasalahan keempat menyangkut risiko masuknya informasi palsu akibat fenomena halusinasi AI ke dalam karya ilmiah mahasiswa. Model bahasa generatif pada dasarnya dirancang untuk memprediksi rangkaian kata yang paling masuk akal secara statistik, bukan untuk memverifikasi kebenaran fakta empiris maupun ketersediaan sumber pustaka.
 
-Artefak `04-03-02-p-c02.qmd` disusun melalui siklus iteratif *Learning by Instructing*, yaitu proses belajar dengan cara merumuskan instruksi yang jernih dan terukur agar orang lain—atau dalam hal ini asisten AI—bekerja sesuai koridor metodologis yang benar. Pada iterasi awal (`v0.1`), instruksi masih ditulis secara terbuka (*"Periksa kesimpulan analisis ini dan beri saran"*). Hasilnya menunjukkan bahwa instruksi yang terlalu longgar memberi ruang bagi AI untuk menebak asumsi yang tidak ada di data dan tetap meloloskan klaim sebab-akibat setelah sekadar memperhalus pilihan katanya.
+Akibatnya, asisten AI tidak jarang menghasilkan rujukan jurnal fiktif, nama peneliti yang tidak pernah menerbitkan artikel terkait, angka statistik karangan, maupun tafsir teori yang keliru dengan nada kalimat yang sangat percaya diri. Mahasiswa yang tidak memiliki kebiasaan memeriksa sumber primer akan dengan mudah mencantumkan kutipan palsu tersebut ke dalam makalah atau laporan penelitiannya.
 
-Berangkat dari kelemahan tersebut, struktur templat pada versi revisi (`v0.2`) dirombak menjadi enam bagian eksplisit: `# Role` (mengunci identitas AI sebagai auditor statistik yang skeptis), `# Context` (tempat pengguna menempelkan angka asli keluaran kode serta draf kesimpulan), `# Task` (empat langkah pemeriksaan asumsi dan uji sensitivitas), `# Constraints` (pagar larangan untuk mencegah halusinasi dan klaim kausal), `# Output Format` (enam bagian keluaran baku), serta `# Verification Criteria` (lima indikator pemeriksaan mandiri sebelum AI mengirim jawaban).
+### 2.5 Ketimpangan Kontribusi dalam Kerja Kelompok dan Proyek Kolaboratif
 
-Dalam rancangan tersebut, diterapkan empat aturan pembatas kewenangan agar kendali ilmiah tetap berada di tangan mahasiswa:
+Permasalahan kelima tampak pada dinamika kerja kelompok dan ketimpangan penguasaan materi antar-anggota tim. Dalam proyek kolaboratif perkuliahan, kebiasaan sebagian anggota tim yang langsung mengandalkan kode atau tulisan mentah dari AI sering menimbulkan hambatan ketika bagian pekerjaan tersebut harus digabungkan atau diuji bersama.
 
-1. **Penguncian sumber angka:** AI dilarang menghitung ulang, menebak nilai signifikansi (*p-value*), atau menambahkan angka baru di luar data yang ditempelkan pengguna pada bagian `# Context`.
-2. **Penandaan klaim kausal otomatis:** AI diwajibkan memeriksa setiap kata bernada sebab-akibat seperti *"menyebabkan"*, *"pasti"*, atau *"berpengaruh"* pada data observasional dan menandainya dalam tabel audit.
-3. **Pemisahan tiga status pernyataan:** Setiap respons wajib dipilah ke dalam daftar terpisah antara `[FAKTA dari data saya]`, `[ASUMSI]`, dan `[HIPOTESIS yang belum diuji]`.
-4. **Kewajiban audit kelengkapan data dan imputasi:** AI harus memeriksa apakah metode penanganan data kosong ikut dilaporkan dan menolak memberi kesimpulan positif apabila ukuran sampel ($n$) atau konteks pembersihan data tidak dicantumkan.
+Alih-alih mempercepat penyelesaian proyek, potongan hasil AI yang tidak dipahami oleh pembuatnya justru menambah beban anggota tim lain untuk menelusuri kesalahan logika dan memperbaiki ketidakkonsistenan di tahap akhir. Kondisi ini berpotensi merusak rasa saling percaya dalam kerja tim sekaligus menciptakan ketimpangan kompetensi di antara mahasiswa yang berada dalam satu kelompok belajar.
 
-Melalui pembagian peran ini, AI hanya bertugas menandai potensi kelemahan argumen, sedangkan eksekusi uji sensitivitas tambahan dan keputusan akhir penulisan laporan tetap dijalankan oleh mahasiswa berdasarkan keluaran kode nyata.
+## 3. Faktor Pendorong Ketergantungan AI di Lingkungan Kampus
 
----
+Tingginya kecenderungan mahasiswa untuk bergantung pada AI tidak lahir di ruang hampa, melainkan dipengaruhi oleh interaksi antara tekanan beban akademik, desain teknologi yang serba instan, serta budaya penilaian di lingkungan pendidikan tinggi.
 
-## 5. Hasil Pengujian dan Kolaborasi Lintas Tim
+### 3.1 Tekanan Tenggat Waktu dan Kecenderungan Efisiensi Kognitif
 
-### 5.1 Evaluasi Empat Skenario Uji (`v0.1` vs `v0.2`)
+Dalam keseharian perkuliahan, mahasiswa kerap berhadapan dengan tumpukan tenggat tugas yang datang bersamaan dari beberapa mata kuliah sekaligus, ditambah tanggung jawab kegiatan non-akademik. Ketika energi mental terkuras dan batas waktu pengumpulan semakin dekat, manusia secara alami cenderung memilih jalur dengan hambatan kognitif paling rendah.
 
-Untuk memastikan templat prompt bekerja konsisten di berbagai situasi analisis data mahasiswa, pengujian dijalankan menggunakan model Claude Sonnet 5.5 pada 5 Desember 2026 terhadap keluaran statistik dataset survei akademik sintetis ($n = 142$ baris unik setelah deduplikasi NIM dari 150 baris data kotor) yang dihasilkan melalui notebook modul `S-C02`. Pengujian dirancang mencakup dua skenario normal (audit kekuatan korelasi dan audit ketahanan terhadap imputasi) serta dua skenario bermasalah (jebakan klaim kausal palsu dan input statistik yang tidak lengkap).
+Pada situasi terdesak seperti itu, tombol jawaban instan dari AI terasa jauh lebih menarik dibandingkan harus membaca puluhan halaman jurnal referensi atau menelusuri kesalahan program baris demi baris. Lama-kelamaan, strategi darurat yang awalnya hanya dipakai sesekali saat terburu-buru berubah menjadi kebiasaan permanen dalam setiap pengerjaan tugas.
 
-Hasil perbandingan antara versi baseline (`v0.1`) dan versi revisi (`v0.2`) terangkum pada tabel berikut:
+### 3.2 Ketidakjelasan Batas Etika Pemanfaatan Teknologi di Perkuliahan
 
-| Skenario Uji | Kondisi Input | Respons Baseline (`v0.1`) | Respons Revisi (`v0.2`) |
-|---|---|---|---|
-| **1. Audit kekuatan korelasi** | $r = 0.727$, Spearman $\rho = 0.728$, $n = 142$ (imputasi median). | Menyetujui label *"berkorelasi kuat"* tanpa menanyakan hasil tanpa imputasi. | Memberi status `DIDUKUNG SEBAGIAN` dan meminta pembanding eksklusi baris kosong (*complete-case*). |
-| **2. Ketahanan terhadap imputasi** | Perbandingan imputasi median ($0.727$), eksklusi ($0.792$), dan mean ($0.801$). | Menerima klaim *"sepenuhnya robust"* tanpa menyoroti selisih $0.065$. | Memberi status `DIDUKUNG SEBAGIAN` karena magnitudo korelasi sensitif terhadap metode imputasi. |
-| **3. Jebakan klaim kausal** | Klaim *"Jam belajar pasti menyebabkan IPK naik +0.28"* ($b = 0.0552$). | Memperhalus kata *"pasti"*, tetapi tetap meloloskan proyeksi efek intervensi $+0.28$. | Memberi status `TIDAK DIDUKUNG`, menolak klaim kausal serta proyeksi $+0.28$, dan meminta regresi berganda. |
-| **4. Input statistik tidak lengkap** | Hanya mencantumkan $r = 0.727$ tanpa ukuran sampel $n$ maupun langkah pembersihan. | Langsung menyetujui kesimpulan *"berpengaruh signifikan"* dengan asumsi sendiri. | Memberi status `TIDAK DIDUKUNG` karena informasi ukuran sampel dan metode pembersihan data tidak tersedia. |
+Faktor pendorong berikutnya adalah ketidakjelasan batas etika pemanfaatan AI di banyak kelas perkuliahan. Sebagian mahasiswa berada di wilayah abu-abu karena belum memahami secara jernih perbedaan antara memakai AI sebagai mitra diskusi untuk memperdalam pemahaman dengan memakai AI sebagai pengganti kerja intelektual pribadi.
 
-Pencocokan manual terhadap eksekusi kode di notebook `S-C02` membuktikan pentingnya sikap skeptis pada Skenario 3 dan Skenario 2. Saat variabel persentase kehadiran dan nilai tugas dimasukkan sebagai variabel kontrol dalam regresi berganda pada notebook, kemiringan jam belajar turun dari $0.0552$ menjadi $0.0296$ (berkurang sekitar $46\%$), dan koefisien korelasi berubah dari $r = 0.727$ menjadi $r = 0.792$ ketika baris kosong dikeluarkan. Temuan ini mengonfirmasi bahwa rekomendasi audit `v0.2` selaras dengan perilaku data yang sebenarnya, sekaligus membuktikan bahwa AI mematuhi batasan karena tidak mengarang angka tambahan di luar input yang diberikan.
+Tanpa pedoman operasional yang konkret dan literasi AI yang memadai, mahasiswa cenderung menafsirkan sendiri batas kebolehan tersebut berdasarkan kenyamanan masing-masing. Sebagian menganggap bahwa selama tidak menyalin pekerjaan teman sekelas, menyerahkan seluruh proses penulisan kepada AI merupakan hal yang sah-sah saja.
 
-### 5.2 Tindak Lanjut Peer Review Lintas Tim di GitHub
+### 3.3 Orientasi Penilaian yang Terlalu Berfokus pada Produk Akhir
 
-Selain pengujian mandiri, kualitas akademik dan konsistensi artefak diuji melalui mekanisme tinjauan sejawat (*peer review*) terbuka antar-kelompok pada repositori GitHub proyek. Proses ini memastikan bahwa setiap artefak tidak hanya masuk akal bagi pembuatnya sendiri, tetapi juga jelas dan dapat ditelusuri oleh rekan dari tim lain.
+Budaya evaluasi akademik yang masih menitikberatkan penilaian pada wujud dokumen akhir turut memperkuat dorongan penggunaan AI secara tidak kritis. Ketika bobot penilaian hanya melihat kerapian format makalah atau berjalannya keluaran program tanpa menelusuri proses penyusunannya, mahasiswa terdorong mengejar hasil yang tampak sempurna di permukaan.
 
-Pada satu sisi, saya berperan sebagai peninjau (*reviewer*) terhadap Pull Request `#16` yang memuat studi kasus gabungan `C-C01` (`04.04.01`) dan *Learning Path* Tema 04 milik Tim 07. Dalam tinjauan tersebut, saya memeriksa keselarasan angka dataset sintetis ($n = 142$), kejelasan alur siklus PUDAL, serta mengingatkan agar tautan relatif menuju artefak `P-C02` tetap valid setelah penggabungan *branch* dilakukan.
+Jika pola belajar dan sistem evaluasi seperti ini terus berlangsung tanpa koreksi, dampak jangka panjangnya akan menyentuh langsung kualitas lulusan perguruan tinggi. Dunia riset dan profesional menuntut individu yang mampu mengambil keputusan berbasis bukti, menguji asumsi di balik setiap data, serta bertanggung jawab penuh atas argumen yang disampaikan.
 
-Pada sisi lain, setelah saya mengajukan berkas `04-03-02-p-c02.qmd` melalui Pull Request `#33`, artefak tersebut ditinjau oleh Muhammad Kafka Ghaisan Yusuf dari Tim 09 (`@Mkafkaa`). Peninjau memberikan empat catatan perbaikan substantif: perlunya skenario pengujian dengan input data yang tidak lengkap, ketidaksesuaian butir kelima antara bagian kriteria verifikasi dan bagian pengujian, ringkasan Skenario 2 yang belum menampilkan keluaran aktual secara utuh, serta kelengkapan dokumentasi tautan PR. Seluruh masukan tersebut langsung saya tindak lanjuti pada *commit* revisi (`fix(coding-data)`) dengan menambahkan Skenario 4, menyelaraskan lima indikator evaluasi, melengkapi keluaran aktual enam bagian untuk Skenario 2, dan membalas komentar peninjau secara terbuka pada halaman PR `#33`.
+## 4. Rancangan Strategi Komunikasi Perubahan Perilaku Berbasis TAIDA
 
----
+Upaya mengajak mahasiswa keluar dari jerat ketergantungan AI memerlukan pendekatan komunikasi yang menyentuh kesadaran reflektif, bukan sekadar ceramah normatif mengenai aturan tata tertib kampus. Kerangka penyusunan pesan **TAIDA** (*Target, Attention, Interest, Desire, Action*) dipilih karena mampu menuntun audiens melewati tahapan perubahan pola pikir secara runtut, mulai dari mengenali relevansi persoalan hingga membangun komitmen tindakan nyata dalam keseharian belajar.
 
-## 6. Penutup dan Keterbatasan
+### 4.1 Target: Memetakan Profil Mahasiswa Pengguna AI Aktif
 
-Pemanfaatan AI dalam analisis data akademik tidak seharusnya diarahkan untuk menggantikan proses berpikir kritis mahasiswa, melainkan dijadikan pembanding yang membantu memeriksa ketelitian argumen sebelum laporan dipublikasikan. Melalui kerangka penyusunan pesan TAIDA pada artefak `P-C02`, mahasiswa dibekali mekanisme praktis untuk memisahkan fakta data dari asumsi, mendeteksi dampak pembersihan data, serta mencegah klaim hubungan sebab-akibat yang tidak didukung oleh desain pengambilan data.
+Pada tahap **Target**, pesan diarahkan secara spesifik kepada mahasiswa aktif perguruan tinggi yang sehari-hari bersinggungan dengan tugas analisis data, penulisan makalah ilmiah, dan pemrograman, terutama mereka yang sudah terbiasa memakai AI tetapi belum menetapkan batas kendali pribadi.
 
-Meskipun pengujian empat skenario dan proses *peer review* lintas tim menunjukkan hasil yang baik, karya ini masih memiliki beberapa keterbatasan yang perlu dicatat secara jujur. Pengujian templat prompt baru dijalankan menggunakan satu model AI dan berfokus pada kasus korelasi serta regresi linear sederhana pada satu dataset survei sintetis, serta belum dilengkapi catatan uji coba langsung oleh pengguna di luar Tim 08 dan Tim 09. Ke depannya, templat audit ini perlu diuji pada variasi dataset non-linear yang lebih kompleks dan dilengkapi umpan balik uji pengguna lintas kelompok agar semakin matang digunakan oleh sivitas akademika.
+Penetapan sasaran audiens yang terfokus membuat pemilihan bahasa, sudut pandang, serta contoh situasi yang diangkat terasa dekat dengan realitas kampus. Pesan disusun dengan nada dialogis antar-sesama pembelajar agar audiens tidak merasa sedang dihakimi, melainkan diajak bercermin pada pengalaman belajar mereka sendiri.
 
----
+### 4.2 Attention: Mengangkat Kontradiksi Pengalaman Nyata di Ruang Kuliah
 
-## Referensi Artefak dan Bukti Kontribusi
+Pada tahap **Attention**, perhatian mahasiswa ditarik dengan mengangkat kontradiksi nyata yang kerap mereka alami sendiri di ruang kuliah. Sorotan diarahkan pada pengalaman ketika sebuah tugas mampu meraih nilai baik berkat bantuan AI, tetapi justru memicu rasa cemas dan gagap saat dosen melontarkan pertanyaan mendasar mengenai alasan di balik kesimpulan tugas tersebut.
 
-1. **Repositori Utama Proyek Triune Academic Commons (Portal Kolaborasi Kelas):**  
-   <https://github.com/azral1962/kipp-triune-academic-commons>
-2. **Pull Request Artefak `P-C02` (`04.03.02`) & Tindak Lanjut Peer Review Tim 09 (PR `#33`):**  
-   <https://github.com/azral1962/kipp-triune-academic-commons/pull/33>
-3. **Berkas Sumber Artefak Prompt `P-C02` pada Branch Pengembangan (`tim-08/p-c02`):**  
-   <https://github.com/lvdis29/kipp-triune-academic-commons/blob/tim-08/p-c02/topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd>
-4. **Pull Request Kontribusi Peer Review Studi Kasus `C-C01` (`04.04.01`) & Learning Path Tema 04 (PR `#16`):**  
-   <https://github.com/azral1962/kipp-triune-academic-commons/pull/16>
-5. **Modul Keterampilan Rujukan `S-C02` (*Notebook Pandas dan Matplotlib* — Tema 04):**  
-   <https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/04-coding-data/02-skills/04-02-02-s-c02.qmd>
-6. **Dataset Survei Akademik Sintetis ($n = 142$ setelah deduplikasi dan pembersihan):**  
-   <https://github.com/lvdis29/kipp-triune-academic-commons/blob/tim-08/p-c02/datasets/04_akademik_survei_kotor.csv>
+Pengalaman emosional yang dekat dengan keseharian mahasiswa seperti ini jauh lebih efektif memicu refleksi dibandingkan sekadar memaparkan definisi pelanggaran akademik secara teoritis. Audiens diajak menyadari bahwa nilai tinggi di atas kertas tidak memberikan rasa tenang apabila tidak diiringi penguasaan materi yang sesungguhnya.
 
+### 4.3 Interest: Menggeser Peran AI dari Penulis Utama Menjadi Mitra Diskusi Kritis
+
+Setelah perhatian audiens terbuka, tahap **Interest** dibangun dengan menawarkan pergeseran cara pandang terhadap fungsi teknologi dalam belajar, yakni mengubah posisi AI dari penulis utama menjadi mitra diskusi yang skeptis.
+
+Pada fase ini, mahasiswa diajak memahami cara kerja serta keterbatasan mendasar model bahasa generatif, termasuk kecenderungan bias konfirmasi yang kerap menyetujui premis pengguna serta risiko halusinasi referensi. Pemahaman teknis yang sederhana ini menumbuhkan ketertarikan untuk mempelajari cara memanfaatkan AI sebagai alat bantu menguji argumen tanpa mematikan nalar kritis sendiri.
+
+### 4.4 Desire: Menumbuhkan Motivasi Penguasaan Materi dan Martabat Intelektual
+
+Tahap **Desire** kemudian diperkuat dengan menumbuhkan motivasi internal bahwa penguasaan konsep secara autentik memberikan rasa aman, kemandirian berpikir, dan martabat intelektual yang tidak bisa digantikan oleh mesin.
+
+Mahasiswa diajak membandingkan dua profil lulusan yang berbeda, yakni individu yang rapuh karena hanya terampil menyalin perintah (*prompt*) tanpa memahami isi di baliknya, melawan sarjana yang benar-benar menguasai bidang ilmunya dan mampu mengendalikan teknologi secara cerdas untuk memperkuat kualitas karyanya.
+
+### 4.5 Action: Merumuskan Komitmen Praktis yang Terukur dalam Tugas Harian
+
+Sebagai muara dari alur komunikasi tersebut, tahap **Action** mengarahkan mahasiswa pada langkah perubahan perilaku yang konkret dan langsung dapat diterapkan pada tugas perkuliahan berikutnya.
+
+Tindakan tersebut diwujudkan melalui komitmen untuk selalu menyusun kerangka berpikir mandiri sebelum membuka AI, memverifikasi setiap klaim maupun rujukan ke sumber asli, serta berani mempertanggungjawabkan secara lisan maupun tertulis seluruh isi karya yang dikumpulkan.
+
+## 5. Kerangka Kebiasaan Belajar Bertanggung Jawab (Human-First, Human-Last)
+
+Kesadaran yang dibangun melalui pesan TAIDA perlu diterjemahkan ke dalam kebiasaan kerja harian agar tidak berhenti sebagai wacana sesaat. Mahasiswa dapat menerapkan kerangka kerja kendali manusia (*human-first, human-last*) yang memosisikan nalar manusia sebagai titik berangkat sekaligus penentu akhir dalam setiap tugas akademik.
+
+- **Perumusan kerangka mandiri di tahap awal:** Sebelum membuka layanan AI, mahasiswa membiasakan diri membaca materi inti, memetakan persoalan, dan menuliskan kerangka logika penyelesaian di atas catatan pribadi agar arah berpikir tetap lahir dari pemahaman sendiri.
+
+- **Verifikasi silang terhadap sumber primer:** Setiap ringkasan teori, angka statistik, atau kutipan penelitian yang muncul dari asisten AI diperlakukan sebagai dugaan awal yang wajib dikonfirmasi kebenarannya melalui basis data jurnal ilmiah yang kredibel.
+
+- **Pemanfaatan AI sebagai penguji balik argumen:** Alih-alih meminta AI menuliskan jawaban esai atau kode secara utuh, mahasiswa menyusun draf pemikirannya terlebih dahulu lalu meminta AI menunjukkan celah logika atau asumsi yang terlewat dari draf tersebut.
+
+- **Keterbukaan dan akuntabilitas dalam kerja tim:** Setiap anggota kelompok menyepakati batasan pemanfaatan AI sejak awal proyek serta memastikan bahwa tidak ada baris kode maupun paragraf laporan yang dikumpulkan tanpa dipahami sepenuhnya oleh penyusunnya.
+
+- **Refleksi pemahaman pasca-pengerjaan:** Setelah tugas selesai disusun, mahasiswa menguji diri sendiri dengan merangkum kembali inti temuan dan alasan metodologisnya tanpa melihat layar untuk memastikan penguasaan materi yang utuh.
+
+## 6. Implikasi bagi Ekosistem Pembelajaran Perguruan Tinggi
+
+Persoalan ketergantungan mahasiswa terhadap kecerdasan buatan generatif juga membawa pesan penting bagi ekosistem pembelajaran di perguruan tinggi secara keseluruhan. Keberadaan AI menuntut penyesuaian strategi evaluasi akademik dari sekadar menilai kerapian produk akhir menuju penelusuran proses berpikir dan kedalaman pemahaman mahasiswa.
+
+Bentuk evaluasi seperti diskusi lisan, pertahanan argumen di kelas, demonstrasi kode secara langsung, serta portofolio perkembangan pengerjaan tugas menjadi semakin relevan untuk memastikan bahwa capaian nilai benar-benar mencerminkan pertumbuhan kompetensi. Ketika mahasiswa mengetahui bahwa proses berpikir mereka akan diuji secara interaktif, dorongan untuk sekadar menyalin keluaran AI akan berkurang secara alami.
+
+Pada saat yang sama, keterbukaan dialog antara dosen dan mahasiswa mengenai etika penggunaan AI perlu terus diperkuat. Ketika aturan main dirumuskan secara jernih dan mahasiswa dibekali literasi AI kritis sejak awal perkuliahan, teknologi tidak lagi dipandang sebagai jalan pintas untuk menghindari beban belajar, melainkan sebagai sarana pendukung yang memperluas kapasitas eksplorasi ilmiah sivitas akademika.
+
+## 7. Penutup
+
+Gelombang kecerdasan buatan generatif menghadirkan peluang efisiensi yang besar dalam dunia pendidikan tinggi, tetapi sekaligus menguji ketahanan integritas dan kemandirian berpikir mahasiswa. Ketergantungan berlebihan pada jawaban instan mesin, ilusi penguasaan materi, serta masuknya rujukan yang tidak terverifikasi merupakan tantangan akademik nyata yang perlu disikapi dengan kesadaran kritis.
+
+Melalui perancangan pesan yang terstruktur dalam kerangka TAIDA, ajakan untuk kembali memegang kendali penuh atas proses berpikir dapat disampaikan secara lebih membumi, logis, dan menyentuh kebutuhan nyata mahasiswa. Dengan menempatkan kecerdasan buatan sebatas sebagai mitra diskusi dan tetap menjaga disiplin pengujian sumber serta kejujuran intelektual, mahasiswa dapat memanfaatkan kemajuan teknologi secara bijak tanpa kehilangan jati dirinya sebagai pembelajar yang mandiri dan bertanggung jawab.
+
+## Daftar Pustaka
+
+1. Balalle, H., & Pannilage, S. (2025). Reassessing academic integrity in the age of AI: A systematic literature review on AI and academic integrity. *Social Sciences & Humanities Open*, 11, 101299. <https://doi.org/10.1016/j.ssaho.2025.101299>
+
+2. Fiani, F. R., Alim, J. A., & Ulya, Z. (2025). Dampak penggunaan Artificial Intelligence (AI) terhadap kemampuan berpikir kritis mahasiswa. *Jurnal Teknologi Pendidikan dan Pembelajaran*, 3(2), 260–267. <https://jurnal.kopusindo.com/index.php/jtpp/article/view/1200>
+
+3. Kurniasari, P., Mardikaningsih, A., & Sari, R. S. (2025). Dependensi penggunaan kecerdasan buatan (AI) terhadap tugas akademik mahasiswa. *Jurnal Pendidikan Ekonomi dan Ilmu Sosial*, 4(3). <https://doi.org/10.57218/jupeis.Vol4.Iss3.1801>
+
+4. Miao, F., & Holmes, W. (2023). *Guidance for generative AI in education and research*. Paris: UNESCO Publishing. <https://unesdoc.unesco.org/ark:/48223/pf0000386693>
+
+5. Septianingsih, A., dkk. (2026). Analisis etika penggunaan Artificial Intelligence dalam penyusunan tugas kuliah mahasiswa. *JERUMI: Journal of Education Religion Humanities and Multidisciplinary*, 4(1), 219–226. <https://rayyanjurnal.com/index.php/jerumi/article/download/8591/7360/40888>
+
+6. Yualita, P., & Syihabuddin. (2025). Tantangan integritas akademik di era Artificial Intelligence dalam penulisan karya tulis ilmiah mahasiswa. *Jurnal Kajian Bahasa, Sastra dan Pengajaran (KIBASP)*, 9(1), 1–12. <https://journal.ipm2kpe.or.id/index.php/KIBASP/article/view/18187>
