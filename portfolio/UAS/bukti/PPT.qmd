@@ -1,0 +1,508 @@
+---
+pagetitle: "Kemandirian Berpikir dan Integritas Ilmiah Mahasiswa di Era AI Generatif"
+lang: id
+format:
+  revealjs:
+    width: 1280
+    height: 720
+    margin: 0
+    slide-number: true
+    controls: false
+    transition: none
+    theme: default
+    embed-resources: true
+---
+
+```{=html}
+<style>
+:root {
+  --krem: #FAF8F5; --hijau: #1B3B2B; --arang: #1F2421;
+  --terakota: #C85A32; --mustard: #D99B26; --garis: #D9D2C7; --abu: #6B726E;
+}
+.reveal { font-family: Calibri, Lato, Arial, sans-serif; color: var(--arang); font-size: 26px; }
+.reveal-viewport { background-color: var(--krem); }
+.reveal .slides section { text-align: left; padding: 0 80px; box-sizing: border-box; }
+.reveal h1, .reveal h2, .reveal h3 {
+  font-family: Georgia, 'Playfair Display', serif; font-weight: 700;
+  color: var(--arang); line-height: 1.1; text-transform: none; margin: 0;
+}
+.reveal h3 { font-size: 46px; margin-bottom: 40px; max-width: 1000px; }
+.label {
+  font-size: 17px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--terakota); margin: 0 0 14px 0;
+}
+.reveal .slides section p { margin: 0 0 10px 0; line-height: 1.35; }
+.num { font-family: Georgia, serif; font-size: 44px; color: var(--terakota); line-height: 1; margin-bottom: 14px; }
+.head { font-size: 26px; font-weight: 700; margin-bottom: 10px; }
+.rule { border-top: 1px solid var(--garis); padding-top: 22px; }
+.rule-dark { border-top: 1px solid var(--arang); padding-top: 22px; }
+
+/* slide gelap */
+.dark h3, .dark .big { color: var(--krem); }
+.dark { color: #E8E2D6; }
+.dark .label { color: var(--mustard); }
+
+/* judul */
+.cover { padding-top: 90px; }
+.cover .judul { font-family: Georgia, serif; font-weight: 700; font-size: 50px; line-height: 1.1; color: var(--krem); max-width: 1000px; margin-bottom: 36px; }
+.cover .sub { font-size: 28px; color: #E8E2D6; max-width: 800px; }
+.cover .bar { width: 100px; border-top: 3px solid var(--terakota); margin: 50px 0 24px 0; }
+.cover .id { font-size: 24px; font-weight: 700; color: var(--krem); }
+.cover .tim { font-size: 24px; color: #E8E2D6; }
+
+/* pernyataan besar */
+.statement { text-align: center !important; padding-top: 150px !important; }
+.statement .big { font-family: Georgia, serif; font-weight: 700; font-size: 56px; line-height: 1.12; max-width: 980px; margin: 0 auto 40px auto; }
+.statement .bar { width: 100px; border-top: 3px solid var(--terakota); margin: 0 auto 30px auto; }
+.statement .kecil { font-size: 28px; max-width: 800px; margin: 0 auto; }
+
+/* kolom dan baris */
+.row2 { display: flex; gap: 0; }
+.row2 > div { flex: 1; padding: 0 50px; }
+.row2 > div:first-child { padding-left: 0; border-right: 1px solid var(--garis); }
+.row2 > div:last-child { padding-right: 0; }
+.row3 { display: flex; gap: 50px; }
+.row3 > div { flex: 1; }
+.row4 { display: flex; gap: 40px; }
+.row4 > div { flex: 1; }
+.split { display: flex; gap: 90px; }
+.split .kiri { flex: 0 0 380px; }
+.split .kanan { flex: 1; }
+.split .kanan > div { border-top: 1px solid var(--garis); padding: 20px 0 26px 0; }
+
+/* grid 2x2 */
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.grid2 > div { border: 1px solid var(--garis); padding: 28px 32px; }
+.grid2 > div.aksen { border-color: var(--terakota); }
+.grid2 .aksen .head { color: var(--terakota); }
+
+/* baris label TAIDA */
+.taida > div { display: flex; border-top: 1px solid var(--garis); padding: 26px 0; align-items: baseline; }
+.taida .k { flex: 0 0 240px; font-family: Georgia, serif; font-size: 36px; color: var(--terakota); }
+.taida .v { flex: 1; font-size: 28px; }
+
+/* kartu perbandingan */
+.cards { display: flex; gap: 24px; }
+.cards > div { flex: 1; border: 1px solid var(--garis); padding: 26px; }
+.cards > div.kuat { border-color: var(--terakota); }
+.tag { font-size: 15px; font-weight: 700; letter-spacing: 0.2em; color: var(--abu); margin-bottom: 14px; }
+.kuat .tag { color: var(--terakota); }
+.cards .jd { font-family: Georgia, serif; font-size: 30px; font-weight: 700; margin-bottom: 12px; }
+.sidebar { border-left: 1px solid var(--garis); padding-left: 44px; }
+.sidebar .item { display: flex; gap: 16px; margin-bottom: 22px; }
+.sidebar .n { font-family: Georgia, serif; font-size: 30px; color: var(--terakota); line-height: 1.1; }
+
+/* penutup */
+.penutup .kutip { font-family: Georgia, serif; font-weight: 700; font-size: 42px; line-height: 1.15; color: var(--krem); }
+.dark ul { list-style: none; padding: 0; margin: 0; }
+.dark li { padding: 0 0 16px 22px; position: relative; font-size: 28px; }
+.dark li::before { content: ''; position: absolute; left: 0; top: 14px; width: 8px; height: 8px; background: var(--mustard); }
+
+/* pustaka */
+.pustaka { display: grid; grid-template-columns: 1fr 1fr; gap: 0 60px; }
+.pustaka > div { border-top: 1px solid var(--garis); padding: 18px 0 22px 0; font-size: 22px; line-height: 1.35; }
+
+.reveal .slide-number { color: var(--abu); background: transparent; font-size: 16px; }
+</style>
+```
+
+## {.cover background-color="#1B3B2B"}
+
+::: {.label style="color:#D99B26"}
+Tim 08 / Tema 04
+:::
+
+::: judul
+Membangun Kemandirian Berpikir dan Integritas Ilmiah Mahasiswa di Tengah Gelombang AI Generatif
+:::
+
+::: sub
+Strategi komunikasi perubahan perilaku melalui kerangka pesan TAIDA
+:::
+
+::: bar
+:::
+
+::: id
+Tio Christian Doly Silitonga (18225057)
+:::
+
+::: tim
+Tim 08, Tema 04
+:::
+
+## {}
+
+::: label
+01 / Konteks akademik
+:::
+
+::: split
+::: kiri
+### Belajar bergeser dari proses ke hasil
+:::
+
+::: kanan
+::: {}
+::: head
+Tuntutan kuliah
+:::
+Laporan, praktikum, dan proyek kode melatih nalar mandiri.
+:::
+
+::: {}
+::: head
+Hadirnya AI generatif
+:::
+ChatGPT, Claude, dan Gemini memangkas waktu pengerjaan tugas.
+:::
+
+::: {}
+::: head
+Pergeseran kebiasaan
+:::
+Fokus pindah dari memahami proses ke mengejar hasil cepat.
+:::
+:::
+:::
+
+## {.statement .dark background-color="#1B3B2B"}
+
+::: label
+02 / Mengapa larangan tidak cukup
+:::
+
+::: big
+Larangan dan sanksi jarang menyentuh akar kebiasaan belajar.
+:::
+
+::: bar
+:::
+
+::: kecil
+Mahasiswa perlu sadar akan dampak jangka panjang ketergantungan kognitif pada AI.
+:::
+
+## {}
+
+::: label
+03 / Peta masalah I
+:::
+
+### Dua masalah pertama: nalar dan rasa paham
+
+::: row2
+::: {}
+::: num
+01
+:::
+::: head
+Pengalihan beban kognitif
+:::
+Merumuskan masalah diserahkan ke AI, latihan nalar hilang.
+
+Tugas tampak rapi, tetapi sintesis pengetahuan tidak terjadi.
+:::
+
+::: {}
+::: num
+02
+:::
+::: head
+Ilusi kompetensi
+:::
+Bahasa AI yang rapi memberi rasa paham semu.
+
+Runtuh saat ujian tulis atau tanya jawab lisan.
+:::
+:::
+
+## {}
+
+::: label
+03 / Peta masalah II
+:::
+
+### Integritas, fakta, dan kerja tim ikut terganggu
+
+::: row3
+::: rule-dark
+::: num
+01
+:::
+::: head
+Plagiarisme terselubung
+:::
+Kalimat probabilistik AI lolos pemeriksa kemiripan teks biasa.
+:::
+
+::: rule-dark
+::: num
+02
+:::
+::: head
+Halusinasi referensi
+:::
+AI mengarang jurnal dan data dengan nada meyakinkan.
+:::
+
+::: rule-dark
+::: num
+03
+:::
+::: head
+Friksi kerja kelompok
+:::
+Kode mentah AI yang tidak dipahami menghambat penggabungan tim.
+:::
+:::
+
+## {}
+
+::: label
+04 / Akar tekanan di kampus
+:::
+
+### Tiga tekanan yang mendorong ketergantungan
+
+::: grid2
+::: {}
+::: head
+Tenggat waktu
+:::
+Tugas menumpuk, otak memilih jalur hambatan terendah.
+:::
+
+::: {}
+::: head
+Wilayah abu-abu etika
+:::
+Batas mitra diskusi dan pengganti kerja belum jelas.
+:::
+
+::: {}
+::: head
+Fokus produk akhir
+:::
+Nilai hanya melihat dokumen rapi, bukan proses berpikir.
+:::
+
+::: aksen
+::: head
+Akibatnya
+:::
+Jalan pintas darurat berubah menjadi kebiasaan permanen.
+:::
+:::
+
+## {}
+
+::: label
+05 / Strategi pesan TAIDA
+:::
+
+### TAIDA I: dari sasaran ke ketertarikan
+
+::: taida
+::: {}
+::: k
+Target
+:::
+::: v
+Mahasiswa pengguna AI aktif yang belum punya batas kendali pribadi.
+:::
+:::
+
+::: {}
+::: k
+Attention
+:::
+::: v
+Nilai tugas bagus berkat AI, tetapi gagap saat dosen bertanya alasannya.
+:::
+:::
+
+::: {}
+::: k
+Interest
+:::
+::: v
+AI bergeser dari penulis utama menjadi mitra diskusi yang skeptis.
+:::
+:::
+:::
+
+## {}
+
+::: label
+05 / Strategi pesan TAIDA
+:::
+
+### TAIDA II: dari keinginan ke tindakan
+
+::: {style="display:flex; gap:0;"}
+::: {style="flex:1.5; padding-right:44px;"}
+::: label
+Desire
+:::
+
+::: cards
+::: {}
+::: tag
+RAPUH
+:::
+::: jd
+Penyalin prompt
+:::
+Pandai memberi perintah, tidak paham isi jawabannya.
+:::
+
+::: kuat
+::: tag
+KUAT
+:::
+::: jd
+Penguasa bidang
+:::
+Paham konsep dan mengendalikan AI untuk memperkuat karya.
+:::
+:::
+:::
+
+::: {.sidebar style="flex:1;"}
+::: label
+Action
+:::
+
+::: item
+::: n
+1
+:::
+Susun kerangka sendiri sebelum membuka AI.
+:::
+
+::: item
+::: n
+2
+:::
+Cek rujukan ke sumber primer.
+:::
+
+::: item
+::: n
+3
+:::
+Pertanggungjawabkan isi karya lisan dan tulisan.
+:::
+:::
+:::
+
+## {}
+
+::: label
+06 / Kebiasaan kerja
+:::
+
+### Human-First, Human-Last dalam tugas harian
+
+::: row4
+::: rule-dark
+::: num
+01
+:::
+::: head
+Kendali awal
+:::
+Tulis masalah dan kerangka logika di catatan pribadi.
+:::
+
+::: rule-dark
+::: num
+02
+:::
+::: head
+Verifikasi berlapis
+:::
+Anggap keluaran AI hipotesis, cek silang ke jurnal kredibel.
+:::
+
+::: rule-dark
+::: num
+03
+:::
+::: head
+Penguji balik
+:::
+Minta AI mengkritik draf sendiri, bukan menulis jawaban.
+:::
+
+::: rule-dark
+::: num
+04
+:::
+::: head
+Kendali akhir
+:::
+Penyuntingan, uji ulang, dan tanggung jawab tetap di mahasiswa.
+:::
+:::
+
+## {.dark .penutup background-color="#1B3B2B"}
+
+::: label
+07 / Implikasi dan penutup
+:::
+
+::: {style="display:flex; gap:0;"}
+::: {style="flex:1; padding-right:60px;"}
+### Evaluasi perlu menilai proses berpikir {style="margin-bottom:36px;"}
+
+- Diskusi lisan dan pembelaan argumen di kelas.
+- Demonstrasi kode langsung dan portofolio proses.
+- Dialog dosen dan mahasiswa tentang etika AI.
+:::
+
+::: {style="flex:1; border-left:1px solid #C85A32; padding-left:60px; padding-top:20px;"}
+::: label
+Penutup
+:::
+
+::: kutip
+AI bukan untuk ditolak. Nalar dan integritas ilmiah tetap dipegang mahasiswa.
+:::
+:::
+:::
+
+## {}
+
+::: label
+08 / Daftar pustaka
+:::
+
+### Daftar pustaka utama
+
+::: pustaka
+::: {}
+Balalle & Pannilage (2025). Reassessing academic integrity in the age of AI. *Social Sciences & Humanities Open*, 11.
+:::
+
+::: {}
+Miao & Holmes (2023). *Guidance for generative AI in education and research*. UNESCO.
+:::
+
+::: {}
+Fiani dkk. (2025). Dampak penggunaan AI terhadap kemampuan berpikir kritis mahasiswa. *JTPP*, 3(2).
+:::
+
+::: {}
+Septianingsih dkk. (2026). Analisis etika penggunaan AI dalam penyusunan tugas kuliah. *JERUMI*, 4(1).
+:::
+
+::: {}
+Kurniasari dkk. (2025). Dependensi penggunaan AI terhadap tugas akademik mahasiswa. *JUPEIS*, 4(3).
+:::
+
+::: {}
+Yualita & Syihabuddin (2025). Tantangan integritas akademik di era AI dalam karya tulis ilmiah. *KIBASP*, 9(1).
+:::
+:::
