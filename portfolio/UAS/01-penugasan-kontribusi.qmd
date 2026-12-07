@@ -4,11 +4,10 @@ title: "Penugasan dan Kontribusi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
-
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 08, Tema 04 (*AI for Coding & Data Analysis*), Periode UAS Semester I 2026/2027 (Desember 2026), Repositori Resmi: <https://github.com/azral1962/kipp-triune-academic-commons>.
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| `P-C02` (`04.03.02` — *Data Analysis and Result Verification*) | Ditemukan kebutuhan dari 3 profil calon pengguna (mahasiswa pengolah data tugas kuliah, anggota kelompok praktikum/tubes, dan asisten pemeriksa laporan): pengguna sering menempelkan angka korelasi ke AI dan langsung menerima klaim sebab-akibat tanpa mengecek variabel pengganggu maupun dampak metode penanganan data kosong (*imputasi*). | Tio Christian Doly Silitonga (18225057) — Perancang prompt auditor statistik (`v0.1` ke `v0.2`), penguji 4 skenario pada dataset sintetis ($n = 142$), dan penindak lanjut revisi *peer review*[cite: 14, 16]. | PR `#33`: <https://github.com/azral1962/kipp-triune-academic-commons/pull/33> (commit akhir `a855241`) & Review PR `#16`: <https://github.com/azral1962/kipp-triune-academic-commons/pull/16>[cite: 14, 16, 17] | **Merged** ke `azral1962:main`[cite: 14, 16]; semua catatan review selesai ditindaklanjuti tanpa kendala teknis[cite: 16]. |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+Bagian utama yang saya kerjakan adalah penyusunan berkas `topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd`[cite: 14] beserta integrasinya dengan modul keterampilan `S-C02` dan dataset survei akademik sintetis ($n = 142$)[cite: 14, 17]. Perubahan lengkap dapat diperiksa melalui Riwayat Commit pada PR `#33` (`7 commits`, `+242 -45` baris)[cite: 14] dan berkas sumber di <https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd>.
