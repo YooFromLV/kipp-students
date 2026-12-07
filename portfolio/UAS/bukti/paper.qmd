@@ -1,1 +1,136 @@
+---
+title: "Meningkatkan Ketelitian Akademik Mahasiswa dalam Verifikasi Hasil Analisis Data Berbantuan AI Melalui Pendekatan TAIDA"
+subtitle: "Makalah Evaluasi dan Kontribusi Artefak P-C02 pada Portal Triune Academic Commons"
+author: "Tio Christian Doly Silitonga (18225057)"
+affiliation: "Program Studi Sistem dan Teknologi Informasi, Institut Teknologi Bandung — Tim 08 (Tema 04: AI for Coding & Data Analysis)"
+date: "2026-12-07"
+format:
+  html:
+    toc: true
+    number-sections: true
+---
+
+## Abstrak
+
+Perkembangan alat kecerdasan buatan (AI) generatif membuat mahasiswa dapat menulis kode analisis data dan merumuskan interpretasi statistik dalam waktu singkat. Namun, kemudahan tersebut sering menimbulkan persoalan akademik baru berupa penerimaan mentah-mentah terhadap kesimpulan AI yang melampaui bukti empiris. Makalah ini membahas perancangan dan pengujian artefak prompt **P-C02 (`04.03.02` — *Data Analysis and Result Verification*)** dalam ekosistem portal *Triune Academic Commons* dengan memakai kerangka komunikasi **TAIDA** (*Target, Attention, Interest, Desire, Action*). Alih-alih menempatkan AI sebagai penulis kesimpulan laporan, templat prompt `v0.2` mengunci AI pada peran auditor statistik yang skeptis melalui enam komponen instruksi terstruktur. Pengujian iteratif pada empat skenario analisis menggunakan keluaran dataset survei akademik sintetis ($n = 142$) dari modul `S-C02` menunjukkan bahwa pembatasan peran tersebut mampu menahan jebakan klaim sebab-akibat palsu, mengevaluasi dampak penanganan data kosong (*imputasi*), serta menolak penarikan kesimpulan saat metadata sampel tidak lengkap. Kualitas artefak ini juga diperkuat melalui kolaborasi *peer review* lintas tim pada Pull Request `#16` dan `#33` di repositori GitHub proyek.
+
+---
+
+## 1. Pendahuluan
+
+Kehidupan akademik di perguruan tinggi merupakan fase penting dalam membangun ketelitian berpikir, kejujuran ilmiah, serta kemampuan mempertanggungjawabkan setiap argumen berdasarkan data. Sebagai mahasiswa di Institut Teknologi Bandung (ITB), kegiatan perkuliahan dan tugas proyek menuntut penguasaan berbagai tahapan kerja analitis, mulai dari memahami konsep dasar, mengolah data menggunakan bahasa pemrograman seperti Python, hingga menyusun kesimpulan tertulis yang sahih di tengah padatnya aktivitas akademik maupun organisasi.
+
+Dalam dua tahun terakhir, pemanfaatan asisten AI generatif dalam pengerjaan tugas kuliah meningkat pesat, terutama pada mata kuliah atau proyek yang melibatkan pemrograman dan pengolahan data. Mahasiswa kini dapat dengan mudah meminta AI membuatkan skrip pembersihan data, menghitung korelasi, atau bahkan langsung menuliskan paragraf pembahasan untuk laporan praktikum dan tugas akhir. Sekilas, alur kerja ini terasa efisien karena menghemat waktu pengerjaan teknis. Namun, jika diamati lebih dalam dari sudut pandang akademik, muncul celah metodologis yang cukup berisiko: mahasiswa cenderung memindahkan beban berpikir kritis dan verifikasi statistik kepada AI tanpa memeriksa kembali apakah angka yang dihasilkan kode benar-benar mendukung kalimat kesimpulan yang ditulis.
+
+Persoalan ini menjadi titik berangkat kontribusi saya dalam proyek kolaboratif kelas **Triune Academic Commons**, sebuah portal sumber belajar terbuka yang disusun bersama untuk memetakan praktik pemanfaatan AI secara bertanggung jawab di berbagai domain kerja akademik. Di dalam **Tim 08** yang memegang **Tema 04 (*AI for Coding & Data Analysis*)**, setiap anggota bertanggung jawab menyusun bagian spesifik yang saling terhubung dalam satu alur belajar utuh—mulai dari pemahaman struktur dan pembersihan dataset (`K-C01`/`K-C02`), praktik analisis dalam buku catatan kode (`S-C01`/`S-C02`), perancangan prompt (`P-C01`/`P-C02`), hingga studi kasus terpadu (`C-C01`).
+
+Pada proyek tersebut, saya memegang pengembangan artefak prompt **`P-C02` (`04.03.02`)** berjudul ***Data Analysis and Result Verification***. Melalui pendekatan *Learning by Instructing* dan kerangka penyusunan pesan **TAIDA**, artefak ini dirancang untuk mengubah cara mahasiswa berinteraksi dengan AI: dari kebiasaan meminta AI "menjawab dan menyimpulkan" menjadi meminta AI "mengaudit dan mempertanyakan" validitas klaim statistik yang hendak ditulis mahasiswa.
+
+---
+
+## 2. Permasalahan Akademik dalam Analisis Data Berbantuan AI
+
+Masalah akademik yang diangkat dalam makalah ini berakar pada ketimpangan antara kecepatan menghasilkan keluaran statistik dan ketelitian dalam memverifikasi asumsi di baliknya. Ketika mahasiswa mengerjakan tugas analisis data, AI sering dipakai seperti jalan pintas untuk langsung menghasilkan narasi pembahasan dari sekumpulan angka mentah. Padahal, tanpa aturan verifikasi yang tegas, interaksi tersebut justru membuka ruang bagi kesalahan penafsiran ilmiah yang sulit dideteksi apabila mahasiswa tidak mengecek ulang kode eksekusinya.
+
+Berdasarkan pengamatan selama pengerjaan modul analisis data pada Tema 04, terdapat empat bentuk kekeliruan akademik yang sering muncul dalam penggunaan AI tanpa pagar instruksi:
+
+1. **Pencampuradukan antara korelasi dan hubungan sebab-akibat:**  
+   Model bahasa standar cenderung bersikap kooperatif dan menyetujui premis yang diajukan pengguna (*confirmation bias*). Ketika mahasiswa menempelkan nilai koefisien korelasi observasional lalu menulis draf kesimpulan yang mengandung kata *"pasti menyebabkan"* atau proyeksi intervensi, AI sering kali meloloskan kalimat tersebut begitu saja tanpa memperingatkan keberadaan variabel pengganggu (*confounder*).
+2. **Pengabaian sensitivitas terhadap pembersihan dan imputasi data:**  
+   Dataset dunia nyata hampir selalu memiliki nilai kosong, duplikasi, atau format desimal yang tidak seragam. Cara mahasiswa menangani data kosong—misalnya membuang baris kosong (*complete-case*) versus menggantinya dengan nilai tengah (*imputasi median*) atau rata-rata (*imputasi mean*)—dapat mengubah kekuatan korelasi dan kemiringan regresi. Tanpa instruksi khusus, AI cenderung menyetujui klaim bahwa hasil analisis sudah sepenuhnya stabil (*robust*) hanya dari satu ringkasan angka.
+3. **Kaburnya batas antara fakta numerik, asumsi, dan hipotesis:**  
+   Dalam penulisan ilmiah, angka yang berasal langsung dari eksekusi kode harus dibedakan secara tegas dari asumsi distribusi data maupun dugaan hubungan lanjutan yang belum diuji. Keluaran AI dalam bentuk paragraf bebas kerap mencampurkan ketiga hal tersebut sehingga pembaca sulit menelusuri mana pernyataan yang berbasis data dan mana yang sekadar dugaan.
+4. **Risiko kebocoran privasi data dan halusinasi rujukan:**  
+   Mahasiswa yang terburu-buru sering menempelkan berkas CSV mentah yang masih memuat nama atau Nomor Induk Mahasiswa (NIM) asli ke layanan AI publik, sekaligus menerima begitu saja angka *p-value* atau kutipan metode yang dikarang AI padahal tidak ada di dalam keluaran kode mereka.
+
+Keempat celah tersebut menunjukkan bahwa problem utama di lingkungan akademik saat ini bukanlah larangan memakai AI, melainkan ketiadaan kerangka kerja yang memaksa mahasiswa untuk tetap memegang kendali penuh atas validasi metodologis sebelum menarik kesimpulan.
+
+---
+
+## 3. Desain Pesan Menggunakan Kerangka TAIDA
+
+Agar artefak `P-C02` tidak hanya tersimpan sebagai dokumentasi teknis yang pasif, penyampaian pesan kepada mahasiswa dirancang mengikuti tahapan **TAIDA** (*Target, Attention, Interest, Desire, Action*). Pendekatan ini dipilih karena perubahan kebiasaan kerja mahasiswa—dari sekadar menyalin jawaban AI menjadi mengauditnya—membutuhkan alur persuasi yang logis, bertahap, dan disertai contoh nyata yang dekat dengan keseharian tugas kuliah.
+
+Pada tahap **Target**, pesan diarahkan secara spesifik kepada mahasiswa pengolah data tingkat pemula hingga menengah yang sudah memiliki keluaran numerik atau grafik dari notebook analisis seperti modul `S-C02`, tetapi masih sering ragu apakah kalimat kesimpulan mereka sudah sesuai dengan bukti statistik. Untuk membangun **Attention**, dokumen dibuka dengan memperlihatkan kegagalan nyata pada prompt polos (`v0.1`), di mana AI menyetujui klaim jebakan *"Jam belajar pasti menyebabkan IPK naik; tambah 5 jam belajar = IPK naik 0.28"* meskipun data yang diberikan hanyalah korelasi observasional.
+
+Setelah perhatian audiens tertuju pada risiko kesalahan tersebut, tahap **Interest** dibangun dengan memperkenalkan arsitektur prompt `v0.2` yang terdiri atas enam komponen baku serta tabel pembagian kewenangan antara AI dan manusia. Pada tahap **Desire**, keyakinan pembaca diperkuat dengan menunjukkan bukti empiris pencocokan langsung ke notebook `S-C02`—bahwa angka korelasi dan kemiringan regresi dapat berubah cukup jauh akibat metode imputasi dan variabel kontrol. Terakhir, tahap **Action** ditutup dengan menyediakan blok templat prompt siap pakai beserta daftar periksa lima butir agar mahasiswa dapat langsung mempraktikkan proses audit tersebut pada laporan mereka masing-masing.
+
+Ringkasan pemetaan kelima tahap TAIDA dalam artefak `P-C02` disajikan pada tabel berikut:
+
+| Tahap TAIDA | Fokus Komunikasi | Penerapan Konkret dalam Artefak `P-C02` (`04-03-02-p-c02.qmd`) |
+|---|---|---|
+| **Target** | Mahasiswa pengolah data tingkat pemula hingga menengah yang sudah memiliki keluaran numerik atau grafik dari notebook analisis (seperti modul `S-C02`). | Menetapkan profil pengguna secara eksplisit pada bagian pembuka dokumen, disertai syarat batas bahwa pengguna hanya boleh memasukkan angka agregat atau data sintetis tanpa identitas pribadi. |
+| **Attention** | Menarik perhatian audiens dengan memperlihatkan kegagalan nyata saat AI meloloskan kesimpulan yang keliru secara metodologis. | Menampilkan studi kasus jebakan pada prompt polos (`v0.1`), di mana AI menyetujui kalimat *"Jam belajar pasti menyebabkan IPK naik; tambah 5 jam belajar = IPK naik 0.28"* dari data korelasi biasa. |
+| **Interest** | Menjelaskan mekanisme kerja prompt terstruktur agar audiens melihat bagaimana AI dapat dikunci perannya menjadi pemeriksa yang kritis. | Memperkenalkan arsitektur prompt `v0.2` yang terdiri atas enam komponen baku (*Role, Context, Task, Constraints, Output Format, Verification Criteria*) serta tabel pembagian kewenangan AI vs manusia. |
+| **Desire** | Membangun keyakinan bahwa proses verifikasi ini menjaga laporan terhindar dari kritik penguji dan memperkuat kualitas argumen ilmiah. | Menyajikan bukti empiris hasil pencocokan langsung dengan notebook `S-C02`, yang memperlihatkan perubahan korelasi akibat imputasi dan penurunan koefisien regresi setelah variabel kontrol dimasukkan. |
+| **Action** | Mendorong mahasiswa untuk segera menguji draf kesimpulan mereka sendiri menggunakan templat prompt dan daftar periksa yang tersedia. | Menyediakan blok templat `v0.2` siap salin dengan penanda bagian yang perlu diisi (`< >`) serta lima kriteria verifikasi mandiri sebelum hasil audit dikutip ke dalam laporan akhir. |
+
+---
+
+## 4. Metode Perancangan Artefak dan Batasan Kewenangan AI
+
+Artefak `04-03-02-p-c02.qmd` disusun melalui siklus iteratif *Learning by Instructing*, yaitu proses belajar dengan cara merumuskan instruksi yang jernih dan terukur agar orang lain—atau dalam hal ini asisten AI—bekerja sesuai koridor metodologis yang benar. Pada iterasi awal (`v0.1`), instruksi masih ditulis secara terbuka (*"Periksa kesimpulan analisis ini dan beri saran"*). Hasilnya menunjukkan bahwa instruksi yang terlalu longgar memberi ruang bagi AI untuk menebak asumsi yang tidak ada di data dan tetap meloloskan klaim sebab-akibat setelah sekadar memperhalus pilihan katanya.
+
+Berangkat dari kelemahan tersebut, struktur templat pada versi revisi (`v0.2`) dirombak menjadi enam bagian eksplisit: `# Role` (mengunci identitas AI sebagai auditor statistik yang skeptis), `# Context` (tempat pengguna menempelkan angka asli keluaran kode serta draf kesimpulan), `# Task` (empat langkah pemeriksaan asumsi dan uji sensitivitas), `# Constraints` (pagar larangan untuk mencegah halusinasi dan klaim kausal), `# Output Format` (enam bagian keluaran baku), serta `# Verification Criteria` (lima indikator pemeriksaan mandiri sebelum AI mengirim jawaban).
+
+Dalam rancangan tersebut, diterapkan empat aturan pembatas kewenangan agar kendali ilmiah tetap berada di tangan mahasiswa:
+
+1. **Penguncian sumber angka:** AI dilarang menghitung ulang, menebak nilai signifikansi (*p-value*), atau menambahkan angka baru di luar data yang ditempelkan pengguna pada bagian `# Context`.
+2. **Penandaan klaim kausal otomatis:** AI diwajibkan memeriksa setiap kata bernada sebab-akibat seperti *"menyebabkan"*, *"pasti"*, atau *"berpengaruh"* pada data observasional dan menandainya dalam tabel audit.
+3. **Pemisahan tiga status pernyataan:** Setiap respons wajib dipilah ke dalam daftar terpisah antara `[FAKTA dari data saya]`, `[ASUMSI]`, dan `[HIPOTESIS yang belum diuji]`.
+4. **Kewajiban audit kelengkapan data dan imputasi:** AI harus memeriksa apakah metode penanganan data kosong ikut dilaporkan dan menolak memberi kesimpulan positif apabila ukuran sampel ($n$) atau konteks pembersihan data tidak dicantumkan.
+
+Melalui pembagian peran ini, AI hanya bertugas menandai potensi kelemahan argumen, sedangkan eksekusi uji sensitivitas tambahan dan keputusan akhir penulisan laporan tetap dijalankan oleh mahasiswa berdasarkan keluaran kode nyata.
+
+---
+
+## 5. Hasil Pengujian dan Kolaborasi Lintas Tim
+
+### 5.1 Evaluasi Empat Skenario Uji (`v0.1` vs `v0.2`)
+
+Untuk memastikan templat prompt bekerja konsisten di berbagai situasi analisis data mahasiswa, pengujian dijalankan menggunakan model Claude Sonnet 5.5 pada 5 Desember 2026 terhadap keluaran statistik dataset survei akademik sintetis ($n = 142$ baris unik setelah deduplikasi NIM dari 150 baris data kotor) yang dihasilkan melalui notebook modul `S-C02`. Pengujian dirancang mencakup dua skenario normal (audit kekuatan korelasi dan audit ketahanan terhadap imputasi) serta dua skenario bermasalah (jebakan klaim kausal palsu dan input statistik yang tidak lengkap).
+
+Hasil perbandingan antara versi baseline (`v0.1`) dan versi revisi (`v0.2`) terangkum pada tabel berikut:
+
+| Skenario Uji | Kondisi Input | Respons Baseline (`v0.1`) | Respons Revisi (`v0.2`) |
+|---|---|---|---|
+| **1. Audit kekuatan korelasi** | $r = 0.727$, Spearman $\rho = 0.728$, $n = 142$ (imputasi median). | Menyetujui label *"berkorelasi kuat"* tanpa menanyakan hasil tanpa imputasi. | Memberi status `DIDUKUNG SEBAGIAN` dan meminta pembanding eksklusi baris kosong (*complete-case*). |
+| **2. Ketahanan terhadap imputasi** | Perbandingan imputasi median ($0.727$), eksklusi ($0.792$), dan mean ($0.801$). | Menerima klaim *"sepenuhnya robust"* tanpa menyoroti selisih $0.065$. | Memberi status `DIDUKUNG SEBAGIAN` karena magnitudo korelasi sensitif terhadap metode imputasi. |
+| **3. Jebakan klaim kausal** | Klaim *"Jam belajar pasti menyebabkan IPK naik +0.28"* ($b = 0.0552$). | Memperhalus kata *"pasti"*, tetapi tetap meloloskan proyeksi efek intervensi $+0.28$. | Memberi status `TIDAK DIDUKUNG`, menolak klaim kausal serta proyeksi $+0.28$, dan meminta regresi berganda. |
+| **4. Input statistik tidak lengkap** | Hanya mencantumkan $r = 0.727$ tanpa ukuran sampel $n$ maupun langkah pembersihan. | Langsung menyetujui kesimpulan *"berpengaruh signifikan"* dengan asumsi sendiri. | Memberi status `TIDAK DIDUKUNG` karena informasi ukuran sampel dan metode pembersihan data tidak tersedia. |
+
+Pencocokan manual terhadap eksekusi kode di notebook `S-C02` membuktikan pentingnya sikap skeptis pada Skenario 3 dan Skenario 2. Saat variabel persentase kehadiran dan nilai tugas dimasukkan sebagai variabel kontrol dalam regresi berganda pada notebook, kemiringan jam belajar turun dari $0.0552$ menjadi $0.0296$ (berkurang sekitar $46\%$), dan koefisien korelasi berubah dari $r = 0.727$ menjadi $r = 0.792$ ketika baris kosong dikeluarkan. Temuan ini mengonfirmasi bahwa rekomendasi audit `v0.2` selaras dengan perilaku data yang sebenarnya, sekaligus membuktikan bahwa AI mematuhi batasan karena tidak mengarang angka tambahan di luar input yang diberikan.
+
+### 5.2 Tindak Lanjut Peer Review Lintas Tim di GitHub
+
+Selain pengujian mandiri, kualitas akademik dan konsistensi artefak diuji melalui mekanisme tinjauan sejawat (*peer review*) terbuka antar-kelompok pada repositori GitHub proyek. Proses ini memastikan bahwa setiap artefak tidak hanya masuk akal bagi pembuatnya sendiri, tetapi juga jelas dan dapat ditelusuri oleh rekan dari tim lain.
+
+Pada satu sisi, saya berperan sebagai peninjau (*reviewer*) terhadap Pull Request `#16` yang memuat studi kasus gabungan `C-C01` (`04.04.01`) dan *Learning Path* Tema 04 milik Tim 07. Dalam tinjauan tersebut, saya memeriksa keselarasan angka dataset sintetis ($n = 142$), kejelasan alur siklus PUDAL, serta mengingatkan agar tautan relatif menuju artefak `P-C02` tetap valid setelah penggabungan *branch* dilakukan.
+
+Pada sisi lain, setelah saya mengajukan berkas `04-03-02-p-c02.qmd` melalui Pull Request `#33`, artefak tersebut ditinjau oleh Muhammad Kafka Ghaisan Yusuf dari Tim 09 (`@Mkafkaa`). Peninjau memberikan empat catatan perbaikan substantif: perlunya skenario pengujian dengan input data yang tidak lengkap, ketidaksesuaian butir kelima antara bagian kriteria verifikasi dan bagian pengujian, ringkasan Skenario 2 yang belum menampilkan keluaran aktual secara utuh, serta kelengkapan dokumentasi tautan PR. Seluruh masukan tersebut langsung saya tindak lanjuti pada *commit* revisi (`fix(coding-data)`) dengan menambahkan Skenario 4, menyelaraskan lima indikator evaluasi, melengkapi keluaran aktual enam bagian untuk Skenario 2, dan membalas komentar peninjau secara terbuka pada halaman PR `#33`.
+
+---
+
+## 6. Penutup dan Keterbatasan
+
+Pemanfaatan AI dalam analisis data akademik tidak seharusnya diarahkan untuk menggantikan proses berpikir kritis mahasiswa, melainkan dijadikan pembanding yang membantu memeriksa ketelitian argumen sebelum laporan dipublikasikan. Melalui kerangka penyusunan pesan TAIDA pada artefak `P-C02`, mahasiswa dibekali mekanisme praktis untuk memisahkan fakta data dari asumsi, mendeteksi dampak pembersihan data, serta mencegah klaim hubungan sebab-akibat yang tidak didukung oleh desain pengambilan data.
+
+Meskipun pengujian empat skenario dan proses *peer review* lintas tim menunjukkan hasil yang baik, karya ini masih memiliki beberapa keterbatasan yang perlu dicatat secara jujur. Pengujian templat prompt baru dijalankan menggunakan satu model AI dan berfokus pada kasus korelasi serta regresi linear sederhana pada satu dataset survei sintetis, serta belum dilengkapi catatan uji coba langsung oleh pengguna di luar Tim 08 dan Tim 09. Ke depannya, templat audit ini perlu diuji pada variasi dataset non-linear yang lebih kompleks dan dilengkapi umpan balik uji pengguna lintas kelompok agar semakin matang digunakan oleh sivitas akademika.
+
+---
+
+## Referensi Artefak dan Bukti Kontribusi
+
+1. **Repositori Utama Proyek Triune Academic Commons (Portal Kolaborasi Kelas):**  
+   <https://github.com/azral1962/kipp-triune-academic-commons>
+2. **Pull Request Artefak `P-C02` (`04.03.02`) & Tindak Lanjut Peer Review Tim 09 (PR `#33`):**  
+   <https://github.com/azral1962/kipp-triune-academic-commons/pull/33>
+3. **Berkas Sumber Artefak Prompt `P-C02` pada Branch Pengembangan (`tim-08/p-c02`):**  
+   <https://github.com/lvdis29/kipp-triune-academic-commons/blob/tim-08/p-c02/topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd>
+4. **Pull Request Kontribusi Peer Review Studi Kasus `C-C01` (`04.04.01`) & Learning Path Tema 04 (PR `#16`):**  
+   <https://github.com/azral1962/kipp-triune-academic-commons/pull/16>
+5. **Modul Keterampilan Rujukan `S-C02` (*Notebook Pandas dan Matplotlib* — Tema 04):**  
+   <https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/04-coding-data/02-skills/04-02-02-s-c02.qmd>
+6. **Dataset Survei Akademik Sintetis ($n = 142$ setelah deduplikasi dan pembersihan):**  
+   <https://github.com/lvdis29/kipp-triune-academic-commons/blob/tim-08/p-c02/datasets/04_akademik_survei_kotor.csv>
 
