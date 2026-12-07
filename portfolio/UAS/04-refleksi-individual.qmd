@@ -4,12 +4,9 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+## Tio Christian Doly Silitonga — 18225057
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
-
-## [Nama — NIM]
-
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Merancang, menguji, dan mendokumentasikan artefak prompt `P-C02` (`04.03.02` — *Data Analysis and Result Verification*) untuk Tema 04 (*AI for Coding & Data Analysis*) pada portal *Triune Academic Commons* melalui PR `#33` (<https://github.com/azral1962/kipp-triune-academic-commons/pull/33>, status: **Merged** `a855241`)[cite: 14, 16]. Selain itu, saya melakukan *peer review* terhadap studi kasus `C-C01` dan *Learning Path* Tema 04 pada PR `#16` (<https://github.com/azral1962/kipp-triune-academic-commons/pull/16>)[cite: 17] serta menyusun makalah UAS (`bukti/paper.qmd`) dan dek presentasi berbasis kerangka TAIDA[cite: 17].
+- **Komunikasi dan kolaborasi:** Tinjauan sejawat dari Muhammad Kafka Ghaisan Yusuf (`@Mkafkaa`, Tim 09) pada PR `#33`[cite: 15] mengubah sudut pandang saya dalam merancang instruksi AI. Awalnya saya hanya menguji kasus di mana angka statistik sudah lengkap, tetapi masukan peninjau membuat saya menyadari pentingnya menguji skenario saat pengguna memberikan data yang tidak lengkap (tanpa ukuran sampel $n$)[cite: 16] agar AI tidak mengarang asumsi sendiri.
+- **Integritas AI:** Dalam pengerjaan proyek dan tugas perkuliahan, saya menerapkan prinsip *Human-First, Human-Last*[cite: 17]. AI digunakan sebatas untuk simulasi pengujian prompt, *brainstorming* awal, dan tata letak presentasi, sedangkan perumusan argumen, verifikasi angka statistik pada notebook Python, penyuntingan gaya bahasa agar bebas dari pola klise AI, serta keputusan akhir tetap dikerjakan dan dipertanggungjawabkan secara mandiri[cite: 17]. Saya menolak keluaran AI yang meloloskan klaim sebab-akibat tanpa uji variabel kontrol[cite: 17].
+- **Pembelajaran:** Perubahan terbesar yang saya alami adalah bergeser dari kebiasaan memakai AI untuk mempercepat penulisan jawaban menjadi memakai AI sebagai mitra diskusi skeptis yang menguji kelemahan draf saya sendiri[cite: 17]. Langkah perbaikan nyata ke depan adalah selalu menyertakan pemeriksaan sensitivitas data kosong dan variabel kontrol sebelum menuliskan kesimpulan kuantitatif pada setiap laporan maupun tugas besar perkuliahan[cite: 17].
