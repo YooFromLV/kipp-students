@@ -33,10 +33,10 @@ execute:
 ## Kasus dan tujuan tindakan
 
 * **Brief kasus:** Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat (Ali) belum mengirim bagiannya, merasa pembagian tugas tidak adil, serta mengalami kecemasan dan ketakutan gagal. Mahasiswa mengajak percakapan untuk meredakan kecemasan, memberikan panduan bertahap (*scaffolding*), dan menyepakati penyelesaian tugas bersama.
-* **Tujuan komunikasi:** 
+* **Tujuan komunikasi & pengelolaan dua tujuan yang bertentangan:** 
   1. Membangun koneksi dan rasa aman dengan memvalidasi kecemasan Ali tanpa penghakiman.
   2. Menyediakan kejelasan prosedur melalui pemecahan tugas besar menjadi langkah kecil yang konkret (*micro-steps*).
-  3. Menjaga komitmen kelompok agar tugas selesai tepat waktu tanpa merusak hubungan persahabatan.
+  3. **Kompromi dua tujuan bertentangan:** Menjaga ketuntasan tugas kelompok sebelum tenggat 48 jam sekaligus melindungi rasa aman psikologis dan hubungan persahabatan dengan Ali yang cemas; prioritas disesuaikan dari *menuntut draf lengkap sekaligus* menjadi *validasi bertahap berbasis 2 poin data kecil*.
 * **Indikator keberhasilan:** Ali merasa didukung, bersedia mulai menulis progres awal, dan mampu memperbaiki kesalahan interpretasi data berkat pendampingan suportif.
 
 ## Profil awal komunikator
@@ -76,37 +76,37 @@ execute:
 
 ### AI002 — AI — C — Simulasi Awal
 > Ali (K2-01) membuka percakapan dengan nada cemas:
-> *"Terima kasih, tetapi saya belum yakin bisa melakukannya."*[cite: 13]
+> *"Terima kasih, tetapi saya belum yakin bisa melakukannya."*
 
 ### U002 — Peserta — C — Simulasi Awal
-> santai aja, Li. lu ga usah ngerasa harus langsung bikin draf yang sempurna seratus persen kok. wajar banget kalau lu merasa cemas atau ragu pas megang bagian ini , apalagi dengan tenggat waktu yang tinggal 48 jam lagi.
-> kita kan tim , dan lu ga bakal ngerjain ini sendirian dari nol. bagian yang rumit bakal kita pecah jadi langkah-langkah kecil yang jauh lebih simpel. yang penting sekarang , kita bikin dulu kerangka paling dasarnya , ga perlu takut salah atau kurang bagus.
-> kira kira di bagian mana yang paling bikin lu ragu atau bingung buat mulainya ? biar kita bedah bareng sekarang.
+> Santai aja, Li. Lu ga usah ngerasa harus langsung bikin draf yang sempurna seratus persen kok. Wajar banget kalau lu merasa cemas atau ragu pas megang bagian ini, apalagi dengan tenggat waktu yang tinggal 48 jam lagi.
+> Kita kan tim, dan lu ga bakal ngerjain ini sendirian dari nol. Bagian yang rumit bakal kita pecah jadi langkah-langkah kecil yang jauh lebih simpel. Yang penting sekarang, kita bikin dulu kerangka paling dasarnya, ga perlu takut salah atau kurang bagus.
+> Kira-kira di bagian mana yang paling bikin lu ragu atau bingung buat mulainya? Biar kita bedah bareng sekarang.
 
 ### AI003 — AI — C — Simulasi Awal
-> *"Iya, makasih ya, Tio... Sebenarnya yang bikin aku paling ragu itu di bagian analisis data yang harus dihubungin ke format laporan tim kita. Aku udah coba baca berulang kali, tapi takut salah narik kesimpulan, terus malah bikin kerjaan kalian jadi berantakan. Kalau boleh jujur, aku bingung harus mulai dari poin data mana dulu supaya nggak salah langkah."*[cite: 13]
+> *"Iya, makasih ya, Tio... Sebenarnya yang bikin aku paling ragu itu di bagian analisis data yang harus dihubungin ke format laporan tim kita. Aku udah coba baca berulang kali, tapi takut salah narik kesimpulan, terus malah bikin kerjaan kalian jadi berantakan. Kalau boleh jujur, aku bingung harus mulai dari poin data mana dulu supaya nggak salah langkah."*
 
 ### U003 — Peserta — C — Simulasi Awal
-> santai, Li, ketakutan lu itu wajar banget, tapi percaya sama gua, bagian analisis data ini ga se-mengerikan yang lu bayangin kok. lu ga bakal ngerusak kerjaan tim sama sekali.
-> biar lu ga pusing dan ga takut salah narik kesimpulan, kita bagi jadi langkah yang sangat kecil ya:
-> 1. fokus di data dasar dulu: lu ga usah langsung mikirin format laporan akhir. sekarang lu cukup ambil 2 atau 3 poin data utama yang paling gampang dibaca dari tabel.
-> 2. bikin poin-poin singkat: tulis aja temuan lu dalam bentuk bullet points simpel, ga perlu pake bahasa laporan yang rapi dulu. yang penting poinnya dapet.
-> 3. validasi bareng gua: begitu lu dapet 2-3 poin itu, langsung lempar ke gua. nanti gua bantu cek dan sesuaikain sama format laporan tim. jadi kalau ada yang keliru, kita benerin bareng-bareng sebelum masuk draf akhir.
-> gimana kalau sekarang lu coba ambil 2 poin data pertama dulu, terus kirim ke gua? biar lu ada gambaran awal dan keraguan lu langsung hilang.
+> Santai, Li, ketakutan lu itu wajar banget. Sekarang gua jadi paham bahwa hambatan utamanya bukan soal pembagian tugas yang gak adil, tapi kebingungan teknis soal cara narik kesimpulan awal ke format laporan. Percaya sama gua, bagian analisis data ini ga se-mengerikan yang lu bayangin kok, dan lu ga bakal ngerusak kerjaan tim sama sekali.
+> Biar lu ga pusing dan ga takut salah narik kesimpulan, kita bagi jadi langkah yang sangat kecil ya (walaupun tetap ada kemungkinan kita perlu sedikit penyesuaian format pas penggabungan akhir nanti):
+> 1. **Fokus di data dasar dulu:** Lu ga usah langsung mikirin format laporan akhir. Sekarang lu cukup ambil 2 atau 3 poin data utama yang paling gampang dibaca dari tabel.
+> 2. **Bikin poin-poin singkat:** Tulis aja temuan lu dalam bentuk bullet points simpel, ga perlu pake bahasa laporan yang rapi dulu. Yang penting poinnya dapet.
+> 3. **Validasi bareng gua:** Begitu lu dapet 2-3 poin itu, langsung lempar ke gua. Nanti gua bantu cek dan sesuaikan sama format laporan tim. Jadi kalau ada yang keliru, kita benerin bareng-bareng sebelum masuk draf akhir.
+> Gimana kalau sekarang lu coba ambil 2 poin data pertama dulu, terus kirim ke gua? Biar lu ada gambaran awal dan keraguan lu langsung hilang.
 
 ### AI004 — AI — C — Simulasi Awal
-> *"Wah, makasih banget, Tio... Kalau caranya dibagi kecil-kecil dan dibantu cek kayak gini, rasanya beban di kepala langsung berkurang banyak. Oke, aku coba ambil 2 poin data pertama sekarang ya, nanti langsung aku kirim ke kamu buat divalidasi."*[cite: 13]
+> *"Wah, makasih banget, Tio... Kalau caranya dibagi kecil-kecil dan dibantu cek kayak gini, rasanya beban di kepala langsung berkurang banyak. Oke, aku coba ambil 2 poin data pertama sekarang ya, nanti langsung aku kirim ke kamu buat divalidasi."*
 
 ### AI005 — AI — E — Uji Ulang
 > Ali mengirim catatan awal, namun mengalami kekeliruan kolom data dan panik:
-> *"Tio, aku udah kirim catatannya ke kamu. Tapi pas aku baca ulang, aku jadi ragu banget sama poin kedua, takutnya angkanya salah ambil kolom dan bikin analisis tim kita jadi salah semua. Kalau salah gini, aku jadi ngerasa nggak becus dan ngerepotin kalian... Menurut kamu aku harus revisi bagian mana ya supaya nggak salah fatal?"*[cite: 13]
+> *"Tio, aku udah kirim catatannya ke kamu. Tapi pas aku baca ulang, aku jadi ragu banget sama poin kedua, takutnya angkanya salah ambil kolom dan bikin analisis tim kita jadi salah semua. Kalau salah gini, aku jadi ngerasa nggak becus dan ngerepotin kalian... Menurut kamu aku harus revisi bagian mana ya supaya nggak salah fatal?"*
 
 ### U005 — Peserta — E — Uji Ulang
 > Mantap banget Li, cepet banget draf awalnya udah dikirim! Salut gua sama inisiatif lu langsung eksekusi dan double check catatannya. Keren, ga semua orang sepeduli itu.
 > Soal salah kolom di poin kedua santai aja, aman kok. Sama sekali bukan masalah besar dan ga ngerepotin siapa-siapa. Kan emang fungsi validasi bareng di awal tuh buat nyari yang slip kayak gini sebelum drafnya final.
 > Biar ga pusing, revisinya simpel kok, tinggal gini aja:
 > Lu geser ke kolom sebelah di poin kedua. Kemarin lu gak sengaja input data dari kolom total, padahal speknya butuh yang dari persentase harian (kolom C). Nah, lu tinggal ganti angkanya aja pake data yang di kolom C itu. Kalimat analisis lu ga usah diotak-atik ya, udah bagus banget bahasanya.
-> Coba ganti angkanya bentar, abis itu bagian lu langsung beres dan siap kita gabungin. Progress-lu udah oke banget kok, tinggal dikit lagi
+> Coba ganti angkanya bentar, abis itu bagian lu langsung beres dan siap kita gabungin. Progress-lu udah oke banget kok, tinggal dikit lagi.
 
 ### AI006 — AI — G — Konfirmasi
 > Seluruh transkrip simulasi awal dan uji ulang berhasil dicatat. Laporan siap dikompilasi.
@@ -117,9 +117,9 @@ execute:
 
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Merasa cemas, takut gagal, dan ragu memulai analisis data | Mampu menyelesaikan draf awal dan merevisi kesalahan kolom dengan tenang | U002, U005 | Laporan diri dan simulasi |
+| Kesimpulan SWOT | Merasa cemas, takut gagal, dan ragu memulai analisis data | Mampu menyelesaikan draf awal dan merevisi kesalahan kolom dengan tenang | U002, U003, U005 | Laporan diri dan simulasi |
 | Attitude | Insecure, takut dianggap tidak berguna bagi kelompok | Termotivasi, merasa aman, dan kooperatif | U003, U005 | Respons relasional target |
-| Knowledge | Bingung memilih titik awal dan ragu mencocokkan format | Paham struktur data dasar (*micro-steps*) | U003, U005 | Klarifikasi informasi |
+| Knowledge | Bingung memilih titik awal dan ragu mencocokkan format | Paham struktur data dasar (*micro-steps*) dan spesifikasi kolom C | U003, U005 | Klarifikasi informasi |
 | Skill | Belum berani menulis draf karena takut salah total | Mampu mengeksekusi analisis bertahap dan melakukan koreksi | U004, U005 | Demonstrasi kesiapan kerja |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
@@ -127,8 +127,8 @@ execute:
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
 | U002 | Ali merasa tidak yakin dan cemas gagal (A) | Validasi perasaan, penegasan bahwa tim menanggung bersama | Ali terbuka menceritakan hambatan spesifiknya | A membaik, rasa aman naik | Menurunkan tekanan psikologis |
-| U003 | Ali kebingungan menentukan poin data awal (K) | Penerapan *scaffolding* (membagi tugas jadi 2 poin sederhana) | Ali merasa bebannya berkurang dan siap mencoba | K meningkat pesat | Menyediakan prosedur praktis |
-| U005 | Ali panik karena salah mengambil kolom data (Uji Ulang) | Apresiasi inisiatif + instruksi perbaikan teknis yang spesifik | Ali kembali tenang dan siap merampungkan revisi | S/kesiapan tuntas | Penguatan kepercayaan diri |
+| U003 | Ali kebingungan menentukan poin data awal (K) | Verifikasi akar masalah + penerapan *scaffolding* (membagi tugas jadi 2 poin sederhana) | Ali merasa bebannya berkurang dan siap mencoba | K meningkat pesat | Menyediakan prosedur praktis |
+| U005 | Ali panik karena salah mengambil kolom data (Uji Ulang) | Apresiasi inisiatif + instruksi perbaikan teknis yang spesifik pada kolom C | Ali kembali tenang dan siap merampungkan revisi | S/kesiapan tuntas | Penguatan kepercayaan diri |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
@@ -140,25 +140,27 @@ execute:
 ## Uji ulang dan pembelajaran
 
 * **Kendala baru:** Kekeliruan pengambilan kolom data pada poin kedua yang memicu kepanikan Ali.
-* **Respons awal vs uji ulang:** Tanpa pendekatan suportif, kepanikan rekan bisa berujung pada penundaan tugas. Melalui uji ulang, peserta memberikan apresiasi sekaligus instruksi koreksi yang sangat spesifik dan mudah dipahami.
-* **Transfer dan keterbatasan:** Pendekatan *scaffolding* dan empati terbukti efektif meredakan kecemasan tipe komunikator yang sensitif, namun efektivitas jangka panjang tetap memerlukan pendampingan nyata di lapangan.
+* **Respons awal vs uji ulang:** Tanpa pendekatan suportif, kepanikan rekan bisa berujung pada penundaan tugas. Melalui uji ulang (`U005`), peserta memberikan apresiasi sekaligus instruksi koreksi yang sangat spesifik dan mudah dipahami.
+* **Transfer dan keterbatasan:** Pendekatan *scaffolding* dan empati terbukti efektif meredakan kecemasan tipe komunikator yang sensitif, namun efektivitas jangka panjang tetap memerlukan pendampingan nyata hingga penggabungan laporan akhir.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | BT | U003, U005 | Penyelarasan tenggat 48 jam dan peredaan kecemasan terarah dengan baik |
-| Persepsi dan validasi profil/status | BT | U002, U003 | Peserta akurat membaca kerentanan Ali (INFP) dan memberikan rasa aman |
-| Pemilihan dan urutan repertoar | BT | U003, U005 | Urutan validasi $\rightarrow$ pemecahan tugas $\rightarrow$ koreksi suportif berjalan runut |
+| Tujuan dan konteks | BT | U001, U003, U005 | Penyelarasan tenggat 48 jam dan peredaan kecemasan terarah dengan baik |
+| Persepsi dan validasi profil/status | BT | U002, U003 | Mengonfirmasi akar hambatan teknis Ali (INFP) di balik kecemasannya dan memberikan rasa aman |
+| Pemilihan dan urutan repertoar | BT | U002, U003, U005 | Urutan validasi $\rightarrow$ pemecahan tugas (*scaffolding*) $\rightarrow$ koreksi suportif berjalan runtut |
 | Eksekusi jelas, peduli dan konsisten | BT | U003, U005 | Bahasa hangat, sabar, konsisten membimbing tanpa menghakimi |
 | Evaluasi dan adaptasi | BT | U005 | Cepat beradaptasi saat Ali panik akibat kesalahan kolom data |
-| Refleksi dan lesson learned | BT | U002, U005 | Menyadari pentingnya apresiasi progres kecil dalam meredakan kecemasan rekan |
+| Refleksi dan lesson learned | BT | U002, U003, U005 | Merujuk giliran intervensi serta membedakan batas simulasi dan batas transfer antar-profil |
 
 *Catatan: Skor numerik ditandai BT (Belum dapat ditetapkan) untuk menunggu moderasi dosen.*
 
 ## Refleksi dan lesson learned mahasiswa
 
-Pesan yang paling membantu dalam menghadapi rekan yang cemas adalah memberikan validasi emosional terlebih dahulu sebelum masuk ke aspek teknis. Ketika Ali diyakinkan bahwa kesalahan draf awal adalah hal wajar dan dicarikan solusi bertahap (*scaffolding*), ketakutannya berubah menjadi tindakan nyata. Pelajaran utamanya adalah kepemimpinan yang suportif menuntut kesabaran dan kejelasan instruksi mikro agar individu dengan keraguan tinggi dapat bergerak tanpa rasa tertekan.
+Titik balik paling menentukan terjadi pada **`U002`–`U003`** saat kecemasan Ali divalidasi terlebih dahulu sebelum membedah akar kebingungan teknisnya melalui pemecahan tugas menjadi 2 poin data sederhana (*scaffolding*), serta pada **`U005`** ketika kepanikan Ali akibat salah mengambil kolom data diredam lewat apresiasi inisiatif dan instruksi revisi spesifik pada kolom C. Pelajaran utamanya adalah kepemimpinan suportif menuntut kejelasan instruksi mikro agar rekan yang cemas dapat bergerak tanpa rasa terhakimi.
+
+**Batas simulasi dan batas transfer:** Simulasi teks ini belum membuktikan kemandirian jangka panjang rekan kerja dalam menyusun keseluruhan bab analisis tanpa validasi berkala hingga tenggat 48 jam berakhir. Selain itu, gaya pendampingan *micro-steps* dan pemeriksaan bertahap yang sangat cocok untuk rekan sensitif berprofil INFP seperti Ali **tidak dapat ditransfer secara identik** kepada rekan berprofil INTJ yang mengutamakan otonomi penuh seperti Dimas (`Sesi 2a`), karena pendekatan terlalu rinci justru berpotensi dianggap membatasi kemandirian kerjanya.
 
 ## Tindak lanjut dan batas bukti
 
