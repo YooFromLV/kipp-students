@@ -1,33 +1,103 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Selesai"
-self_score: "18"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "Integrated person-centered communication performance."
+description: "Integrated person-centered communication performance: negosiasi kebijakan penggunaan AI pada Tugas Besar OOP."
 categories: [Assessment, Capstone]
 ---
 
-## Person, Character, dan Performance Plan
+## 1. Person, Character, State Map, dan Performance Plan
 
-Diskusi dilakukan pada skenario **Kebijakan Penggunaan AI dalam Tugas Mahasiswa**, mengambil konteks penyusunan Tugas Besar (Tubes) Pemrograman Berorientasi Objek (OOP) yang memiliki aturan tegas dari asisten praktikum bahwa penggunaan AI wajib dilakukan secara bertanggung jawab.
+**Konteks dan Modalitas:** Diskusi koordinasi proyek dilakukan pada **10 Desember 2026** melalui percakapan tatap muka singkat (durasi 2 menit 50 detik) pada skenario **Kebijakan Penggunaan AI dalam Tugas Besar (Tubes) Pemrograman Berorientasi Objek (OOP)**. Asisten praktikum menetapkan aturan bahwa penggunaan AI diperbolehkan secara terbatas selama seluruh logika kode dapat dijelaskan dan dipertanggungjawabkan secara lisan saat demo individu.
 
-- **Person & Character:** Saya berperan sebagai mahasiswa anggota kelompok Tubes OOP yang berdiskusi sejajar (*peer*) dengan rekan satu tim saya, Dimas. Saya menempatkan diri sebagai rekan diskusi yang kolaboratif sekaligus menjaga batasan integritas akademik agar kelompok tetap memahami kode yang dibuat.
-- **Initial States:** Di awal percakapan, Dimas melihat AI sebagai alat bantu utama untuk mempercepat pengerjaan Tubes. Sementara itu, saya berada pada posisi hati-hati karena aturan asisten mewajibkan tanggung jawab penuh atas kode yang dikumpulkan.
-- **Objective:** Menyepakati batasan operasional yang jelas mengenai sejauh mana AI boleh dipakai dalam pengerjaan Tubes OOP agar tetap mematuhi arahan asisten, tanpa menghambat kelancaran kerja sama dengan Dimas.
-- **Performance Plan:** Mendengarkan usulan awal Dimas terlebih dahulu, mengapresiasi ide yang relevan, lalu mengajukan batasan peran AI secara spesifik sebelum masuk ke pembagian tugas teknis.
+### Peta Person, Character, Power, dan Perubahan State
 
-## Evidence dan Decisive Adaptation
+| Unsur | Tio Christian Doly Silitonga (Saya) | Dimas (Rekan Satu Tim Tubes OOP) |
+|---|---|---|
+| **Person dan konteks nyata** | Mahasiswa anggota tim Tubes OOP yang menjaga keseimbangan antara ketepatan tenggat proyek dan kepatuhan pada syarat pertanggungjawaban demo. | Mahasiswa anggota tim Tubes OOP yang sedang menghadapi tumpukan tenggat beberapa praktikum sekaligus dan memprioritaskan efisiensi waktu awal. |
+| **Role dan dinamika power** | **Sejajar (*peer*)** dalam pembagian modul; tidak memiliki otoritas memerintah sepihak, tetapi ikut menanggung dampak nilai kelompok terhadap otoritas eksternal (asisten praktikum dan dosen penguji). | **Sejajar (*peer*)** dalam pengambilan keputusan tim dan memegang kendali teknis penuh atas modul yang ia kerjakan; otoritas penilaian akhir tetap berada pada asisten praktikum. |
+| **State awal (`B01`–`B02`)** | Waspada terhadap risiko gagal menjelaskan kode saat demo, namun berhati-hati agar tidak terdengar menggurui sehingga merusak relasi kerja. | Pragmatis dan fokus kecepatan; menganggap AI sebagai alat utama untuk menyusun kerangka dan mempercepat penulisan kode awal. |
+| **State tengah (`B03`–`B06`)** | Mendeteksi *signal lemah* pada istilah kabur *"tipis-tipis"* dan keluhan soal kondisi *"mepet tenggat"*, lalu beralih dari menegakkan aturan ke menggali hambatan teknis spesifik. | Menyetujui aturan asisten secara lisan, namun masih menyimpan kecemasan terhadap *bug* integrasi dan muncul ketidaksepakatan awal soal batas pembuatan *boilerplate* serta *unit test* oleh AI. |
+| **State akhir (`B08`–`B10`)** | Tenang dan jelas; batas peran AI, ruang kompromi, serta protokol bantuan saat buntu sudah disepakati tertulis. | Terbuka dan merasa didukung; aktif mengusulkan pemeriksaan singkat sebelum *merge* agar kedua pihak aman saat demo. |
 
-Saat membahas alur kerja pengerjaan Tubes OOP, Dimas mengusulkan agar kelompok memakai AI sejak tahap awal untuk mencari ide. Alih-alih langsung menolak penggunaan AI secara total, saya menyesuaikan cara merespons dengan menyetujui ruang lingkup *brainstorming* tersebut sambil menambahkan batas kewenangan yang konkret.
+### Multi-Objective, Uncertainty, dan Performance Plan
 
-> **Dimas:** “Buat ngerjain Tubes OOP ini, kita pakai AI aja buat *brainstorming* biar kerangkanya cepat kebayang.”  
-> **Saya:** “Setuju, kalau buat *brainstorming* atau cari *second opinion* boleh banget. Tapi kalau sudah masuk ke bagian *coding*, kita sepakat AI cuma jadi pembantu tipis-tipis aja ya, bukan jadi acuan utama yang langsung kita *copy-paste*.”  
-> **Dimas:** “Iya sih, soalnya asisten juga bilang kemarin penggunaan AI harus bisa dipertanggungjawabkan pas demo. Oke, berarti buat *brainstorming* sama bantu cek-cek kode ringan aja, alur utamanya tetap kita tulis sendiri.”
+* **Multi-Objective yang dikelola bersamaan:**
+  1. **Tujuan tugas:** Merumuskan batas operasional penggunaan AI yang konkret agar Tubes OOP selesai tepat waktu dan seluruh baris kode dapat dipertanggungjawabkan saat demo.
+  2. **Tujuan relasional:** Mempertahankan posisi sejajar (*peer*) tanpa sikap menghakimi agar komunikasi tetap terbuka saat muncul hambatan teknis.
+  3. **Tujuan kewenangan (*authority boundary*):** Menyelaraskan alur kerja tim dengan aturan asisten praktikum tanpa melampaui wewenang pribadi antar-rekan.
+* **Ketidakpastian (*Uncertainty*) yang diantisipasi:** Tingkat kesulitan *bug* pada tahap integrasi antar-kelas (*inheritance* dan *exception handling*) belum terlihat penuh di awal, dan asisten praktikum berwenang menunjuk bagian kode mana saja secara acak saat demo.
+* **Performance Plan (urutan repertoar):**
+  1. Memvalidasi kebutuhan efisiensi Dimas pada tahap *brainstorming* terlebih dahulu.
+  2. Mengaitkan pembatasan AI dengan risiko konkret saat demo (bukan ceramah moral).
+  3. Menggali pemicu nyata yang membuat tim tergoda menyalin kode AI saat terdesak.
+  4. Menyepakati batas peran AI, kompromi atas *specific disagreement*, *owner*, jadwal *review*, dan protokol *repair*.
 
-**Decisive Adaptation:** Titik krusial percakapan terjadi saat saya tidak memosisikan diri menggurui Dimas soal aturan asisten, melainkan mengaitkan usulan *brainstorming*-nya dengan risiko saat demo Tubes nanti. Pendekatan yang setara ini membuat Dimas lebih terbuka mendengarkan dan langsung menyetujui batasan tersebut.
+---
 
-## Outcome (Agreement, Action, & Relationship)
+## 2. Evidence Percakapan, Decisive Adaptation, dan Observer Feedback
 
-- **Agreement:** Kami bersepakat bahwa dalam pengerjaan Tubes OOP ini, AI hanya digunakan secara terbatas ("tipis-tipis") untuk keperluan *brainstorming* awal, meminta *second opinion* saat menemui jalan buntu, serta bantuan *coding* ringan. AI tidak dijadikan acuan utama penyusunan program.
-- **Action & Ownership:** Setiap baris kode inti tetap dirancang, ditulis, dan dipahami oleh kami berdua secara mandiri agar
+### Transkrip Percakapan Aktual (Durasi 2 Menit 50 Detik)
+
+*Catatan privasi: Nama pengamat (observer) disamarkan menjadi inisial sesuai pedoman privasi assessment. Identitas baris (`B01`–`B10`) digunakan sebagai rujukan langsung analisis.*
+
+* **B01 [00:00] — Dimas:** "Tio, buat ngerjain Tubes OOP ini, kita pakai AI aja dari awal buat *brainstorming* sekaligus langsung *generate* kerangka kelas sama sebagian kodenya biar cepat beres. Minggu ini praktikum lain juga lagi numpuk banget."
+* **B02 [00:18] — Tio:** "Paham banget sih, minggu ini memang lagi padat. Kalau buat *brainstorming* desain kelas atau cari *second opinion* arsitektur, aku setuju banget pakai AI biar nggak kelamaan di awal. Cuma kalau sudah masuk penulisan kode inti, gimana kalau kita sepakati AI cukup jadi asisten pemeriksa aja, bukan langsung *copy-paste* mentah ke repo?"
+* **B03 [00:39] — Dimas:** "Iya sih, soalnya asisten juga bilang kemarin penggunaan AI harus bisa dipertanggungjawabkan pas demo. Oke lah, berarti buat *brainstorming* sama bantu cek kode tipis-tipis aja... cuma jujur, kalau nanti pas integrasi kelas muncul *bug* aneh dan waktunya mepet, agak susah juga kalau nggak tanya kode lengkap ke AI."
+* **B04 [01:02] — Tio:** "Makasih udah jujur soal kondisi mepet itu, Dim. Berarti istilah 'tipis-tipis' tadi sebenarnya masih terlalu abu-abu ya, dan godaan terbesarnya bukan di niat kita, tapi pas buntu mendekati tenggat. Di bagian modul mana yang menurutmu paling rawan bikin buntu lama?"
+* **B05 [01:20] — Dimas:** "Paling di *exception handling* sama nyambungin kelas antar-file. Sama satu lagi, kalau bikin fungsi standar kayak *getter-setter* atau *template unit test* dari nol manual semua, menurutku terlalu makan waktu. Kalau bagian itu tetap nggak boleh dibantu AI sama sekali, kayaknya aku bakal kewalahan ngejar tenggat."
+* **B06 [01:41] — Tio:** "Masuk akal, bagian itu emang beda risikonya sama logika inti. Jadi kita nggak usah pukul rata semua dilarang. Gimana kalau kita bedakan tegas: untuk *boilerplate* seperti *getter-setter* atau ide *test case*, boleh pakai bantuan AI asal tetap kita baca dan tes ulang sendiri; tetapi untuk logika bisnis inti dan *exception handling*, kita tidak *copy-paste* langsung—kalaupun minta AI menjelaskan pesan *error*, implementasinya tetap kita tulis ulang sendiri dan harus bisa dijelaskan alurnya dalam dua menit."
+* **B07 [02:05] — Tio:** "Terus buat jaring pengaman pas buntu di integrasi: kalau salah satu dari kita mentok lebih dari 45 menit, langsung kabari di grup paling lambat H-3 biar kita *pair-debugging* bareng 20 menit. Jadi kamu nggak merasa dibiarkan sendirian sampai terpaksa nembak kode AI mentah. Menurutmu batas ini masih berat atau sudah pas?"
+* **B08 [02:22] — Dimas:** "Nah, kalau dipisah antara *boilerplate* sama logika inti, plus ada batas 45 menit terus *pair-debugging* bareng, itu jauh lebih realistis sih. Aku nggak keberatan nulis ulang logika inti kalau tahu ada *backup* pas buntu. Oke, deal. Biar makin aman, sebelum *merge* ke *branch* utama kita wajib saling cek singkat aja ya, minimal bisa jelasin fungsi yang baru di-*commit*."
+* **B09 [02:38] — Tio:** "Setuju banget, ide cek sebelum *merge* itu malah bikin kita berdua lebih siap menghadapi pertanyaan acak asisten. Malam ini aku tuliskan kesepakatan ini di catatan repo tim, terus H-2 sebelum demo kita jadwalkan *code walkthrough* 15 menit."
+* **B10 [02:47] — Dimas:** "Oke, sip. Kirim aja catatannya malam ini biar langsung jadi patokan kita mulai besok."
+
+### Analisis Decisive Adaptation (Closed-Loop)
+
+* **Deteksi signal lemah (`B03` $\to$ `B04`):** Meskipun Dimas sudah mengucapkan *"Oke lah"* pada `B03`, saya menangkap dua *signal lemah*, yaitu frasa ambigu *"tipis-tipis"* dan keluhan tersirat *"agak susah juga kalau nggak tanya kode lengkap ke AI"* saat mepet tenggat. Saya mengubah arah respons di `B04` dari menegakkan batas menjadi menggali sumber tekanan teknis spesifiknya.
+* **Adaptasi terhadap *specific disagreement* (`B05` $\to$ `B06`–`B07`):** Pada `B05`, Dimas menyampaikan keberatan eksplisit bahwa melarang AI sepenuhnya untuk *getter-setter* dan *template unit test* akan membuatnya kewalahan. Saya tidak memaksakan larangan seragam, melainkan memodifikasi usulan pada `B06` dengan memisahkan kategori risiko rendah (*boilerplate*/ide *test case* dengan verifikasi manual) dari kategori risiko tinggi (logika inti dan *exception handling* wajib tulis ulang mandiri) serta menambahkan jaring pengaman *45-minute rule* + *pair-debugging* pada `B07`.
+* **Bukti perubahan *outcome* (`B08`):** Respons Dimas berubah dari persetujuan ragu-ragu (*"Oke lah... cuma jujur..."* di `B03`) menjadi komitmen aktif yang bahkan menambahkan mekanisme kontrol milik sendiri (*"sebelum merge ke branch utama kita wajib saling cek singkat aja ya"* di `B08`).
+
+### Catatan Observer (Feedback Eksternal)
+
+* **Observer:** Rekan satu kelas KIPP (inisial **O-01**, nama disamarkan demi privasi), menyimak langsung percakapan pada 10 Desember 2026.
+* **Kutipan Feedback Observer:**
+  > *"Di `B04` dan `B06`, kamu berhasil menahan diri untuk tidak langsung memotong keberatan Dimas dengan aturan asisten. Pemisahan antara boilerplate dan logika inti di `B06` langsung membuat nada bicara Dimas melunak dan ia malah ikut mengusulkan pengecekan sebelum merge di `B08`. Satu hal yang perlu diperbaiki ke depan: di `B06`–`B07` kamu berbicara cukup panjang beruntun dengan dua paket usulan sekaligus; lain kali tanyakan dulu usulan solusi dari Dimas setelah `B05` sebelum mengajukan skema aturan lengkap dari sisimu."*
+* **Tindak lanjut atas masukan observer:** Pada sesi *code walkthrough* H-2 mendatang, saya akan memulai dengan meminta Dimas menyusun terlebih dahulu daftar pertanyaan uji demo dan kriteria kelayakan *merge* sebelum saya menambahkan catatan dari sisi saya.
+
+---
+
+## 3. Artefak Kesepakatan Tertulis, Trade-off, dan Relationship Outcome
+
+### Artefak Tertulis Kesepakatan Tim (Tercatat di Repositori Tim, 10 Desember 2026)
+
+```text
+KESEPAKATAN PENGGUNAAN AI & ALUR KERJA — TUBES OOP
+Tanggal   : 10 Desember 2026
+Anggota   : Tio Christian Doly Silitonga (18225057), Dimas
+Acuan     : Aturan pertanggungjawaban kode demo oleh Asisten Praktikum OOP
+
+1. Batas Peran AI (Disepakati Bersama)
+   - Diperbolehkan (Coach/Mirror): brainstorming desain kelas, penjelasan pesan error,
+     generasi boilerplate standar (getter/setter), dan saran edge-case unit test—wajib
+     dibaca dan diuji ulang secara manual.
+   - Dibatasi (Tidak sebagai Delegate): dilarang copy-paste mentah pada logika bisnis
+     inti dan exception handling; seluruh fungsi inti ditulis ulang dengan logika sendiri.
+
+2. Pembagian Tugas, Owner, dan Tenggat
+   - Tio   : menyusun catatan kesepakatan ini (10 Des 2026), mengerjakan modul inti bagian
+             Tio, dan menyiapkan jadwal simulasi walkthrough (H-2 sebelum demo).
+   - Dimas : mengerjakan modul integrasi & exception handling bagian Dimas, serta
+             menginisiasi pengecekan singkat sebelum setiap merge ke branch utama.
+
+3. Mekanisme Review dan Syarat Merge
+   - Setiap Pull Request ke branch utama wajib melewati cek singkat (penulis kode mampu
+     menjelaskan alur fungsi utama dalam <= 2 menit).
+   - Jadwal review bersama: Code Walkthrough 15 menit pada H-2 sebelum demo.
+
+4. Protokol Repair (Penanganan Hambatan)
+   - Aturan 45 Menit: jika buntu pada bug/integrasi > 45 menit, wajib melapor di grup tim
+     maksimal H-3 untuk melakukan pair-debugging bersama selama 20 menit agar tidak ada
+     anggota yang terpaksa menyalin kode AI tanpa pemahaman.
