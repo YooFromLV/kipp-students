@@ -21,22 +21,28 @@ format:
 }
 .reveal { font-family: Calibri, Lato, Arial, sans-serif; color: var(--arang); font-size: 24px; }
 .reveal-viewport { background-color: var(--krem); }
-.reveal .slides section { text-align: left; padding: 0 76px; box-sizing: border-box; }
+.reveal .slides section { text-align: left; padding: 0 78px; box-sizing: border-box; }
 .reveal h1, .reveal h2, .reveal h3 {
   font-family: Georgia, 'Playfair Display', serif; font-weight: 700;
   color: var(--arang); line-height: 1.12; text-transform: none; margin: 0;
 }
-.reveal h3 { font-size: 42px; margin-bottom: 30px; max-width: 1060px; }
+.reveal h3 { font-size: 40px; margin-bottom: 30px; max-width: 1080px; }
 .label {
   font-size: 16px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
   color: var(--terakota); margin: 0 0 12px 0;
 }
-.reveal .slides section p { margin: 0 0 10px 0; line-height: 1.35; }
+.reveal .slides section p { margin: 0 0 10px 0; line-height: 1.36; }
+.reveal code {
+  font-family: Consolas, 'Courier New', monospace; font-size: 0.86em;
+  background: rgba(27, 59, 43, 0.08); color: var(--hijau);
+  padding: 1px 6px; border-radius: 4px;
+}
+.reveal .dark code { background: rgba(250, 248, 245, 0.14); color: var(--mustard); }
 .num { font-family: Georgia, serif; font-size: 40px; color: var(--terakota); line-height: 1; margin-bottom: 10px; }
 .head { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
 .rule { border-top: 1px solid var(--garis); padding-top: 18px; }
 .rule-dark { border-top: 1px solid var(--arang); padding-top: 18px; }
-.note { font-size: 19px; color: var(--abu); margin-top: 16px; line-height: 1.35; }
+.note { font-size: 18px; color: var(--abu); margin-top: 18px; line-height: 1.35; }
 
 /* slide gelap */
 .dark h3, .dark .big { color: var(--krem); }
@@ -44,47 +50,41 @@ format:
 .dark .label { color: var(--mustard); }
 
 /* judul */
-.cover { padding-top: 84px; }
-.cover .judul { font-family: Georgia, serif; font-weight: 700; font-size: 48px; line-height: 1.12; color: var(--krem); max-width: 1040px; margin-bottom: 30px; }
-.cover .sub { font-size: 26px; color: #E8E2D6; max-width: 860px; }
-.cover .bar { width: 100px; border-top: 3px solid var(--terakota); margin: 44px 0 22px 0; }
+.cover { padding-top: 86px; }
+.cover .judul { font-family: Georgia, serif; font-weight: 700; font-size: 48px; line-height: 1.12; color: var(--krem); max-width: 1040px; margin-bottom: 28px; }
+.cover .sub { font-size: 26px; color: #E8E2D6; max-width: 880px; }
+.cover .bar { width: 100px; border-top: 3px solid var(--terakota); margin: 42px 0 22px 0; }
 .cover .id { font-size: 24px; font-weight: 700; color: var(--krem); }
 .cover .tim { font-size: 22px; color: #E8E2D6; }
 
 /* pernyataan besar */
-.statement { text-align: center !important; padding-top: 135px !important; }
-.statement .big { font-family: Georgia, serif; font-weight: 700; font-size: 50px; line-height: 1.15; max-width: 1000px; margin: 0 auto 34px auto; }
-.statement .bar { width: 100px; border-top: 3px solid var(--terakota); margin: 0 auto 28px auto; }
-.statement .kecil { font-size: 26px; max-width: 860px; margin: 0 auto; line-height: 1.4; }
+.statement { text-align: center !important; padding-top: 132px !important; }
+.statement .big { font-family: Georgia, serif; font-weight: 700; font-size: 50px; line-height: 1.15; max-width: 980px; margin: 0 auto 32px auto; }
+.statement .bar { width: 100px; border-top: 3px solid var(--terakota); margin: 0 auto 26px auto; }
+.statement .kecil { font-size: 25px; max-width: 860px; margin: 0 auto; line-height: 1.4; }
 
 /* kolom dan baris */
 .row2 { display: flex; gap: 0; }
 .row2 > div { flex: 1; padding: 0 42px; }
 .row2 > div:first-child { padding-left: 0; border-right: 1px solid var(--garis); }
 .row2 > div:last-child { padding-right: 0; }
-.row3 { display: flex; gap: 40px; }
+.row3 { display: flex; gap: 38px; }
 .row3 > div { flex: 1; }
-.row4 { display: flex; gap: 32px; }
+.row4 { display: flex; gap: 30px; }
 .row4 > div { flex: 1; }
-.split { display: flex; gap: 72px; }
+.split { display: flex; gap: 76px; }
 .split .kiri { flex: 0 0 380px; }
 .split .kanan { flex: 1; }
-.split .kanan > div { border-top: 1px solid var(--garis); padding: 16px 0 20px 0; }
-
-/* grid 2x2 */
-.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
-.grid2 > div { border: 1px solid var(--garis); padding: 22px 26px; }
-.grid2 > div.aksen { border-color: var(--terakota); }
-.grid2 .aksen .head { color: var(--terakota); }
+.split .kanan > div { border-top: 1px solid var(--garis); padding: 16px 0 22px 0; }
 
 /* kartu perbandingan */
-.cards { display: flex; gap: 22px; }
+.cards { display: flex; gap: 24px; }
 .cards > div { flex: 1; border: 1px solid var(--garis); padding: 22px 24px; }
 .cards > div.kuat { border-color: var(--terakota); }
 .tag { font-size: 14px; font-weight: 700; letter-spacing: 0.2em; color: var(--abu); margin-bottom: 10px; }
 .kuat .tag { color: var(--terakota); }
 .cards .jd { font-family: Georgia, serif; font-size: 26px; font-weight: 700; margin-bottom: 10px; }
-.cards p { font-size: 21px; }
+.cards p { font-size: 20px; line-height: 1.38; }
 
 /* tabel ringkas */
 .reveal table.kipp { width: 100%; border-collapse: collapse; font-size: 20px; }
@@ -93,27 +93,483 @@ format:
   border-bottom: 2px solid var(--arang); padding: 10px 14px 10px 0;
 }
 .reveal table.kipp td {
-  border-bottom: 1px solid var(--garis); padding: 12px 14px 12px 0; vertical-align: top; line-height: 1.35;
+  border-bottom: 1px solid var(--garis); padding: 13px 14px 13px 0; vertical-align: top; line-height: 1.35;
 }
-.reveal table.kipp tr.sorot td { color: var(--arang); font-weight: 600; }
+.reveal table.kipp tr.sorot td { font-weight: 600; }
 
-/* daftar langkah */
+/* langkah & checklist berbasis div */
 .sidebar { border-left: 1px solid var(--garis); padding-left: 38px; }
-.sidebar .item { display: flex; gap: 14px; margin-bottom: 16px; font-size: 21px; line-height: 1.35; }
-.sidebar .n { font-family: Georgia, serif; font-size: 26px; color: var(--terakota); line-height: 1.1; flex: 0 0 24px; }
-.check { list-style: none; padding: 0; margin: 0; }
-.check li { padding: 0 0 12px 26px; position: relative; font-size: 20px; line-height: 1.35; }
-.check li::before { content: '□'; position: absolute; left: 0; top: 0; color: var(--terakota); font-weight: 700; }
+.step { display: flex; gap: 16px; margin-bottom: 16px; font-size: 20px; line-height: 1.36; align-items: baseline; }
+.step .n { font-family: Georgia, serif; font-size: 28px; color: var(--terakota); flex: 0 0 28px; line-height: 1; }
+.chk { display: flex; gap: 12px; margin-bottom: 10px; font-size: 19px; line-height: 1.35; align-items: baseline; }
+.chk .box { color: var(--terakota); font-weight: 700; flex: 0 0 18px; }
+.callout-box {
+  background: rgba(27, 59, 43, 0.05); border-left: 3px solid var(--terakota);
+  padding: 10px 14px; margin: 12px 0 14px 0; font-size: 19px; line-height: 1.35;
+}
 
 /* penutup */
 .penutup .kutip { font-family: Georgia, serif; font-weight: 700; font-size: 38px; line-height: 1.18; color: var(--krem); }
-.dark ul { list-style: none; padding: 0; margin: 0; }
-.dark li { padding: 0 0 14px 22px; position: relative; font-size: 24px; line-height: 1.35; }
-.dark li::before { content: ''; position: absolute; left: 0; top: 12px; width: 8px; height: 8px; background: var(--mustard); }
+.dark-item { display: flex; gap: 14px; margin-bottom: 16px; font-size: 24px; line-height: 1.35; align-items: flex-start; }
+.dark-dot { width: 8px; height: 8px; background: var(--mustard); margin-top: 12px; flex: 0 0 8px; }
 
 /* pustaka */
 .pustaka { display: grid; grid-template-columns: 1fr 1fr; gap: 0 54px; }
-.pustaka > div { border-top: 1px solid var(--garis); padding: 16px 0 18px 0; font-size: 20px; line-height: 1.35; }
+.pustaka > div { border-top: 1px solid var(--garis); padding: 15px 0 18px 0; font-size: 20px; line-height: 1.35; }
 
 .reveal .slide-number { color: var(--abu); background: transparent; font-size: 16px; }
 </style>
+```
+
+## {.cover background-color="#1B3B2B"}
+
+::: {.label style="color:#D99B26"}
+Tim 08 / Tema 04 · KIPP Triune Academic Commons
+:::
+
+::: judul
+Membangun Kemandirian Berpikir dan Integritas Ilmiah Mahasiswa di Era AI Generatif
+:::
+
+::: sub
+Strategi komunikasi perubahan perilaku melalui kerangka TAIDA dan bukti uji artefak `P-C02` (PR `#33`)
+:::
+
+::: bar
+:::
+
+::: id
+Tio Christian Doly Silitonga (18225057)
+:::
+
+::: tim
+Integrasi Individual, Collective, dan Artificial Intelligence (II · CI · AI)
+:::
+
+## {}
+
+::: label
+01 / Konteks masalah
+:::
+
+::: split
+::: kiri
+### Belajar bergeser dari proses ke hasil cepat
+:::
+
+::: kanan
+::: {}
+::: head
+Pengalihan beban kognitif & ilusi paham
+:::
+Bahasa AI yang rapi memberi rasa paham semu, tetapi runtuh saat ujian tulis atau tanya jawab lisan.
+:::
+
+::: {}
+::: head
+Klaim keliru & halusinasi referensi
+:::
+Angka korelasi sering langsung diterima sebagai sebab-akibat tanpa cek variabel pengganggu atau sumber primer.
+:::
+
+::: {}
+::: head
+Friksi kerja kelompok
+:::
+Kode dan pembahasan mentah AI yang tidak dipahami menghambat penggabungan tugas tim.
+:::
+:::
+:::
+
+## {}
+
+::: label
+02 / Target · Siapa yang dituju dan apa perubahannya
+:::
+
+### Tiga kelompok pengguna analisis data di lingkungan kampus
+
+::: row3
+::: rule-dark
+::: num
+01
+:::
+::: head
+Mahasiswa pengolah data
+:::
+Sering menempelkan output statistik ke AI untuk langsung dibuatkan paragraf pembahasan tugas kuliah.
+:::
+
+::: rule-dark
+::: num
+02
+:::
+::: head
+Anggota tim praktikum & tubes
+:::
+Perlu memastikan angka dan kesimpulan tiap bagian konsisten sebelum digabung menjadi laporan kelompok.
+:::
+
+::: rule-dark
+::: num
+03
+:::
+::: head
+Asisten pemeriksa laporan
+:::
+Membutuhkan patokan cepat untuk mendeteksi klaim sebab-akibat tanpa kontrol dan data yang tidak lengkap.
+:::
+:::
+
+::: note
+**Prasyarat & perubahan yang dituju:** Sudah memakai LLM dan menjalankan olah data/notebook sendiri; beralih dari *prompt-lalu-salin* menjadi *draft-lalu-audit* hingga seluruh angka laporan cocok dengan kode dan dapat dipertanggungjawabkan secara lisan.
+:::
+
+## {.statement .dark background-color="#1B3B2B"}
+
+::: label
+03 / Attention · Bukti nyata uji P-C02 (n = 142)
+:::
+
+::: big
+Mengganti metode data kosong saja menggeser korelasi dari 0,727 menjadi 0,801.
+:::
+
+::: bar
+:::
+
+::: kecil
+Pada uji 5 Desember 2026 (Claude Sonnet 5.5), prompt bebas `v0.1` tetap meloloskan klaim *"Jam belajar pasti menyebabkan IPK naik +0,28"* tanpa mengecek variabel pengganggu maupun sensitivitas imputasi.
+:::
+
+## {}
+
+::: label
+04 / Interest · Mekanisme solusi P-C02 (v0.2)
+:::
+
+### Menggeser AI dari penulis utama menjadi auditor statistik skeptis
+
+::: row3
+::: rule-dark
+::: num
+01
+:::
+::: head
+Role & Context
+:::
+Mengunci AI sebagai auditor metodologi skeptis lengkap dengan konteks dataset survei sintetis (*n* = 142 dari 150 baris).
+:::
+
+::: rule-dark
+::: num
+02
+:::
+::: head
+Task & Constraints
+:::
+AI menguji klaim draf penulis, dilarang menarik sebab-akibat dari korelasi, dan wajib menolak input tanpa *n*.
+:::
+
+::: rule-dark
+::: num
+03
+:::
+::: head
+Output & Verification
+:::
+Menghasilkan 6 bagian audit terstruktur dan 5 kriteria uji (`DIDUKUNG`, `PERLU UJI LANJUT`, atau `TIDAK DIDUKUNG`).
+:::
+:::
+
+::: note
+Artefak di katalog Triune: `topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd` (PR `#33`, status *Merged* `a855241`).
+:::
+
+## {}
+
+::: label
+04 / Interest · Perbandingan pendekatan
+:::
+
+### Mengapa auditor skeptis lebih efektif dibanding larangan atau pakai bebas
+
+<table class="kipp">
+  <thead>
+    <tr>
+      <th style="width:22%;">Pendekatan</th>
+      <th style="width:27%;">Cara kerja</th>
+      <th style="width:28%;">Hasil pada uji 4 skenario (n = 142)</th>
+      <th style="width:23%;">Keterbatasan</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Larangan total AI</strong></td>
+      <td>Analisis dan penulisan dikerjakan manual tanpa LLM.</td>
+      <td>Bebas halusinasi AI, tetapi tidak melatih kemampuan mengaudit AI.</td>
+      <td>Rentan dilanggar saat tenggat padat.</td>
+    </tr>
+    <tr>
+      <td><strong>AI bebas (<code>v0.1</code>)</strong></td>
+      <td>Tempel angka mentah lalu minta AI langsung menulis pembahasan.</td>
+      <td>Meloloskan klaim sebab-akibat palsu dan melewatkan selisih imputasi (0,727 vs 0,801).</td>
+      <td>Memicu ilusi paham dan gagap saat demo.</td>
+    </tr>
+    <tr class="sorot">
+      <td><strong>Auditor (<code>P-C02 v0.2</code>)</strong></td>
+      <td>Penulis hitung angka &amp; tulis draf dulu; AI menguji celah logika.</td>
+      <td>Menolak klaim kausal (Skenario 3), bandingkan 3 imputasi (Skenario 2), tolak input tanpa <em>n</em> (Skenario 4).</td>
+      <td>Butuh disiplin menulis draf dan cek kode.</td>
+    </tr>
+  </tbody>
+</table>
+
+## {}
+
+::: label
+05 / Desire · Manfaat teruji, trade-off, dan batas uji
+:::
+
+### Manfaat realistis disertai biaya dan batas yang diakui jujur
+
+::: cards
+::: kuat
+::: tag
+MANFAAT TERUJI
+:::
+::: jd
+Cegah klaim salah sejak draf
+:::
+Uji 4 skenario dan *peer review* Tim 09 (`@Mkafkaa`, commit `b1d4702`) membuktikan `v0.2` menahan klaim kausal tanpa kontrol serta input tanpa *n*, sehingga penulis siap saat diuji lisan.
+:::
+
+::: {}
+::: tag
+TRADE-OFF NYATA
+:::
+::: jd
+Usaha ekstra di awal
+:::
+Menyusun kerangka sendiri dan menjalankan audit menambah waktu pengerjaan di depan serta menuntut revisi manual—tidak lagi memberi paragraf instan siap tempel.
+:::
+
+::: {}
+::: tag
+BATAS & RISIKO
+:::
+::: jd
+Belum mencakup semua kasus
+:::
+Baru diuji pada korelasi dan regresi linear sederhana pada 1 dataset sintetis (*n* = 142) dengan Claude Sonnet 5.5; tetap gagal bila angka tidak dicocokkan ke kode dan jurnal primer.
+:::
+:::
+
+## {}
+
+::: label
+06 / Action · Satu langkah awal operasional
+:::
+
+### Protokol awal 15–20 menit sebelum menulis Hasil & Pembahasan
+
+::: {style="display:flex; gap:0;"}
+::: {style="flex:1.18; padding-right:36px;"}
+::: head
+Pemicu & tiga langkah eksekusi
+:::
+
+::: {.rule style="padding-top:14px;"}
+::: callout-box
+**Pemicu:** Tepat sebelum menyusun bab *Hasil & Pembahasan* tugas analisis atau praktikum berikutnya.
+:::
+
+::: step
+::: n
+1
+:::
+**Menit 0–5 (Human-First):** Catat ukuran sampel *n*, metode data kosong, dan 3 klaim sementara dari notebook sendiri sebelum membuka AI.
+:::
+
+::: step
+::: n
+2
+:::
+**Menit 5–15 (Audit `P-C02`):** Uji 3 klaim memakai prompt `04-03-02-p-c02.qmd`, cocokkan angka ke output kode, dan cek sumber primer.
+:::
+
+::: step
+::: n
+3
+:::
+**Menit 15–20 (Human-Last):** Revisi klaim yang ditandai `TIDAK DIDUKUNG` / `PERLU UJI LANJUT` dan rangkum ulang metodenya dengan bahasa sendiri.
+:::
+:::
+:::
+
+::: {.sidebar style="flex:1;"}
+::: head
+Keluaran, cek mandiri & jalur respons
+:::
+
+::: callout-box
+**Keluaran:** 1 catatan verifikasi ringkas (*n*, metode imputasi, status klaim, dan rujukan yang sudah dicek).
+:::
+
+::: chk
+::: box
+☐
+:::
+Seluruh angka cocok dengan output eksekusi kode sendiri.
+:::
+
+::: chk
+::: box
+☐
+:::
+Tidak ada klaim sebab-akibat dari korelasi tanpa variabel kontrol.
+:::
+
+::: chk
+::: box
+☐
+:::
+Setiap rujukan dikutip sudah dibuka pada sumber aslinya.
+:::
+
+::: chk
+::: box
+☐
+:::
+Alasan metode dan batas hasil siap dijelaskan lisan tanpa layar AI.
+:::
+
+::: {.note style="margin-top:10px;"}
+**Jalur tindak lanjut:** Laporkan kendala atau skenario uji baru (mis. non-linear) melalui PR `#33` / Issue di `azral1962/kipp-triune-academic-commons`.
+:::
+:::
+:::
+
+## {}
+
+::: label
+07 / Ekosistem Triune (II · CI · AI)
+:::
+
+### Human-First, Human-Last menjaga peran tiga kecerdasan tetap seimbang
+
+::: row4
+::: rule-dark
+::: num
+01
+:::
+::: head
+Individual (II)
+:::
+Merumuskan masalah, membersihkan data (150 baris → *n* = 142), dan menulis draf klaim awal secara mandiri.
+:::
+
+::: rule-dark
+::: num
+02
+:::
+::: head
+Artificial (AI)
+:::
+Dibatasi sebagai lapisan pendukung (*supporting layer*) untuk menguji asumsi dan menolak input tidak lengkap.
+:::
+
+::: rule-dark
+::: num
+03
+:::
+::: head
+Collective (CI)
+:::
+*Peer review* lintas tim (PR `#33` bersama Tim 09 dan PR `#16` bersama Tim 07) menutup celah uji penulis tunggal.
+:::
+
+::: rule-dark
+::: num
+04
+:::
+::: head
+Kendali akhir
+:::
+Penyuntingan, kecocokan angka kode, dan pertanggungjawaban lisan saat demo tetap di tangan mahasiswa.
+:::
+:::
+
+## {.dark .penutup background-color="#1B3B2B"}
+
+::: label
+08 / Implikasi dan penutup
+:::
+
+::: {style="display:flex; gap:0;"}
+::: {style="flex:1; padding-right:52px;"}
+### Evaluasi kelas perlu menilai proses berpikir {style="margin-bottom:28px;"}
+
+::: dark-item
+::: dark-dot
+:::
+Pemeriksaan log verifikasi dan riwayat *peer review*.
+:::
+
+::: dark-item
+::: dark-dot
+:::
+Diskusi lisan singkat dan demonstrasi kode langsung.
+:::
+
+::: dark-item
+::: dark-dot
+:::
+Kesepakatan batas peran AI sejak awal perkuliahan.
+:::
+:::
+
+::: {style="flex:1; border-left:1px solid #C85A32; padding-left:52px; padding-top:14px;"}
+::: label
+Penutup
+:::
+
+::: kutip
+AI tidak perlu ditolak—tetapi kendali data, nalar, dan bukti wajib tetap di tangan manusia.
+:::
+:::
+:::
+
+## {}
+
+::: label
+09 / Daftar pustaka
+:::
+
+### Daftar pustaka utama
+
+::: pustaka
+::: {}
+Balalle & Pannilage (2025). Reassessing academic integrity in the age of AI. *Social Sciences & Humanities Open*, 11, 101299.
+:::
+
+::: {}
+Miao & Holmes (2023). *Guidance for generative AI in education and research*. UNESCO Publishing.
+:::
+
+::: {}
+Fiani dkk. (2025). Dampak penggunaan AI terhadap kemampuan berpikir kritis mahasiswa. *JTPP*, 3(2), 260–267.
+:::
+
+::: {}
+Septianingsih dkk. (2026). Analisis etika penggunaan AI dalam penyusunan tugas kuliah. *JERUMI*, 4(1), 219–226.
+:::
+
+::: {}
+Kurniasari dkk. (2025). Dependensi penggunaan AI terhadap tugas akademik mahasiswa. *JUPEIS*, 4(3).
+:::
+
+::: {}
+Yualita & Syihabuddin (2025). Tantangan integritas akademik di era AI dalam karya tulis ilmiah. *KIBASP*, 9(1), 1–12.
+:::
+:::
