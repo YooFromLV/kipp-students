@@ -2,7 +2,7 @@
 title: "Capstone Performance Portfolio"
 week: 15
 status: "Siap dinilai"
-self_score: "19"
+self_score: "20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance: negosiasi kebijakan penggunaan AI pada Tugas Besar OOP."
 categories: [Assessment, Capstone]
