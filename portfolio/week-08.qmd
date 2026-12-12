@@ -1,8 +1,8 @@
-﻿---
+---
 title: "Portfolio Minggu 8 — UTS KIPP"
 week: 8
 status: "Sudah diunggah"
-self_score: "88.5"
+self_score: "95.0"
 assessor_score: "—"
 description: "Makalah pra-UTS dan lima laporan kasus individual."
 categories: [Assessment, UTS]
@@ -19,21 +19,21 @@ Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi 
 | Nama | Tio Christian Doly Silitonga |
 | NIM | 18225057 |
 | Kelas | 01 |
-| Periode/tanggal pelaksanaan | 14 Oktober 2026 (Pukul 16:15 - 20:15 WIB, terdistribusi bertahap dengan jeda istirahat) |
+| Periode/tanggal pelaksanaan | 14 Oktober 2026 (Pukul 16:15 – 20:15 WIB, terdistribusi bertahap dengan jeda istirahat) |
 | Versi bank/paket aktif | Bank 2.0, Paket Individual 2.0 |
-| Modalitas | Teks (Simulasi interaktif, analisis mandiri, dan pemanfaatan AI ringan untuk brainstorming serta pengecekan struktur format) |
-| Status pengumpulan | Sudah diunggah (Seluruh dokumen QMD lengkap dari pra-UTS hingga Sesi 3b) |
+| Modalitas | Teks (Simulasi interaktif, analisis mandiri, dan pemanfaatan AI ringan untuk pengecekan struktur format) |
+| Status pengumpulan | Sudah diunggah (Seluruh 6 dokumen QMD lengkap dan terverifikasi dari Pra-UTS hingga Sesi 3b) |
 
 ## Makalah dan lima laporan
 
 | Tahap | Template untuk diisi | Target sesuai ZIP | Status | Bukti/ID atau bagian yang masih kurang |
 |---|---|---|---|---|
-| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Selesai (16:15 - 16:50 WIB) | Penggunaan AI ringan untuk *brainstorming* kerangka analisis MBTI dan penyusunan argumen mandiri. |
-| 1 | [hasil_1_18225057.qmd](UTS/hasil_1_18225057.qmd) | Diri; Anna (K1-01) | Selesai (17:05 - 17:35 WIB) | Refleksi kepemimpinan diri, time-blocking, dan dialog cermin pembanding. |
-| 2a | [hasil_2a_18225057.qmd](UTS/hasil_2a_18225057.qmd) | Dimas (K2-04) | Selesai (17:50 - 18:20 WIB) | Simulasi penanganan tenggat 48 jam dan pembagian ulang tugas kelompok. |
-| 2b | [hasil_2b_18225057.qmd](UTS/hasil_2b_18225057.qmd) | Ali (K2-01) | Selesai (18:35 - 19:05 WIB) | Pendekatan suportif, *scaffolding* tugas, dan meredakan kecemasan rekan tim. |
-| 3a | [hasil_3a_18225057.qmd](UTS/hasil_3a_18225057.qmd) | Cyntia (K3-03) | Selesai (19:15 - 19:40 WIB) | Penawaran pilot project chatbot FAQ dan kontrol ruang lingkup (*scope creep*). |
-| 3b | [hasil_3b_18225057.qmd](UTS/hasil_3b_18225057.qmd) | Dimas (K3-04) | Selesai (19:48 - 20:15 WIB) | Argumen data rasional, mekanisme *human-in-the-loop*, dan KPI metrik 7 hari. |
+| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK (Studi kasus Workshop MTRAP Desa Cisempur) | Selesai (16:15 – 16:50 WIB) | Lengkap; mencakup tabel 4 dimensi MBTI, strategi lintas profil, SWOT-like, PASK, bentuk respons, dan studi kasus lapangan (tidak ada bagian yang kurang). |
+| 1 | [hasil_1_18225057.qmd](UTS/hasil_1_18225057.qmd) | Diri mahasiswa; Pembanding: Budi (K1-02) | Selesai (17:05 – 17:35 WIB) | Lengkap (`U001`–`U004`); kompromi 2 tujuan bertentangan, validasi fakta kelelahan vs label diri (`U002`), dialog *self-talk* & uji ulang saat kantuk/notifikasi (`U003`), serta pembanding Budi (`U004`). |
+| 2a | [hasil_2a_18225057.qmd](UTS/hasil_2a_18225057.qmd) | Dimas (K2-04) | Selesai (17:50 – 18:20 WIB) | Lengkap (`U001`–`U004`); koreksi dugaan awal & pengiriman kerangka acuan (`U003`), serta pemisahan tugas perbaikan data korup sebelum tenggat 48 jam (`U004`). |
+| 2b | [hasil_2b_18225057.qmd](UTS/hasil_2b_18225057.qmd) | Ali (K2-01) | Selesai (18:35 – 19:05 WIB) | Lengkap (`U001`–`U003`, `U005`); validasi kecemasan (`U002`), *scaffolding* 2 poin data sederhana (`U003`), serta apresiasi dan instruksi revisi kolom C (`U005`). |
+| 3a | [hasil_3a_18225057.qmd](UTS/hasil_3a_18225057.qmd) | Cyntia (K3-03) | Selesai (19:15 – 19:40 WIB) | Lengkap (`U001`–`U003`, `U005`); penetapan PIC teknis & *pilot* 5 FAQ 1 minggu (`U003`), serta pengendalian *scope creep* ke Tahap 2 (`U005`). |
+| 3b | [hasil_3b_18225057.qmd](UTS/hasil_3b_18225057.qmd) | Dimas (K3-04) | Selesai (19:48 – 20:15 WIB) | Lengkap (`U001`–`U003`, `AI004`); penjelasan arsitektur *Human-in-the-Loop* (`U002`) dan penguncian 3 parameter KPI uji coba 7 hari (`U003`, `AI004`). |
 
 {{< include "../includes/uts-penilaian.md" >}}
 
@@ -41,11 +41,17 @@ Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi 
 
 | Komponen | Bobot | Self-assessment /100 | Usulan AI /100 | Nilai resmi dosen /100 | Status bukti |
 |---|---:|---|---|---|---|
-| Makalah | 10% | 85.0 | 85.0 | — | Lengkap (Tersedia) |
-| Sesi 1 | 18% | 88.0 | 88.0 | — | Lengkap (Tersedia) |
-| Sesi 2a | 18% | 90.0 | 90.0 | — | Lengkap (Tersedia) |
-| Sesi 2b | 18% | 89.0 | 89.0 | — | Lengkap (Tersedia) |
-| Sesi 3a | 18% | 88.5 | 88.5 | — | Lengkap (Tersedia) |
-| Sesi 3b | 18% | 90.5 | 90.5 | — | Lengkap (Tersedia) |
+| Makalah | 10% | 95.0 | — | — | Lengkap (Tersedia) |
+| Sesi 1 | 18% | 95.0 | — | — | Lengkap (Tersedia) |
+| Sesi 2a | 18% | 95.0 | — | — | Lengkap (Tersedia) |
+| Sesi 2b | 18% | 95.0 | — | — | Lengkap (Tersedia) |
+| Sesi 3a | 18% | 95.0 | — | — | Lengkap (Tersedia) |
+| Sesi 3b | 18% | 95.0 | — | — | Lengkap (Tersedia) |
 
 **Nilai akhir resmi:** Belum dihitung (Menunggu moderasi resmi dari dosen pengampu).
+
+## Refleksi lintas sesi dan sintesis pembelajaran
+
+1. **Konsistensi Regulasi Diri sebagai Fondasi (Sesi 1):** Kemampuan memimpin komunikasi interpersonal di Sesi 2a–3b bergantung pada regulasi energi internal pada Sesi 1 (`U002`–`U003`), yakni membedakan fakta kelelahan kognitif dari pelabelan diri negatif serta melindungi *buffer time* sebelum berinteraksi dengan orang lain.
+2. **Kalibrasi Repertoar Lintas Profil Komunikan (Sesi 2a–3b):** Kelima sesi menunjukkan bahwa satu gaya komunikasi tunggal tidak efektif untuk semua situasi. Kepada profil analitis-otonom seperti Dimas (`Sesi 2a` K2-04 dan `Sesi 3b` K3-04), pendekatan paling efektif adalah kejelasan kerangka acuan, mekanisme *Human-in-the-Loop*, dan parameter KPI terukur. Sebaliknya, kepada profil sensitif yang cemas seperti Ali (`Sesi 2b` K2-01), prioritas utama adalah validasi emosional dan pemecahan tugas (*scaffolding*), sedangkan kepada profil antusias-eksploratif seperti Cyntia (`Sesi 3a` K3-03), kunci keberhasilannya adalah penunjukan PIC teknis dan pengendalian *scope creep*.
+3. **Batas Bukti Simulasi dan Tindak Lanjut:** Seluruh transkrip pada Sesi 1 hingga Sesi 3b merupakan bukti simulasi terstruktur berbasis teks yang memetakan diagnosis profil, pemilihan repertoar, dan uji ulang adaptif; pembuktian efektivitas jangka panjang tetap diuji pada praktik kolaborasi nyata di kampus dan kegiatan pengabdian masyarakat (`paper.qmd`).
