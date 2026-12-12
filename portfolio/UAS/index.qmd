@@ -5,7 +5,7 @@ status: "Siap dinilai"
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 08 (Tio Christian Doly Silitonga — 18225057 [tambahkan nama & NIM anggota tim lain jika diperlukan]), Tema 04 (*AI for Coding & Data Analysis*), Repositori Resmi: <https://github.com/azral1962/kipp-triune-academic-commons>, Periode: Desember 2026, Status: **Siap dinilai** (PR `#33` telah berstatus *Merged* ke cabang utama `azral1962:main`[cite: 14, 16]).
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 08 (Kontributor Artefak `P-C02`: Tio Christian Doly Silitonga — 18225057; anggota tim: Ariya, Faisal, Rafi, Suci), Tema 04 (*AI for Coding & Data Analysis*), Repositori Resmi: [https://github.com/azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons), Periode: Desember 2026, Status: **Siap dinilai** (PR `#33` telah berstatus *Merged* ke cabang utama `azral1962:main`).
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
