@@ -1,4 +1,8 @@
-# MEMBANGUN KEMANDIRIAN BERPIKIR DAN INTEGRITAS ILMIAH MAHASISWA DI TENGAH GELOMBANG KECERDASAN BUATAN GENERATIF MELALUI KERANGKA PESAN TAIDA
+---
+title: "Membangun Kemandirian Berpikir dan Integritas Ilmiah Mahasiswa di Era AI Generatif melalui Kerangka Pesan TAIDA"
+author: "Tio Christian Doly Silitonga (18225057)"
+lang: id
+---
 
 ## 1. Pendahuluan
 
