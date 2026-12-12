@@ -20,23 +20,24 @@ execute:
 | Kelas | 01 |
 | Tanggal pelaksanaan | 14 Oktober 2026 |
 | Nomor/judul kasus | Sesi 3a, urutan 4 dari 5, Kasus 3 — Menawarkan solusi TI dan AI |
-| Target utama | Cyntia (K3-03)[cite: 11] |
+| Target utama | Cyntia (K3-03) |
 | Versi bank/paket | Bank 2.0, paket individual 2.0 |
 | Sumber penugasan | PENUGASAN.md dalam kasus_3a_18225057.zip |
 | Modalitas | Teks |
 | Konteks nyata/fiktif | Penawaran solusi otomatisasi bisnis pada pengelola usaha bersifat nyata, interaksi dialog bersama Cyntia bersifat simulasi fiktif. |
-| Nama laporan | hasil_3a_18225057.qmd[cite: 10] |
+| Nama laporan | hasil_3a_18225057.qmd |
 | Kelengkapan transkrip | Lengkap dari tahap identifikasi hingga uji ulang, refleksi, dan konfirmasi |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-* **Brief kasus:** Pengelola usaha (Cyntia) menangani pertanyaan pelanggan berulang dan pesanan tercecer dengan tenaga terbatas, serta belum yakin memerlukan AI[cite: 12]. Mahasiswa bertugas menggali kebutuhan, menawarkan solusi TI/AI yang sesuai, dan menyepakati uji coba konkret.
-* **Tujuan komunikasi:** 
+* **Brief kasus:** Pengelola usaha (Cyntia) menangani pertanyaan pelanggan berulang dan pesanan tercecer dengan tenaga terbatas, serta belum yakin memerlukan AI. Mahasiswa bertugas menggali kebutuhan, menawarkan solusi TI/AI yang sesuai, dan menyepakati uji coba konkret.
+* **Tujuan komunikasi & pengelolaan dua tujuan yang bertentangan:** 
   1. Menggali kebutuhan operasional dan memvalidasi masalah secara objektif.
   2. Menawarkan solusi *pilot project* skala kecil (chatbot FAQ) yang tidak membebani waktu.
   3. Menjaga komitmen dan mencegah pelebaran ruang lingkup (*scope creep*) dengan menetapkan *PIC* dan *milestone* 1 minggu.
+  4. **Kompromi dua tujuan bertentangan:** Mendorong adopsi otomatisasi TI/AI yang berdampak nyata sekaligus melindungi pemilik usaha yang sibuk dari beban teknis dan pelebaran fitur; prioritas disesuaikan dari *menawarkan sistem menyeluruh* menjadi *pilot 5 FAQ dengan PIC teknis penuh*.
 * **Indikator keberhasilan:** Cyntia menyetujui uji coba *chatbot* skala kecil, bersedia menyediakan data 5 pertanyaan utama, dan mampu menjaga fokus saat dihadapkan pada ide penambahan fitur baru.
 
 ## Profil awal komunikator
@@ -60,7 +61,7 @@ execute:
 | Attention | Tertarik namun ragu karena sibuk dan takut mangkrak | A (Eliminasi keraguan) | Menawarkan format *pilot project* tanpa beban operasional harian | U002, U003 |
 | Interest | Membutuhkan kejelasan bentuk praktis dan tanggung jawab | K (Struktur PIC & milestone) | Menetapkan *PIC* teknis dan batasan 5 pertanyaan | U003, U004 |
 | Desire | Berkeinginan mencoba sistem tanpa mengganggu rutinitas | S (Dukungan penuh) | Menjamin alur kerja yang sangat singkat (*checklist* 10 menit) | U004, U005 |
-| Action | Mengirim data uji coba dan menjaga fokus (*scope control*) | A/K/S (Pengendalian proyek) | Mengarahkan penambahan fitur ke Tahap 2 agar terhindar dari *scope creep* | U005, U006 |
+| Action | Mengirim data uji coba dan menjaga fokus (*scope control*) | A/K/S (Pengendalian proyek) | Mengarahkan penambahan fitur ke Tahap 2 agar terhindar dari *scope creep* | U005 |
 
 # C) Skrip Percakapan
 
@@ -81,14 +82,14 @@ execute:
 ### U002 — Peserta — C — Simulasi Awal
 > Paham banget kok, Mbak Cyntia. Bisnis lagi rame-ramenya emang pasti bikin hectic banget. Nah, justru karena waktu Mbak terbatas, kita gak bakal bikin proyek yang ribet atau malah nambah beban pikiran Mbak.
 > Solusinya simpel banget: kita bikin uji coba skala kecil dulu aja, khusus buat nanganin pertanyaan pelanggan yang itu-itu aja/paling sering diulang.
-> Jadi Mbak gak perlu ngerombak semua sistem operasional yang ada sekarang. Kita tes dulu di satu bagian kecil ini, biar Mbak bisa langsung ngerasain gimana hematnya waktu Mbak nanti, tanpa ganggu kesibukan minggu ini sama sekali
+> Jadi Mbak gak perlu ngerombak semua sistem operasional yang ada sekarang. Kita tes dulu di satu bagian kecil ini, biar Mbak bisa langsung ngerasain gimana hematnya waktu Mbak nanti, tanpa ganggu kesibukan minggu ini sama sekali.
 
 ### AI003 — AI — C — Simulasi Awal
 > *"Ide uji coba kecil itu kedengarannya seru sih, Tio! Tapi masalahnya, jujur aja aku gampang banget ke-distract sama urusan operasional lain tiap hari, jadi takutnya proyek AI ini malah mangkrak di tengah jalan karena gak ada yang konsisten ngurusin. Kalau mau lanjut, kira-kira bentuk praktisnya kayak gimana ya?"*
 
 ### U003 — Peserta — C — Simulasi Awal
-> Wajar banget sih Mbak kalau khawatir soal itu, tapi tenang aja. Justru di pilot project ini Mbak gak perlu ikut pusing mikirin teknis operasionalnya tiap hari.
-> Biar proyeknya gak mandek dan bisa jalan otomatis, alurnya sengaja kita pangkas biar praktis banget:
+> Wajar banget sih Mbak kalau khawatir soal itu—jadi ternyata kendala utamanya bukan kurang minat, melainkan kekhawatiran proyek mangkrak karena distraksi harian tanpa PIC khusus. Tenang aja, justru di pilot project ini Mbak gak perlu ikut pusing mikirin teknis operasionalnya tiap hari.
+> Biar proyeknya gak mandek dan bisa jalan otomatis, alurnya sengaja kita pangkas biar praktis banget (dengan catatan hasil evaluasi minggu pertama tetap akan kita uji di trafik chat nyata):
 > 1. **PIC Jelas (Penanggung Jawab Utama):** Gua yang bakal jadi PIC teknisnya dari awal sampai akhir. Mbak Cyntia tinggal kasih masukan aja di awal, sisanya buat setup sama maintenance sistem bakal gua yang pegang penuh.
 > 2. **Lingkup Uji Coba Ringkas:** Kita cuma fokus di 1 hal yang paling krusial dulu, yaitu otomatisasi jawaban buat 5 pertanyaan pelanggan yang paling sering ditanyain (misalnya: pricelist, cara order, sama stok).
 > 3. **Milestone 1 Minggu:**
@@ -131,7 +132,7 @@ execute:
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
 | U002 | Cyntia merasa terlalu sibuk minggu ini (A) | Validasi kesibukan + penawaran uji coba skala kecil tanpa beban | Cyntia tertarik namun khawatir proyek mangkrak | A membaik, minat awal naik | Menawarkan kejelasan operasional |
-| U003 | Cyntia takut proyek mangkrak tanpa PIC (S) | Penetapan PIC teknis + batasan 5 pertanyaan + milestone 1 minggu | Cyntia merasa tenang dan siap mengeksekusi | S meningkat pesat | Struktur proyek transparan |
+| U003 | Cyntia takut proyek mangkrak tanpa PIC (S) | Konfirmasi akar kekhawatiran + penetapan PIC teknis + batasan 5 pertanyaan + milestone 1 minggu | Cyntia merasa tenang dan siap mengeksekusi | S meningkat pesat | Struktur proyek transparan |
 | U005 | Cyntia ingin langsung menambah fitur rekap pesanan (Uji Ulang) | Apresiasi antusiasme + batasan bertahap (masuk Tahap 2 agar terhindar dari *scope creep*) | Cyntia menerima pengaturan bertahap dengan antusias | Kesiapan menjaga batas tuntas | Manajemen ruang lingkup (*scope control*) |
 
 ## Pengaruh pesan personal dan kualitas relasi
@@ -144,25 +145,27 @@ execute:
 ## Uji ulang dan pembelajaran
 
 * **Kendala baru:** Keinginan komunikan untuk langsung menambah fitur otomatisasi rekap pesanan di tengah jalan (*scope creep*).
-* **Respons awal vs uji ulang:** Respons reaktif berisiko menuruti semua permintaan yang berujung proyek gagal selesai. Lewat uji ulang, peserta mengapresiasi ide tersebut namun mengarahkan eksekusinya secara bertahap ke Tahap 2.
-* **Transfer dan keterbatasan:** Pendekatan *pilot project* dan manajemen *milestone* sangat efektif untuk klien yang antusias namun mudah terdistraksi, namun eksekusi teknis aslinya tetap menuntut komitmen operasional di lapangan.
+* **Respons awal vs uji ulang:** Respons reaktif berisiko menuruti semua permintaan yang berujung proyek gagal selesai. Lewat uji ulang (`U005`), peserta mengapresiasi ide tersebut namun mengarahkan eksekusinya secara bertahap ke Tahap 2.
+* **Transfer dan keterbatasan:** Pendekatan *pilot project* dan manajemen *milestone* sangat efektif untuk klien yang antusias namun mudah terdistraksi, namun eksekusi teknis aslinya tetap menuntut pembuktian stabilitas sistem pada trafik pelanggan nyata.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | BT | U003, U005 | Penawaran solusi TI, pilot project, dan batasan ruang lingkup terarah rapi |
-| Persepsi dan validasi profil/status | BT | U002, U003 | Akurat membaca karakteristik ENFP yang antusias namun butuh kejelasan PIC |
-| Pemilihan dan urutan repertoar | BT | U003, U005 | Urutan validasi $\rightarrow$ struktur milestone $\rightarrow$ kontrol scope berjalan runtut |
+| Tujuan dan konteks | BT | U001, U003, U005 | Penawaran solusi TI, kompromi kesibukan pemilik usaha, pilot project, dan batasan ruang lingkup terarah rapi |
+| Persepsi dan validasi profil/status | BT | U002, U003 | Akurat memvalidasi karakteristik ENFP yang antusias namun membutuhkan kejelasan PIC dan struktur ringkas |
+| Pemilihan dan urutan repertoar | BT | U002, U003, U005 | Urutan validasi $\rightarrow$ struktur milestone $\rightarrow$ kontrol scope berjalan runtut |
 | Eksekusi jelas, peduli dan konsisten | BT | U003, U005 | Komunikasi ramah, suportif, namun tegas menjaga batas proyek |
 | Evaluasi dan adaptasi | BT | U005 | Cepat beradaptasi saat klien meminta penambahan fitur di tengah jalan |
-| Refleksi dan lesson learned | BT | U003, U005 | Menyadari pentingnya manajemen scope agar inovasi tidak mangkrak |
+| Refleksi dan lesson learned | BT | U003, U005 | Merujuk giliran intervensi serta membedakan batas simulasi dan batas transfer antar-profil klien |
 
 *Catatan: Skor numerik ditandai BT (Belum dapat ditetapkan) untuk menunggu moderasi dosen.*
 
 ## Refleksi dan lesson learned mahasiswa
 
-Pesan yang paling membantu dalam menawarkan solusi TI kepada komunikan yang kreatif adalah menyederhanakan kompleksitas teknologi menjadi bentuk uji coba kecil (*pilot project*) yang dilengkapi penanggung jawab yang jelas. Ketika Cyntia diyakinkan bahwa aspek teknis dipegang oleh PIC dan ruang lingkupnya dibatasi 5 pertanyaan utama, ketakutannya akan proyek mangkrak sirna. Pelajaran utamanya adalah inovasi digital menuntut disiplin manajemen ruang lingkup agar antusiasme klien tidak berubah menjadi beban operasional yang tak terkendali.
+Titik balik paling penting terjadi pada **`U003`** ketika kekhawatiran Cyntia akan proyek mangkrak dijawab dengan penetapan PIC teknis penuh, ruang lingkup 5 pertanyaan utama, dan *milestone* 1 minggu, serta pada **`U005`** saat dorongan menambah fitur rekap pesanan di tengah jalan (*scope creep*) diarahkan secara apresiatif ke Tahap 2. Pelajaran utamanya adalah menawarkan solusi TI kepada klien kreatif menuntut disiplin manajemen ruang lingkup agar antusiasme tidak berubah menjadi beban operasional yang tak terkendali.
+
+**Batas simulasi dan batas transfer:** Keberhasilan kesepakatan pada simulasi teks ini belum membuktikan stabilitas teknis chatbot maupun disiplin penyediaan data oleh tim operasional di lapangan setelah minggu pertama. Selain itu, pendekatan berbasis penyederhanaan beban teknis dan pengambilan peran PIC penuh bagi klien antusias berprofil ENFP seperti Cyntia **tidak dapat ditransfer secara identik** kepada klien skeptis-analitis berprofil INTJ seperti Dimas (`Sesi 3b`), yang justru menuntut transparansi arsitektur *Human-in-the-Loop*, otonomi penuh, dan parameter KPI kuantitatif sebelum menyetujui uji coba.
 
 ## Tindak lanjut dan batas bukti
 
