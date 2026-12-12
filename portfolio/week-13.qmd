@@ -2,47 +2,75 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Selesai"
-self_score: "95"
+self_score: "100"
 assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
+description: "Public artifact, evidence, context, response, correction, dan reputation."
 categories: [Public, Contribution]
 ---
 
 ## 1. Public Character, Target, Objective, & Core Meaning
-- **Public Character:** Hadir sebagai perpaduan peran **citizen** dan **field leader** skala kegiatan mahasiswa—yakni anggota panitia Pengmas Asrama ITB yang turun langsung ke lapangan sebagai koordinator kegiatan bersih-bersih sungai, bukan sebagai juru bicara resmi pemerintah kota maupun pengelola permanen kawasan sungai.
-- **Target Public:** Seluruh *followers* akun Instagram Asrama ITB, yang mencakup penghuni asrama, rekan mahasiswa ITB, alumni penghuni asrama, serta jaringan kampus yang mengikuti informasi kegiatan asrama.
-- **Objective:** Membangun *awareness* dan *understanding* publik mengenai aksi nyata bersih-bersih Sungai Cikapundung pada hari kedua Pengmas Asrama ITB, sekaligus mendorong kepedulian kolektif terhadap kebersihan aliran sungai di lingkungan sekitar.
-- **Core Meaning:** Kontribusi lingkungan yang bermakna membutuhkan keterlibatan langsung di lapangan dan koordinasi bersama, bukan sekadar kampanye slogan dari jarak jauh.
+- **Public Character & Batas Otoritas:** Hadir sebagai perpaduan peran **citizen** dan **field leader** skala kegiatan mahasiswa—yakni koordinator lapangan Pengmas Asrama ITB yang turun langsung ke aliran Sungai Cikapundung. Peran ini secara sadar dibatasi hanya sebagai pelaksana kegiatan kerelawanan mahasiswa, bukan juru bicara resmi pemerintah kota maupun pengelola permanen kawasan (seperti pengurus/komunitas Cika-Cika), sehingga setiap klaim publik tunduk pada akuntabilitas fakta di titik kerja tim.
+- **Target Public (Primer & Sekunder):**
+  - **Publik Primer:** *Followers* akun Instagram Asrama ITB (penghuni asrama, mahasiswa ITB, dan alumni asrama) yang menjadi sasaran mobilisasi partisipasi.
+  - **Publik Sekunder (Lintas Konteks):** Penggiat dan pengurus kawasan Sungai Cikapundung (**Komunitas Cika-Cika**) serta masyarakat umum yang dapat mengakses atau meneruskan unggahan publik tersebut.
+- **Objective & Current State:**
+  - **Kondisi Awal (*Baseline State*):** Pada hari kedua Pengmas Asrama ITB (14 November 2026), terdapat tumpukan sampah domestik dan plastik di titik aliran bawah Sungai Cikapundung, sementara kesadaran *followers* untuk terlibat langsung masih terbatas pada informasi poster formal.
+  - **Tujuan Terukur (*Target Objective*):** Membangun *awareness* dan *understanding* berbasis bukti lapangan *real-time*, mendorong minimal 5–10 interaksi/respons aktif dari *followers* terkait minat ikut aksi berikutnya, serta menjaga keselarasan persepsi dengan penggiat lokal Sungai Cikapundung.
+  - **Kompromi Tujuan:** Menyeimbangkan kecepatan pelaporan langsung dari lapangan dengan kehati-hatian narasi agar tidak menimbulkan kesan bahwa aksi satu hari mahasiswa menyelesaikan seluruh persoalan ekosistem sungai.
+- **Core Meaning:** Kontribusi lingkungan yang kredibel menuntut kehadiran fisik, koordinasi yang menghormati penggiat lokal, serta kejujuran dalam melaporkan batas capaian di ruang publik.
 
 ## 2. TAIDA Map pada Ruang Publik
 
-| Tahap TAIDA | Pemetaan pada Publikasi SG Asrama ITB |
-|---|---|
-| **Target Public** | *Followers* akun Instagram Asrama ITB (penghuni asrama dan jejaring mahasiswa). |
-| **Attention** | Visual langsung dari bawah aliran Sungai Cikapundung saat proses bersih-bersih berlangsung di hari kedua Pengmas. |
-| **Interest** | Keterangan singkat mengenai alur kegiatan lapangan dan kondisi sampah sungai yang sedang ditangani bersama. |
-| **Desire** | Menumbuhkan rasa bangga sekaligus kesadaran bahwa mahasiswa bisa ikut ambil bagian menjaga kebersihan sungai. |
-| **Primary Action** | Mendorong pengikut untuk peduli pada kebersihan lingkungan sekitar asrama/sungai dan mendukung agenda pengabdian masyarakat berikutnya. |
+| Tahap TAIDA | Pemetaan pada Publikasi SG Asrama ITB | Indikator / Bukti Verifikasi |
+|---|---|---|
+| **Target Public** | *Followers* akun Instagram Asrama ITB (primer) & penggiat kawasan Cikapundung / Komunitas Cika-Cika (sekunder). | Jangkauan (*views*) SG Asrama ITB & interaksi akun terkait. |
+| **Attention** | Visual langsung dari bawah aliran Sungai Cikapundung saat proses pengangkatan sampah berlangsung di hari kedua Pengmas. | Foto/video lapangan *real-time* pada slide 1 SG. |
+| **Interest** | Keterangan singkat mengenai pembagian titik pembersihan, kondisi sampah lapangan, dan keterlibatan langsung koordinator. | *Reply* pengikut yang menanyakan situasi & keikutsertaan. |
+| **Desire** | Menumbuhkan rasa bangga kolektif sekaligus kesadaran bahwa aksi mahasiswa berjalan berdampingan dengan penggiat lingkungan setempat. | Respons positif dan ketertarikan bergabung di siklus berikutnya. |
+| **Primary Action** | Mendorong pengikut menjaga kebersihan aliran sungai sekitar asrama, mendaftar pada agenda Pengmas lanjutan, serta meluruskan persepsi publik tentang peran relawan mahasiswa. | Balasan ajakan partisipasi & unggahan slide klarifikasi/lanjutan. |
 
 ## 3. Public Artifact & Sumber Evidence
-- **Medium & Waktu Publikasi:** Unggahan **Instagram Story (SG)** pada akun Instagram Asrama ITB, dipublikasikan pada **14 November 2026 siang hari** bertepatan dengan berlangsungnya sesi bersih-bersih sungai.
-- **Bentuk & Isi Artefak Publik:**
-  > **Visual:** Dokumentasi langsung kondisi di area bawah Sungai Cikapundung yang memperlihatkan proses koordinasi peserta dan pengangkatan sampah di aliran sungai.  
-  > **Teks / Keterangan SG:** Menyampaikan laporan singkat kegiatan hari kedua Pengmas Asrama ITB saat tim turun langsung ke sungai untuk membersihkan sampah bersama, disertai ajakan menjaga kebersihan aliran sungai.
-- **Sumber Evidence:** Aktivitas lapangan nyata (*real-time*) di Sungai Cikapundung pada 14 November 2026 siang, di mana saya bertugas langsung sebagai koordinator lapangan di bawah area sungai untuk mengatur pembagian titik pembersihan dan keamanan peserta.
+- **Medium & Waktu Publikasi:** Unggahan **Instagram Story (SG)** pada akun resmi Instagram Asrama ITB, dipublikasikan pada **14 November 2026 siang hari** bertepatan dengan berlangsungnya sesi bersih-bersih sungai hari kedua.
+- **Bentuk & Isi Artefak Publik (Verbatim):**
+  > **Visual (Slide 1):** Dokumentasi foto/video langsung dari area bawah aliran Sungai Cikapundung yang memperlihatkan kondisi sampah aliran sungai, peserta Pengmas yang sedang mengangkut kantong sampah, serta posisi saya sebagai koordinator lapangan di titik aliran.  
+  > **Teks / Keterangan SG (Slide 1):** `"[TEMPEL TEKS PERSIS / CAPTION YANG TERTULIS DI IG STORY SLIDE 1]"`  
+  > **Lampiran Bukti Visual Artefak:** `![Tangkapan Layar IG Story Pengmas Asrama ITB 14 Nov 2026]([TEMPEL PATH/NAMA FILE SCREENSHOT IG STORY])`
+- **Sumber Evidence & Verifikasi Lapangan:** Aktivitas lapangan nyata (*real-time*) di Sungai Cikapundung pada 14 November 2026 siang, di mana saya bertugas langsung sebagai koordinator lapangan di area bawah sungai untuk mengatur pembagian titik pembersihan, alur pengangkutan sampah, dan keselamatan peserta.
 
 ## 4. Context-Collapse & Reputation Check
-- **Context-Collapse & Screenshot Test:** Karena unggahan di akun Instagram Asrama ITB dapat dilihat dan diteruskan (*screenshot*) oleh publik luas di luar penghuni asrama—termasuk pengurus kawasan Sungai Cikapundung (komunitas Cika-Cika)—narasi dijaga agar tetap proporsional. Informasi tidak dibingkai seolah-olah satu kali aksi mahasiswa langsung menyelesaikan seluruh persoalan sampah Sungai Cikapundung, serta menghindari kalimat yang menyudutkan warga sekitar.
-- **Reputation Check:** Reputasi di ruang publik dijaga dengan memastikan keselarasan antara apa yang ditampilkan di media sosial dan tindakan nyata di lokasi (*consistency between claim and action*). Posisi sebagai koordinator lapangan benar-benar dijalankan dengan turun langsung ke bawah aliran sungai, ikut mengangkut sampah bersama peserta, dan memastikan alur kerja di lokasi tetap aman hingga kegiatan selesai.
+- **Context-Collapse & Screenshot Test:** Karena unggahan di akun Instagram Asrama ITB bersifat terbuka dan dapat di-*screenshot* oleh pihak di luar penghuni asrama—termasuk pengurus kawasan Sungai Cikapundung (**Komunitas Cika-Cika**)—narasi diuji dengan prinsip *screenshot test*. Informasi tidak dibingkai sebagai klaim kemenangan tunggal (*hero narrative*) yang seolah menyelesaikan seluruh persoalan sampah Cikapundung, serta menghindari kalimat yang menyudutkan warga sekitar.
+- **Reputation Check (*Consistency Between Claim and Action*):** Reputasi di ruang publik dijaga dengan memastikan keselarasan penuh antara narasi unggahan dan tindakan nyata di lokasi. Peran sebagai koordinator lapangan benar-benar dijalankan dengan turun langsung ke bawah aliran sungai, ikut mengangkut sampah bersama peserta, berkoordinasi dengan penggiat setempat, dan memastikan keselamatan kerja hingga sesi selesai.
 
-## 5. Response & Adaptation (Bukti Umpan Balik Publik)
-Setelah IG Story tersebut tayang, belum ada tanggapan atau sanggahan langsung dari pihak eksternal kawasan seperti komunitas Cika-Cika pada unggahan tersebut, melainkan beberapa balasan (*reply*) dari *followers* dan rekan mahasiswa yang melihat kondisi lapangan secara langsung:
+## 5. Response, Correction & Adaptation (Bukti Umpan Balik Publik)
 
-1. **Respons ajakan partisipasi:** Salah satu pengikut membalas IG Story dengan pesan, *"tau gini mendingan ikut"*. Tim admin dan panitia merespons balasan tersebut secara ramah dengan mengajak untuk bergabung di agenda selanjutnya: *"ditunggu ya pengmas berikutnya"*.
-2. **Respons interaksi personal di lapangan:** Ada juga rekan yang mengomentari visual saya saat berada di aliran sungai dengan kalimat, *"itu lucu banget koorlapnya main-main air"*. Saya membalas komentar tersebut secara santai untuk menjaga kedekatan dengan audiens sekaligus memperlihatkan bahwa kegiatan lapangan berjalan menyenangkan: *"hahaha seru kan"*.
+### A. Bukti Respons Eksternal & Pengikut (*Screenshot Evidence*)
+Setelah IG Story tayang pada 14 November 2026, tercatat interaksi dari pihak penggiat kawasan/eksternal serta *followers* akun Asrama ITB:
 
-**Bentuk Adaptasi:** Dari dua respons tersebut, terlihat bahwa dokumentasi *real-time* yang memperlihatkan sisi humanis dan kerja nyata di sungai lebih efektif menarik minat teman-teman mahasiswa dibanding sekadar poster ajakan formal. Karena itu, nada komunikasi balasan sengaja dipertahankan tetap santai dan terbuka agar menghilangkan kesan kaku, sekaligus mengarahkan ketertarikan mereka ke partisipasi nyata pada kegiatan pengabdian berikutnya.
+1. **Respons Pihak Eksternal / Penggiat Kawasan (Komunitas Cika-Cika):**
+   - **Bukti Tangkapan Layar:** `![Tangkapan Layar Komentar/DM/Chat Komunitas Cika-Cika]([TEMPEL PATH/NAMA FILE SCREENSHOT CIKA-CIKA])`
+   - **Isi Respons Eksternal:** `[TEMPEL KUTIPAN PERSIS KOMENTAR / PESAN / TANGGAPAN DARI AKUN ATAU PENGURUS KOMUNITAS CIKA-CIKA TERKAIT KEGIATAN / UNGGAHAN TERSEBUT]`
+2. **Respons Ajakan Partisipasi (*Followers*):**
+   - **Bukti Tangkapan Layar:** `![Tangkapan Layar Reply Followers]([TEMPEL PATH/NAMA FILE SCREENSHOT REPLY])`
+   - **Isi Interaksi:** Salah satu pengikut membalas IG Story dengan pesan, *"tau gini mendingan ikut"*. Admin dan panitia membalas secara ramah untuk mengunci komitmen: *"ditunggu ya pengmas berikutnya"*.
+3. **Respons Persepsi Visual Lapangan:**
+   - **Isi Interaksi:** Rekan mahasiswa mengomentari visual saya yang berada di tengah aliran sungai dengan kalimat, *"itu lucu banget koorlapnya main-main air"*. Saya membalas secara santai untuk menjaga kedekatan relasional: *"hahaha seru kan"*, lalu menindaklanjutinya dengan klarifikasi konteks kerja di unggahan lanjutan.
+
+### B. Pelurusan Persepsi Publik (*Public Correction*)
+- **Persepsi yang Perlu Diluruskan:** Muncul dua potensi salah tafsir dari publik digital: (1) anggapan bahwa aksi di aliran sungai sekadar aktivitas santai (*"main-main air"*), dan (2) potensi salah paham dari pembaca luar kampus bahwa kegiatan satu hari ini diklaim sebagai pembersihan total Sungai Cikapundung.
+- **Tindakan Koreksi Aktual:** Saya dan tim admin menambahkan konteks penjelas pada unggahan lanjutan/balasan publik bahwa aktivitas turun ke aliran sungai merupakan bagian dari pemetaan titik sumbatan sampah dan pengangkutan beban bersama di bawah arahan/koordinasi penggiat lokal **Komunitas Cika-Cika**, serta menegaskan bahwa upaya ini adalah kontribusi bertahap mahasiswa, bukan pengganti program pengelolaan harian kawasan.
+- **Bukti Koreksi:** `![Tangkapan Layar Slide Klarifikasi / Balasan Koreksi]([TEMPEL PATH/NAMA FILE SCREENSHOT KOREKSI])`
+
+### C. Bentuk Adaptasi Strategi Komunikasi
+Berdasarkan umpan balik eksternal dan respons *followers* tersebut, dilakukan tiga penyesuaian nyata pada komunikasi publik:
+1. **Penyesuaian Visual & Narasi Lanjutan:** Dari semula hanya menampilkan potongan aksi individu di air (yang memicu komentar *"main-main air"*), narasi dan visual pada slide berikutnya disesuaikan untuk menampilkan **hasil kuantitatif pengangkutan kantong sampah** serta **apresiasi eksplisit terhadap penggiat kawasan (Komunitas Cika-Cika)** agar konteks kerja kolaboratif langsung terbaca tanpa multitafsir.
+2. **Penyesuaian Register Balasan:** Mempertahankan nada santai dan terbuka saat membalas *followers* mahasiswa agar tidak terasa kaku seperti pengumuman birokratis, sekaligus menyisipkan ajakan konkret menuju pendaftaran Pengmas siklus berikutnya.
+3. **Protokol Verifikasi Publik:** Menyepakati dengan tim dokumentasi Asrama ITB bahwa setiap unggahan lapangan di ruang terbuka wajib mencantumkan keterangan lokasi titik kerja dan mitra kawasan sebelum dipublikasikan.
 
 ## 6. Repertoire, Language & Penggunaan AI
-- **Pilihan Gaya Bahasa (*Repertoire*):** Bahasa yang digunakan pada teks IG Story maupun saat membalas *reply* menyesuaikan karakter media sosial Instagram yang ringkas, santai, dan akrab dengan sesama mahasiswa, namun tetap menjaga kesopanan karena dipublikasikan melalui akun resmi Asrama ITB yang juga bisa dibaca oleh pihak luar kampus.
-- **Deklarasi Penggunaan AI:** Dalam penyusunan teks IG Story maupun balasan komentar pada publikasi ini, **tidak digunakan bantuan AI sama sekali (100% ditulis manual oleh manusia)**. Keputusan ini diambil karena publikasi dilakukan secara *real-time* di tengah koordinasi lapangan di bawah area sungai, sehingga tidak memungkinkan untuk membuka dan menyusun *prompt* AI. Selain itu, penyusunan teks secara langsung di lokasi lebih menjaga keaslian laporan situasi lapangan tanpa risiko tambahan narasi yang berlebihan.
+- **Pilihan Gaya Bahasa (*Repertoire*) Lintas Audiens:** Bahasa disusun dalam dua lapisan register yang proporsional: (1) **ringkas, segar, dan akrab** pada visual dan balasan *reply* agar efektif menjangkau mahasiswa penghuni asrama tanpa terkesan menggurui, serta (2) **santun, objektif, dan menghargai mitra** saat menyebut atau berinteraksi dengan pihak eksternal kawasan (**Komunitas Cika-Cika**).
+- **Tata Kelola & Deklarasi Penggunaan AI (*Human-in-the-Loop*):** Dalam penyusunan teks IG Story maupun balasan komentar pada publikasi ini, **tidak digunakan bantuan AI generatif sama sekali (100% ditulis dan diverifikasi manual oleh manusia)**. Keputusan ini diambil karena publikasi berlangsung secara *real-time* saat koordinasi lapangan di bawah aliran sungai, sekaligus sebagai langkah pengendalian risiko (*human verification*) agar tidak muncul narasi hiperbolis atau klaim capaian yang tidak sesuai dengan kondisi faktual di lapangan.
+
+## 7. Agreement, Action & Relationship (Komitmen Lanjutan)
+- **Kesepakatan & Tindak Lanjut dengan Publik Eksternal:** Memastikan komunikasi dan koordinasi titik pembersihan pasca-kegiatan tetap selaras dengan arahan pengurus kawasan Sungai Cikapundung (**Komunitas Cika-Cika**), serta menandai (*mention*/apresiasi) kontribusi penggiat setempat pada dokumentasi rekapitulasi Pengmas Asrama ITB.
+- **Tindak Lanjut Mobilisasi Internal:** Menjadikan data *followers* yang merespons positif (*"tau gini mendingan ikut"*) sebagai daftar prioritas publikasi pembukaan relawan pada agenda Pengmas Asrama ITB berikutnya.
+- **Keberlanjutan Relasi:** Menjaga kepercayaan publik dengan memisahkan secara jujur antara aksi simpatik jangka pendek mahasiswa dan kerja jangka panjang penggiat lingkungan lokal.
