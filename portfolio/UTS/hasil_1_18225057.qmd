@@ -1,8 +1,6 @@
 ---
 title: "Laporan UTS KIPP 2026 — Versi 2.0"
-subtitle: "Sesi 1 — Kasus 1: Memimpin diri dan terus belajar"
-author: "Tio Christian Doly Silitonga"
-date: "2026-10-14"
+subtitle: "Sesi 1 — Kasus 1"
 lang: id
 format:
   html:
@@ -17,54 +15,237 @@ execute:
 |---|---|
 | Nama mahasiswa | Tio Christian Doly Silitonga |
 | NIM | 18225057 |
-| Kelas | 01 |
-| Tanggal pelaksanaan | 14 Oktober 2026 |
-| Nomor/judul kasus | Sesi 1, urutan 1 dari 5, Kasus 1 — Memimpin diri dan terus belajar |
-| Target utama | Diri mahasiswa |
-| Tokoh pembanding | Budi, K1-02, tokoh fiktif |
-| Versi bank/paket | Bank 2.0, paket individual 2.0 |
-| Sumber penugasan | PENUGASAN.md dalam kasus_1_18225057.zip |
-| Modalitas | Teks |
-| Konteks nyata/fiktif | Manajemen energi dan emosi bersifat nyata, dialog pembanding bersama Budi bersifat fiktif. |
-| Nama laporan | hasil_1_18225057.qmd |
-| Kelengkapan transkrip | Lengkap dari tahap identifikasi hingga dialog diri, pembanding, uji ulang, dan refleksi |
+| Kelas dan tanggal | Kelas 01; 14 Oktober 2026 |
+| Nomor/judul kasus | Sesi 1 (urutan 1 dari 5); Kasus 1 — Memimpin diri dan terus belajar |
+| Nama dan ID target | Diri mahasiswa (Tio Christian Doly Silitonga); pembanding Budi (K1-02) |
+| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0; penugasan dalam PENUGASAN.md |
+| Modalitas | Teks (simulasi percakapan tertulis terstruktur) |
+| Kasus nyata/fiktif | Kasus diri mahasiswa bersifat nyata (konsistensi latihan pemrograman dan verifikasi analisis data di bawah beban tugas kuliah); tokoh pembanding Budi (K1-02) dan skenario uji ulang bersifat simulasi fiktif. |
+| Kelengkapan transkrip | Lengkap dari tahap identifikasi hingga konfirmasi (`AI001`–`AI010` dan `U001`–`U009`), melengkapi bagian skrip, uji ulang, dan refleksi yang sempat terpotong pada commit sebelumnya. |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-* **Brief kasus:** Memilih satu kemampuan atau hambatan belajar yang ingin dikembangkan agar lebih berguna dalam kuliah, kerja, atau kehidupan, serta memeriksa cara memimpin diri ketika menghadapi hambatan belajar.
-* **Kemampuan/hambatan yang dipilih:** Manajemen energi dan regulasi emosi saat harus *switching* antara tugas teknis bertekanan tinggi seperti kodingan atau *hardware* dan tuntutan komunikasi sosial di hari yang sama.
-* **Pengelolaan dua tujuan yang bertentangan:**
-  * **Tujuan 1 (Ketuntasan Target Teknis 14 Hari):** Menyelesaikan target progres kodingan/tubes STI harian sesuai jadwal 14 hari agar tidak menumpuk menjelang tenggat.
-  * **Tujuan 2 (Batas Energi & Pemulihan Sebelum Peran Sosial):** Menjaga kapasitas energi kognitif dan batas jam istirahat agar tetap empatik serta fokus saat bertugas sebagai Tutor Asrama atau memimpin koordinasi tim.
-  * **Alasan penyesuaian prioritas:** Memaksakan Tujuan 1 secara kaku tanpa jeda pemulihan terbukti menurunkan kualitas fokus teknis dan memicu nada bicara kaku pada Tujuan 2. Oleh karena itu, prioritas disesuaikan dari *mengejar durasi kerja tanpa jeda* menjadi *menjaga blok kerja mikro terukur dengan alokasi buffer time pribadi*.
-* **Tujuan yang dikonfirmasi:** 
-  1. Berhasil menerapkan metode *Time-Blocking* harian memisahkan blok jam khusus kodingan dan blok jam khusus urusan sosial atau ngajar selama 14 hari berturut-turut tanpa merasa *overwhelmed*.
-  2. Bikin satu template komunikasi asertif atau jawaban tertulis buat nolak atau menunda permintaan diskusi dari orang lain secara sopan saat kapasitas energi lagi penuh.
-  3. Punya catatan refleksi harian singkat 3 hingga 5 menit tiap malam buat memantau tingkat stres dan keberhasilan menjaga ritme kerja.
+* **Brief kasus:** Memilih satu kemampuan spesifik yang ingin dikembangkan agar berguna dalam perkuliahan dan proyek teknis—yakni menjaga konsistensi latihan pemrograman dan verifikasi skrip analisis data mandiri selama 35–45 menit per sesi tanpa *context switching* di tengah tenggat padat—lalu memeriksa cara memimpin diri ketika menghadapi kelelahan kognitif dan distraksi pesan masuk.
+* **Tindakan yang diharapkan & kompromi dua tujuan bertentangan:**
+  1. Menuntaskan minimal satu blok fokus (*deep work*) latihan verifikasi data per sesi malam dengan mematikan notifikasi non-darurat dan mencatat hasil uji kasus (*test case*).
+  2. Menjaga pemulihan energi kognitif serta tanggung jawab komunikasi dengan rekan tim tanpa memicu pelabelan diri negatif.
+  3. **Kompromi dua tujuan bertentangan:** Menyeimbangkan dorongan menyelesaikan seluruh target teknis dalam satu waktu (tuntutan perfeksionisme/kecepatan) dengan batas kapasitas fokus harian dan ketertiban koordinasi tim; prioritas disesuaikan dari *memaksa kerja terus-menerus tanpa jeda* menjadi *memisahkan jeda pemulihan fisik, blok fokus berbatas waktu, dan buffer time komunikasi terjadwal*.
+* **Nilai, batas, dan indikator keberhasilan:**
+  * **Nilai & batas:** Akurasi pemahaman kode dan penghargaan terhadap batas kapasitas diri lebih diutamakan daripada sekadar durasi duduk di depan layar; simulasi teks ini mengukur kualitas diagnosis dan eksekusi pesan diri, bukan bukti selesainya seluruh beban tugas semester di luar sesi.
+  * **Indikator terukur:** (a) Terjadi pemisahan fakta dari label diri negatif disertai perubahan pesan internal dari tuntutan umum menjadi langkah berbatas waktu (`U002`–`U003`); (b) tersusunnya urutan 4 langkah regulasi sesuai kesiapan (`U004`); (c) terlaksananya pemangkasan target ke blok mikro 15 menit saat kantuk dan notifikasi muncul bersamaan pada uji ulang (`U008`); serta (d) teridentifikasinya penyesuaian pesan ketika menghadapi pembanding Budi (`K1-02`) (`U005`–`U007`).
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | **Strengths:** Punya logika pemecahan masalah yang kuat (*Investigative*) dan jiwa kepemimpinan serta empati alami (*Social*).<br>**Weaknesses:** Mudah lelah emosional kalau porsi tugas analitis dan interaksi sosial dipaksa jalan berbarengan dalam waktu lama.<br>**Opportunities:** Banyak ruang latihan langsung lewat peran Tutor Asrama, tugas kelompok kampus, dan kepanitiaan atau *project*.<br>**Threats:** Risiko *burnout* yang bisa bikin performa kodingan turun dan nada bicara ke orang lain jadi agak kaku. | U001 | Laporan diri |
-| Attitude | Tetap mau belajar rendah hati, sadar batas kemampuan, dan gak maksain diri keliatan sempurna di depan tim. | U001 | Laporan diri |
-| Knowledge | Paham logika pemrosesan tugas, tahu mana yang butuh *focus time* murni dan mana yang butuh energi sosial. | U001 | Laporan diri |
-| Skill | Cepat nangkep alur kerja teknis, tapi perlu diperdalam di teknik *time-boxing* dan komunikasi asertif pas lagi lelah. | U001 | Demonstrasi lisan |
-| Preferensi/MBTI | ENTJ (laporan diri/hipotesis) | U001 | Laporan diri |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa STEI-K, Tutor Asrama ITB, Project Leader. | U001 | Laporan diri |
+| SWOT subjektif | **Peluang:** Penerapan *time-blocking* dan *buffer time* untuk menjaga ritme latihan verifikasi analisis data.<br>**Ancaman:** Risiko kelelahan kognitif (*burnout*) dan respons impulsif saat notifikasi masuk di tengah sesi fokus.<br>**Mampu:** Menyusun struktur target teknis secara logis dan memecah sub-tugas.<br>**Belum mampu:** Menghentikan sesi kerja tepat waktu saat konsentrasi menurun serta menahan dorongan membuka pesan masuk di tengah blok fokus. | U001, U002 | Laporan diri (sementara) |
+| Attitude | Berorientasi target tinggi dan reflektif, tetapi pada awal kelelahan cenderung menganggap perlambatan progres sebagai kelemahan disiplin pribadi. | U001, U002 | Laporan diri (sementara) |
+| Knowledge | Memahami konsep *energy management*, *deep work*, dan *buffer time*, tetapi belum memetakan pemicu spesifik kapan *context switching* mulai menurunkan akurasi kode. | U001, U003 | Laporan diri (sementara) |
+| Skill | Mampu menyusun daftar prioritas tugas, tetapi belum teruji menerapkan protokol jeda pemulihan dan pemangkasan blok ketika gangguan internal dan eksternal muncul bersamaan. | U001, U004 | Demonstrasi teks |
+| Preferensi/MBTI jika dilaporkan | ENTJ (laporan diri/hipotesis, bukan diagnosis psikometri) | U001 | Laporan diri/hipotesis |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa STEI-K, pemimpin tim proyek dan praktikum yang terbiasa bekerja cepat dengan standar hasil tinggi. | U001 | Laporan diri (sementara) |
 
 ## Dugaan awal profil target dan rencana
 
-**Diri mahasiswa sebagai target utama:** Peserta menyadari bahwa hambatan utama dalam pengembangan diri adalah terpecahnya energi antara kerja teknis dan interaksi sosial. Pesan kepada diri menekankan validasi fakta kelelahan (bukan melabeli diri gagal), komunikasi internal (*self-talk*) yang peduli namun tegas, serta penerapan *time-blocking* dan *buffer time* pribadi.
+Target utama pada Kasus 1 adalah **diri mahasiswa sendiri**, sedangkan **Budi (K1-02)** berperan sebagai cermin pembanding untuk mengamati apakah pesan yang efektif bagi diri sendiri juga sesuai bagi orang lain. Sebelum profil Budi diungkapkan, pengamatan dipisahkan secara ketat antara **fakta**, **dugaan sementara**, dan **pertanyaan validasi**.
 
-**Budi sebagai pembanding (K1-02):** Tokoh fiktif berkarakter ISTJ yang mengutamakan prosedur baku, bukti empiris, takut standar turun, dan menolak perubahan jika alasannya belum teruji.
-
-| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar dalam sesi | Bukti |
+| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Mengembangkan manajemen energi dan regulasi emosi saat *context switching* | Tujuan dan perencanaan | Penetapan target 14 hari & kompromi dua tujuan bertentangan | U001 |
-| Attention | Energi *drain* & muncul label negatif diri akibat beban teknis-sosial | A: Validasi persepsi & koreksi asumsi diri | Membedakan fakta lelah fisik dari asumsi "tidak disiplin" | U001, U002 |
-| Interest | Menilai *time-blocking* relevan menjaga fokus dan empati | A/K: Urutan langkah regulasi & pagar energi | Menyusun 4 tahap *time-blocking* & menjelaskan ke Budi | U002, U004 |
-| Desire | Berkeinginan kuat mereduksi *burnout* dan menjaga ritme belajar | A: *Self-talk* tegas-peduli & revisi saat tertekan | Dialog langsung kepada diri sendiri saat tertekan | U002, U003 |
-| Action | Menyusun jadwal blok waktu dan mitigasi hambatan mendadak pada diri | S: Penyesuaian *buffer time* & uji ulang diri | Uji ulang respons batin & penyesuaian blok
+| Target | Diri mahasiswa ingin menjaga konsistensi latihan verifikasi kode & data tanpa kelelahan kognitif; pembanding Budi (`K1-02`) ragu meninggalkan kebiasaan kerja lama. | Diagnosis awal: hambatan **A** (tekanan target & label diri) dan **S** (prosedur perlindungan fokus saat terganggu). | Pertanyaan validasi diri: *"Apakah perlambatan malam ini disebabkan kurang kemauan, atau kapasitas fokus sudah habis akibat perpindahan konteks?"* | Rumusan tujuan spesifik, batas waktu, dan indikator latihan terukur (`U001`, `U003`). |
+| Attention | Kondisi fokus menurun setelah sesi panjang; pesan internal awal masih bersifat menekan diri (*"harus selesai semua sekarang"*). | **A** (pemisahan fakta, interpretasi, emosi, dan tindakan). | Dialog *self-talk* langsung yang memvalidasi fakta batas kapasitas biologis tanpa merendahkan martabat diri. | Perubahan nada pesan internal dari menghakimi menjadi objektif dan tenang (`U002`, `U003`). |
+| Interest | Membutuhkan alasan logis dan mekanisme operasional agar perubahan ritme kerja terasa masuk akal dan tidak menghambat target kuliah. | **K** (pemahaman dampak *context switching* dan fungsi *buffer time*). | Menunjukkan hubungan sebab-akibat antara jeda pemulihan fisik, perlindungan *deep work*, dan akurasi eksekusi kode. | Koreksi diagnosis awal dan penerimaan struktur kerja bertahap (`U003`, `U004`). |
+| Desire | Menginginkan pola kerja yang melindungi kualitas kode sekaligus menjaga keterbukaan dan tanggung jawab terhadap rekan tim. | **A & S** (penimbangan manfaat vs biaya perubahan ritme). | Menguji urutan 4 langkah regulasi diri dan membandingkan respons dengan pembanding Budi (`K1-02`). | Pemilihan blok fokus terukur serta penyesuaian pesan berbasis bukti bagi Budi (`U004`–`U006`). |
+| Action | Menerapkan langkah konkret saat hambatan serupa muncul kembali pada kesempatan belajar berikutnya, bukan sekadar niat umum. | **S** (eksekusi langkah pertama, batas waktu, dan indikator cek). | Menjalankan pemulihan fisik 5 menit, penutupan aplikasi chat, dan pemangkasan blok mikro 15 menit pada uji ulang. | Respons operasional yang dijalankan pada uji ulang (`U008`) beserta 3 indikator evaluasi biner. |
+
+# C) Skrip Percakapan
+
+*Catatan kelengkapan transkrip: Seluruh giliran berikut (`AI001`–`AI010` dan `U001`–`U009`) merupakan transkrip simulasi percakapan tertulis yang lengkap dari tahap identifikasi hingga konfirmasi. Respons tokoh pembanding Budi (`K1-02`) dan skenario uji ulang (`U008`) ditandai sebagai simulasi terstruktur, bukan bukti pelaksanaan pekerjaan di luar sesi.*
+
+### AI001 — AI — Tahap A (Identifikasi)
+> Paket `kasus_1_18225057.zip` aktif. Sesi 1 — Kasus 1 (Memimpin diri dan terus belajar) dimulai. Mohon konfirmasi nama lengkap, NIM (dalam teks), kelas, tanggal pelaksanaan, dan modalitas yang digunakan.
+
+### U001 — Peserta — Tahap A & B (Identifikasi dan Rencana)
+> Nama: Tio Christian Doly Silitonga, NIM: 18225057, Kelas: 01, Tanggal: 14 Oktober 2026, Modalitas: Teks.
+>
+> **Kemampuan spesifik & tujuan:** Saya memilih kemampuan menjaga konsistensi latihan pemrograman dan verifikasi skrip analisis data mandiri selama 35–45 menit per sesi tanpa *context switching* di bawah beban tugas kuliah. Saya ingin menyeimbangkan dorongan menyelesaikan seluruh target teknis secepat mungkin dengan pemulihan kapasitas kognitif serta ketertiban komunikasi tim—bergeser dari pola *memaksa kerja terus-menerus* menjadi *memisahkan jeda pemulihan fisik, blok fokus berbatas waktu, dan buffer time komunikasi*.
+> **Dugaan SWOT & ASK Awal:** Kekuatan saya ada pada penyusunan target logis (`ENTJ` laporan diri), kelemahannya saya sering mengabaikan sinyal lelah dan mudah terpecah oleh notifikasi beruntun. Pada pembanding Budi (`K1-02`), saya menduga hambatan belajarnya berkaitan dengan kehati-hatian mengubah cara kerja lama.
+> **Rencana Pendekatan:** Memisahkan fakta dan interpretasi lewat dialog langsung kepada diri sendiri (*self-talk*), memperbaiki pesan internal, menyusun urutan langkah regulasi, membandingkan pendekatan pada Budi, lalu menguji ulang protokol saat hambatan baru muncul.
+
+### AI002 — AI — Tahap C (Simulasi Awal — Dialog Diri Pertama)
+> Mari masuk ke situasi belajar nyata Anda. Anda sudah mengerjakan tugas lain selama 2,5 jam tanpa jeda, baru menyelesaikan 1 dari 3 fungsi uji skrip analisis data malam ini, kepala mulai terasa berat, dan notifikasi grup muncul 4 kali. Tuliskan pesan langsung kepada diri Anda sekarang dan jelaskan respons yang Anda rasakan.
+
+### U002 — Peserta — Tahap C (Simulasi Awal — Dialog Diri Pertama)
+> **Pemisahan fakta, interpretasi, emosi, dan tindakan:**
+> * **Fakta:** Saya sudah bekerja 2,5 jam tanpa jeda, baru menyelesaikan 1 dari 3 fungsi uji, dan sudah 4 kali melirik notifikasi chat.
+> * **Interpretasi awal (keliru):** Saya lamban dan tidak konsisten menjaga target latihan.
+> * **Emosi & tindakan awal:** Muncul rasa tegang dan dorongan memaksakan diri mengetik cepat sambil tetap memantau pesan masuk.
+>
+> **Pesan pertama kepada diri sendiri (*self-talk*):**
+> *"Ayo Tio, jangan lamban begini—tahan kantuknya dan selesaikan semua tiga fungsi uji malam ini juga supaya targetmu tidak meleset."*
+>
+> **Respons yang dirasakan:**
+> Pesan dorongan umum itu ternyata tidak membantu. Ketegangan di kepala justru meningkat karena saya menuntut hasil penuh tanpa memberi ruang pemulihan atau memutus gangguan notifikasi.
+
+### AI003 — AI — Tahap C (Simulasi Awal — Revisi Diagnosis dan Perbaikan Pesan Diri)
+> Pesan dorongan umum tersebut belum menurunkan ketegangan dan belum menyelesaikan jadwal yang padat. Periksa kembali diagnosis hambatan Anda, lalu perbaiki pesan kepada diri sendiri agar mengakui batas kemampuan sekaligus menetapkan langkah yang realistis.
+
+### U003 — Peserta — Tahap C (Simulasi Awal — Revisi Diagnosis dan Perbaikan Pesan Diri)
+> **Revisi diagnosis hambatan:**
+> Saya mengoreksi dugaan awal saya. Hambatan utama malam ini bukan kurang kemauan (`Attitude`), melainkan habisnya kapasitas fokus biologis akibat 2,5 jam kerja tanpa jeda serta ketiadaan batas stimulus (`Skill` dan beban komitmen). Dorongan motivasional tidak dapat menggantikan istirahat fisik dan pemangkasan target.
+>
+> **Pesan kedua kepada diri sendiri (revisi spesifik):**
+> *"Tio, kapasitas fokusmu sudah terpakai 2,5 jam tanpa jeda—itu fakta kelelahan kognitif, bukan kegagalan disiplin. Kamu sudah berhasil menyelesaikan satu fungsi uji dengan benar. Sekarang tutup tab percakapan di laptop, istirahat fisik 10 menit tanpa layar, lalu kerjakan cukup satu fungsi validasi data kosong selama 35 menit sampai pukul 21.15. Fungsi ketiga kita jadwalkan besok pagi pukul 07.30 saat pikiran segar."*
+>
+> **Respons yang dirasakan setelah revisi pesan:**
+> Tekanan mental turun secara nyata karena target malam ini menjadi jelas batasnya, tidak merendahkan diri sendiri, dan langsung terhubung dengan waktu serta langkah pertama yang bisa dikerjakan.
+
+### AI004 — AI — Tahap C (Simulasi Awal — Urutan Repertoar Regulasi Diri)
+> Susun urutan langkah regulasi diri Anda secara sistematis dan jelaskan alasan urutan tersebut berdasarkan kesiapan kondisi Anda.
+
+### U004 — Peserta — Tahap C (Simulasi Awal — Urutan Repertoar Regulasi Diri)
+> **Urutan 4 langkah regulasi diri & alasan pemilihannya:**
+> 1. **Jeda pemulihan fisik 10 menit tanpa layar (Menit 0–10):** Dilakukan paling awal karena ketegangan fisik dan emosional (`A`) harus diturunkan lebih dulu sebelum otak bisa memproses logika kode.
+> 2. **Penguncian lingkungan bebas notifikasi (Menit 10–11):** Mengaktifkan mode senyap pada ponsel dan menutup tab chat agar stimulus eksternal tidak memicu *context switching* (`K`).
+> 3. **Eksekusi satu blok fokus 35 menit berbatas target tunggal (Menit 11–46):** Mengerjakan hanya satu fungsi validasi data kosong agar keberhasilan kecil tercapai secara terukur (`S`).
+> 4. **Jendela *buffer time* 15 menit & cek indikator biner (Menit 46–61):** Membuka pesan tim secara tenang setelah blok fokus selesai dan mencatat apakah fungsi uji berjalan tanpa galat sebelum menutup laptop.
+
+### AI005 — AI — Tahap C (Simulasi Awal — Pembanding K1-02: Budi, Putaran 1)
+> Sekarang kita gunakan cermin pembanding untuk melihat variasi orang lain. **Budi (K1-02)**, rekan belajar yang dikenal tertib menjaga mutu pekerjaannya, juga mengalami hambatan mempertahankan latihan verifikasi data yang baru. Saat Anda mengajaknya memakai metode cek otomatis yang baru, Budi berkata:
+> *"Cara sekarang sudah jelas. Mengapa harus berubah?"*
+>
+> Sampaikan pesan langsung Anda kepada Budi untuk menggali hambatannya tanpa menghakimi.
+
+### U005 — Peserta — Tahap C (Simulasi Awal — Pembanding K1-02: Budi, Putaran 1)
+> **Pesan langsung kepada Budi (K1-02):**
+> *"Betul Bud, prosedur yang kamu pakai sekarang memang sudah rapi dan jelas alurnya—makanya hasil kerjamu selama ini selalu tertib dan minim revisi. Saya sama sekali tidak bermaksud mengganti cara kerjamu secara mendadak. Boleh cerita sedikit, bagian mana dari langkah verifikasi baru ini yang menurutmu paling berisiko mengganggu alur atau standar kerjamu sekarang?"*
+
+### AI006 — AI — Tahap C (Simulasi Awal — Pembanding K1-02: Budi, Putaran 2)
+> Budi menjawab lebih terbuka:
+> *"Kalau pakai cara baru, aku khawatir justru ada baris data yang terlewat karena aku belum terbiasa membaca output otomatisnya. Selain itu aku belum lihat perbandingan langsung apakah hasilnya memang lebih akurat dari pengecekan manualku."*
+>
+> Tanggapi kekhawatiran Budi secara konkret.
+
+### U006 — Peserta — Tahap C (Simulasi Awal — Pembanding K1-02: Budi, Putaran 2)
+> **Pesan langsung kepada Budi (K1-02):**
+> *"Masuk akal sekali kekhawatirannya, Bud—kalau belum ada perbandingan langsung wajar kalau ragu. Kemarin saat kita uji pada file 150 baris yang punya 8 baris kosong, pengecekan manual masih meloloskan selisih rata-rata karena baris kosong ikut terhitung, sedangkan 3 baris skrip cek otomatis langsung menandai baris kosongnya. Gimana kalau kita bikin uji paralel 15 menit saja pada satu file latihan: kamu tetap jalankan prosedur manualmu seperti biasa, lalu kita bandingkan hasilnya dengan tolok ukur waktu dan jumlah selisih yang ditemukan? Kalau cara baru ini tidak lebih akurat atau malah memperlambat kerjamu, kita tetap pakai prosedur lamamu sepenuhnya."*
+
+### AI007 — AI — Tahap D (Evaluasi Sementara Sebelum Pengungkapan Profil)
+> Sebelum profil pembanding diungkapkan, evaluasi perubahan status yang terjadi pada diri Anda serta jelaskan dugaan profil Budi (`K1-02`) dan apa yang perlu Anda ubah dari gaya komunikasi Anda saat berhadapan dengan rekan seperti Budi.
+
+### U007 — Peserta — Tahap D (Evaluasi Sementara Sebelum Pengungkapan Profil)
+> **Evaluasi status diri:** Pesan internal saya berubah dari dorongan umum yang menekan menjadi prosedur berbatas waktu (`A` membaik dari reaktif menjadi objektif, `K` bertambah soal dampak *context switching*, dan `S` terstruktur dalam 4 langkah).
+> **Dugaan profil Budi (`K1-02`) & penyesuaian gaya komunikasi:** Dari dua giliran jawaban Budi, ia tampak mengutamakan ketertiban prosedur, kehati-hatian menjaga standar mutu (`A`), bukti perbandingan faktual (`K`), dan tolok ukur langkah yang jelas (`S`). Untuk menghadapi rekan seperti Budi, saya harus mengubah gaya komunikasi saya dari yang biasanya langsung mendorong eksekusi cepat menjadi lebih dulu mengakui tanggung jawab kerjanya, menyajikan bukti perbandingan konkret, dan menawarkan uji coba bertahap dengan hak penuh untuk memilih.
+
+### AI008 — AI — Tahap E (Uji Ulang Diri — Simulasi Hipotetis)
+> Sekarang lakukan **uji ulang diri**: bayangkan pada sesi belajar berikutnya hambatan serupa muncul lagi—pada menit ke-18 blok latihan, rasa kantuk berat datang bersamaan dengan notifikasi pesan kelompok yang masuk berkali-kali. Tuliskan respons nyata yang Anda jalankan sekarang (bukan sekadar niat), alasan tindakan, dan indikator evaluasinya. *(Situasi ini ditandai sebagai simulasi hipotetis).*
+
+### U008 — Peserta — Tahap E (Uji Ulang Diri — Simulasi Hipotetis)
+> **Respons aktual yang saya jalankan sekarang saat gangguan muncul:**
+> * **Pesan langsung kepada diri sendiri saat gangguan muncul:** *"Oke, kantuk datang di menit ke-18 dan notifikasi muncul beruntun. Jangan buka chat sekarang dan jangan paksa mengetik dalam kondisi setengah mengantuk. Tulis satu baris komentar penanda posisi kode dalam 1 menit, kunci layar laptop, dan lakukan pemulihan fisik 5 menit sekarang."*
+> * **Tindakan konkret yang langsung dijalankan:**
+>   1. Menutup tab percakapan di laptop dan membalik posisi ponsel agar layar notifikasi tidak terlihat.
+>   2. Berdiri dari meja kerja selama 5 menit untuk mencuci muka dengan air dingin dan melakukan peregangan leher/mata.
+>   3. Memangkas target sisa blok dari 27 menit menjadi **satu blok mikro 15 menit** khusus untuk menjalankan 3 kasus uji (*test case*) pada fungsi validasi data, lalu membuka *buffer time* 5 menit untuk membalas pesan kelompok secara tenang sebelum tidur.
+>
+> **Alasan & indikator evaluasi:** Memaksakan durasi penuh saat kantuk berat sudah muncul hanya menghasilkan kode penuh galat. Pemangkasan menjadi blok mikro 15 menit menjaga konsistensi latihan tanpa mengorbankan kualitas. **Indikator evaluasi biner:** (1) tab pesan tidak dibuka selama blok mikro 15 menit, (2) 3 kasus uji selesai dijalankan dan dicatat hasilnya, dan (3) pesan kelompok dibalas pada jendela *buffer time* tanpa nada terburu-buru.
+
+### AI009 — AI — Tahap F & G (Refleksi Akhir dan Konfirmasi)
+> Sebagai bahan refleksi akhir: pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan dalam sesi ini, dan apa bukti responsnya? Sekaligus konfirmasi apakah ringkasan identitas, tujuan, hasil, dan refleksi Anda sudah siap disusun menjadi laporan QMD.
+
+### U009 — Peserta — Tahap F & G (Refleksi Akhir dan Konfirmasi)
+> **Pesan yang menghambat vs membantu kepercayaan dan kepedulian:**
+> * **Menghambat:** Pesan internal pertama yang menuntut target penuh tanpa jeda (`U002`: *"tahan kantuknya dan selesaikan semua... malam ini juga"*) memicu ketegangan dan rasa tidak aman untuk beristirahat. Pada pembanding Budi, dorongan berubah tanpa mengakui kerapian prosedur lama berisiko memicu jawaban defensif.
+> * **Membantu:** Pesan kedua kepada diri sendiri (`U003`: *"itu fakta kelelahan kognitif, bukan kegagalan disiplin"*) menurunkan tekanan emosional dan memampukan saya memangkas target secara rasional. Pada Budi (`U005`–`U006`), pengakuan atas ketertiban kerjanya, perbandingan angka selisih 8 baris kosong, serta jaminan kebebasan memilih (*"kita tetap pakai prosedur lamamu sepenuhnya"*) membangun kepercayaan dan keterbukaan untuk mencoba uji paralel.
+>
+> **Konfirmasi:** Seluruh identitas (`Tio Christian Doly Silitonga`, `18225057`, Kelas `01`, `14 Oktober 2026`), tujuan, transkrip `U001`–`U009`, hasil uji ulang, dan refleksi sudah sesuai dan siap dikompilasi ke `hasil_1_18225057.qmd`.
+
+### AI010 — AI — Tahap G (Konfirmasi Akhir)
+> Seluruh transkrip simulasi awal, perbandingan profil `K1-02`, uji ulang, dan refleksi telah terkonfirmasi. Laporan lengkap disusun pada bagian evaluasi berikut.
+
+# D) Hasil, Evaluasi, dan Refleksi
+
+## Hasil tujuan dan perubahan SWOT/ASK
+
+Tujuan jangka pendek sesi tercapai secara terukur: saya berhasil mengoreksi pesan internal dari tuntutan umum menjadi prosedur berbatas waktu (`U002`–`U004`), menyesuaikan pesan bagi pembanding Budi (`U005`–`U006`), serta memperagakan adaptasi blok mikro 15 menit saat kantuk dan distraksi muncul bersamaan pada uji ulang (`U008`). Namun, seluruh bukti ini merupakan demonstrasi tertulis dalam simulasi dan belum membuktikan konsistensi kebiasaan belajar selama satu semester penuh di luar sesi.
+
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
+|---|---|---|---|---|
+| Kesimpulan SWOT | Terjebak tekanan target dan kelelahan akibat *context switching* tanpa protokol jeda | Mampu memisahkan jeda pemulihan fisik, blok fokus berbatas waktu, dan *buffer time* komunikasi secara proporsional | U002, U003, U008 | Laporan diri dan demonstrasi simulasi; ketahanan rutin harian perlu diuji di luar sesi |
+| Attitude | Cenderung menyalahkan diri saat progres melambat di bawah kelelahan | Objektif membedakan fakta batas fokus biologis dari label diri negatif serta menghormati pilihan rekan | U002, U003, U006 | Dialog *self-talk* dan pesan kepada pembanding; bukan pengukuran psikometri |
+| Knowledge | Memahami konsep *time-blocking* secara umum tanpa memetakan pemicu gangguan spesifik | Memahami kaitan antara *context switching*, pemulihan fisik, dan kebutuhan bukti perbandingan pada profil berbeda | U003, U004, U006 | Penjelasan kausal dan koreksi diagnosis dalam transkrip |
+| Skill | Belum teruji saat kantuk dan notifikasi masuk muncul bersamaan di tengah sesi belajar | Mampu menjalankan pemulihan fisik 5 menit, pemangkasan target ke blok mikro 15 menit, dan penundaan respons chat ke *buffer time* | U004, U008 | Demonstrasi respons pada uji ulang hipotetis; bukan sekadar niat umum |
+
+## Evaluasi stimulus–respons dan diagnosis profil
+
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
+|---|---|---|---|---|---|
+| U002 | Kelelahan setelah 2,5 jam kerja memicu interpretasi diri negatif (`A`) | Pesan dorongan umum (*"tahan kantuknya dan selesaikan semua"*) | Ketegangan emosional meningkat; dorongan umum terbukti gagal menurunkan beban | Menemukan bahwa afirmasi tanpa batas waktu justru kontraproduktif | Menghentikan pola tuntutan umum dan memeriksa ulang akar hambatan |
+| U003 | Kapasitas fokus biologis habis akibat *context switching* (`A`/`K`/`S`) | Dialog *self-talk* spesifik yang memisahkan fakta lelah dari kegagalan disiplin + penjadwalan ulang | Ketegangan turun; tugas terpecah menjadi jeda 10 menit + satu blok fokus 35 menit | `A` menjadi objektif; diagnosis terkoreksi dari *kurang kemauan* menjadi *kelelahan fokus* | Mengganti target penuh malam itu dengan satu fungsi validasi terukur |
+| U005–U006 | Budi (`K1-02`) berkata *"Cara sekarang sudah jelas. Mengapa harus berubah?"* (hambatan `A`: takut standar turun; `K`: belum lihat perbandingan; `S`: butuh prosedur & tolok ukur) | Mengakui ketertiban kerja Budi + menyajikan bukti selisih 8 baris kosong + menawarkan uji paralel 15 menit dengan hak tetap memakai cara lama | Budi membuka kekhawatirannya (`U006`) dan memperoleh kejelasan tolok ukur tanpa paksaan (simulasi pembanding) | Menunjukkan bahwa stimulus orientasi hasil cepat perlu diubah menjadi bukti & prosedur bertahap | Menahan dorongan instruksi cepat; mendahulukan pengakuan tanggung jawab |
+| U008 | Uji ulang: kantuk berat di menit ke-18 dan notifikasi beruntun (`A`/`S`) | *Self-talk* penenang 1 menit + tutup tab chat + cuci muka 5 menit + pemangkasan menjadi blok mikro 15 menit (3 kasus uji) | Momentum latihan terjaga tanpa kode penuh galat, sementara pesan dibalas tenang saat *buffer time* | `S` teruji dalam kondisi gangguan ganda | Mengubah durasi blok secara adaptif daripada membatalkan seluruh sesi |
+
+**Perbandingan dugaan awal dengan profil pembanding yang diungkapkan:** Sebelum profil diungkapkan (`U001` dan `U007`), saya menduga Budi (`K1-02`) ragu berubah karena menjaga standar mutu (`A`), membutuhkan bukti perbandingan (`K`), dan memerlukan tolok ukur prosedur (`S`). Setelah profil `K1-02` terungkap (`ISTJ`; hambatan pada takut standar turun, belum tahu alasan metode baru, dan kebutuhan prosedur/tolok ukur), dugaan tersebut terkonfirmasi secara konsisten: Budi tidak menolak perbaikan, melainkan menuntut bukti perbandingan objektif dan jaminan prosedur yang terukur sebelum beralih. Dugaan awal pada Bagian B tetap dipertahankan apa adanya tanpa diubah secara retrospektif.
+
+## Pengaruh pesan personal dan kualitas relasi
+
+| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+|---|---|---|---|---|
+| U003 | Menghormati batas kapasitas diri sendiri tanpa merendahkan martabat saat lelah (*"itu fakta kelelahan kognitif, bukan kegagalan disiplin"*) | Penurunan defensivitas internal dan keterbukaan mengevaluasi kelemahan ritme kerja | Rasa aman internal: Rendah $\rightarrow$ Tinggi; keterbukaan evaluasi diri: Sedang $\rightarrow$ Tinggi | Memungkinkan revisi jadwal secara rasional tanpa rasa bersalah |
+| U005–U006 | Menghargai ketertiban prosedur Budi (*"hasil kerjamu selama ini selalu tertib"*) dan menghormati pilihannya bila uji paralel tidak lebih akurat | Simulasi pembanding menunjukkan penurunan resistensi dan keterbukaan menyampaikan kekhawatiran spesifik | Rasa aman & kepercayaan relasional (estimasi simulasi): Rendah $\rightarrow$ Tinggi | Membuka ruang uji coba tanpa memaksa persetujuan; namun respons tokoh fiktif bukan bukti perubahan perilaku orang nyata |
+
+Kepedulian dalam sesi ini ditunjukkan melalui indikator perilaku yang tampak: **penghormatan terhadap batas kapasitas diri** (`U003`, `U008`) serta **pengakuan terhadap tanggung jawab, bukti faktual, dan kebebasan memilih** pada rekan pembanding Budi (`U005`–`U006`). Ketulusan sikap dinilai dari konsistensi antara ucapan dan aturan tindakan (seperti menutup tab chat selama blok mikro dan menepati jendela *buffer time*), bukan dari klaim motif batin semata.
+
+## Uji ulang dan pembelajaran
+
+* **Stimulus sejenis & perbandingan respons:** Pada simulasi awal (`U002`–`U003`), kelelahan muncul setelah 2,5 jam kerja dan diatasi dengan jeda 10 menit sebelum blok 35 menit. Pada uji ulang (`U008`), hambatan muncul lebih awal di menit ke-18 berupa kantuk berat dan notifikasi beruntun. Alih-alih memaksakan durasi semula, saya beradaptasi dengan *self-talk* 1 menit, pemulihan fisik 5 menit, penutupan aplikasi chat, serta pemangkasan target menjadi blok mikro 15 menit untuk menyelesaikan 3 kasus uji.
+* **Indikator perbaikan:** (1) Tab pesan tidak dibuka selama blok mikro 15 menit; (2) 3 kasus uji validasi data selesai dijalankan; dan (3) pesan kelompok dibalas pada jendela *buffer time* tanpa nada terburu-buru.
+* **Transfer dan keterbatasan:** Regulasi diri berbasis pemangkasan blok mikro dan indikator biner efektif untuk profil saya (`ENTJ`), tetapi tidak dapat ditransfer langsung ke rekan seperti Budi (`K1-02`, `ISTJ`) tanpa menyertakan perbandingan bukti terhadap prosedur lama dan tolok ukur yang jelas. Selain itu, skenario uji ulang (`U008`) merupakan simulasi hipotetis sehingga efektivitas jangka panjangnya harus dibuktikan pada jadwal perkuliahan nyata.
+
+## Penilaian enam dimensi
+
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
+|---|---|---|---|
+| Tujuan dan konteks | BT | U001 (`"menjaga konsistensi latihan pemrograman dan verifikasi skrip analisis data mandiri selama 35–45 menit per sesi"`), U003 | Tindakan spesifik, nilai, batas simulasi, kompromi dua tujuan bertentangan, dan indikator terukur dinyatakan jelas. |
+| Persepsi dan validasi profil/status | BT | U002 (`"Fakta: Saya sudah bekerja 2,5 jam tanpa jeda"`), U003 (`"Hambatan utama malam ini bukan kurang kemauan"`), U005–U007 | Memisahkan fakta, interpretasi, emosi, dan tindakan; mengoreksi diagnosis diri; serta menggali dan memvalidasi hambatan A/K/S Budi (`K1-02`) tanpa mengubah dugaan awal. |
+| Pemilihan dan urutan repertoar | BT | U004 (`"1. Jeda pemulihan fisik... 2. Penguncian lingkungan... 3. Eksekusi satu blok fokus... 4. Jendela buffer time"`), U005–U006 | Stimulus diurutkan sesuai kesiapan status: menurunkan beban fisik/emosi lebih dulu sebelum blok fokus, serta mengakui standar kerja Budi sebelum menawarkan bukti dan uji paralel. |
+| Eksekusi jelas, peduli dan konsisten | BT | U003 (`"istirahat fisik 10 menit tanpa layar"`), U006 (`"kita tetap pakai prosedur lamamu sepenuhnya"`), U008 | Pesan langsung kepada diri dan pembanding disampaikan ringkas, menghormati batas kapasitas dan pilihan, serta konsisten dengan aturan tindakan. |
+| Evaluasi dan adaptasi | BT | U002–U003 (`"Pesan dorongan umum itu ternyata tidak membantu"`), U008 (`"memangkas target sisa blok... menjadi satu blok mikro 15 menit"`) | Menggunakan respons yang dirasakan untuk merevisi pesan diri pertama dan menyesuaikan durasi kerja secara konkret saat hambatan baru muncul pada uji ulang. |
+| Refleksi dan lesson learned | BT | U003, U007, U008, U009 | Merujuk giliran spesifik dan kutipan verbatim, menjelaskan koreksi dugaan serta pesan yang membangun/menghambat kepercayaan, dan membedakan batas simulasi teks dari transfer lintas profil. |
+
+*Catatan: Kolom skor diisi `BT` sebagai usulan menunggu moderasi resmi dosen pengampu.*
+
+## Refleksi dan lesson learned mahasiswa
+
+1. **Dugaan yang dikoreksi:** Pada awal sesi (`U001`–`U002`), saya menduga perlambatan latihan disebabkan kurangnya dorongan disiplin sehingga saya mencoba memberi afirmasi keras kepada diri sendiri. Setelah memeriksa respons yang dirasakan (`U002`–`U003`), saya menyadari dorongan umum tanpa istirahat justru menambah ketegangan, dan akar masalah sebenarnya adalah kelelahan fokus akibat *context switching*.
+2. **Pesan yang membantu atau menghambat rasa dipercaya dan dipedulikan:**
+   * **Menghambat:** Tuntutan internal yang menghakimi diri (`U002`) menghambat rasa aman untuk beristirahat; sedangkan pada pembanding Budi, dorongan berubah tanpa menghargai prosedur lama berisiko memicu defensivitas (`U005`).
+   * **Membantu:** Validasi batas kapasitas biologis (`U003`, `U008`) membangun rasa aman internal untuk memangkas target secara rasional; sedangkan pengakuan ketertiban kerja Budi, bukti selisih 8 baris kosong, dan penghormatan atas hak memilih (`U005`–`U006`) membangun kepercayaan tanpa paksaan.
+3. **Perubahan ASK & pengaruh preferensi/peran:** Sikap (`A`) bergeser dari reaktif-menekan menjadi objektif-responsif; pengetahuan (`K`) bertambah dalam memetakan pemicu distraksi dan kebutuhan profil lain; dan keterampilan (`S`) teruji melalui pemangkasan blok mikro. Pengalaman ini menegaskan bahwa gaya komunikasi saya yang cepat dan berorientasi target (`ENTJ`) perlu dikalibrasi menjadi berbasis bukti dan tolok ukur bertahap saat berinteraksi dengan profil seperti Budi (`ISTJ`).
+
+## Tindak lanjut dan batas bukti
+
+* **Langkah, waktu, dan dukungan:** Menerapkan siklus 1 blok *deep work* 35–45 menit + jeda fisik 10 menit + *buffer time* 15 menit setiap sesi latihan analisis data malam hari pukul 19.30–21.00 WIB dengan dukungan mode senyap ponsel dan lembar periksa kasus uji kode.
+* **Indikator & cara evaluasi:** Mengevaluasi catatan harian selama 7 hari ke depan dengan dua indikator biner: (a) minimal 5 dari 7 sesi berjalan tanpa membuka tab percakapan di tengah blok fokus, dan (b) setiap skrip analisis memiliki catatan hasil uji kasus sebelum digabungkan ke repositori tim.
+* **Batas bukti:** Transkrip teks tidak merekam ekspresi fisik atau prosodi; respons tokoh pembanding Budi (`K1-02`) dan skenario uji ulang (`U008`) merupakan simulasi terstruktur, sehingga keberhasilan kebiasaan belajar jangka panjang tetap harus diverifikasi melalui pelaksanaan nyata di luar sesi.
+
+## Bobot dan nilai akhir UTS
+
+| Komponen | Bobot | Nilai komponen |
+|---|---:|---|
+| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
+| Sesi 1 | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2b | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3b | 18% | Jumlah enam skor / 24 × 100 |
+| **Total** | **100%** | |
+
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.
+
+Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia.
+
+Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.
+
+Rubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.
